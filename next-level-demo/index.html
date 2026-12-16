@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Unlisted share page: keep out of search engines -->
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Next Level Study Hubs — Platform Overview &amp; Live Portfolio</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter Font from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            nl: {
+              navy: '#0B132B',
+              slate: '#1C2541',
+              blue: '#2563EB',
+              indigo: '#4F46E5',
+              sky: '#0EA5E9',
+              mint: '#10B981',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle dot-grid background for hero depth */
+    .bg-dot-pattern {
+      background-image: radial-gradient(rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    /* Hide scrollbar cleanly on horizontal filter strips */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Smooth modal transition */
+    .modal-backdrop {
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900 overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY TOP NAVIGATION BAR                                             -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center shadow-sm shadow-blue-600/20 shrink-0">
+          <!-- Custom SVG Upward-Level Brand Icon -->
+          <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <div class="text-sm sm:text-base font-bold tracking-tight text-slate-900 leading-tight truncate">
+            Next Level <span class="text-blue-600">Study Hubs</span>
+          </div>
+          <div class="text-[11px] font-medium text-slate-500 leading-tight hidden sm:block">
+            Platform One-Pager &amp; Live Showcase
+          </div>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600">
+        <a href="#intake-demos" class="px-3 py-2 rounded-lg hover:text-slate-900 hover:bg-slate-100 transition">Automated Samples</a>
+        <a href="#all-hubs" class="px-3 py-2 rounded-lg hover:text-slate-900 hover:bg-slate-100 transition">Live Pages</a>
+        <a href="#how-it-works" class="px-3 py-2 rounded-lg hover:text-slate-900 hover:bg-slate-100 transition">How It Works</a>
+        <a href="#next-steps" class="px-3 py-2 rounded-lg hover:text-slate-900 hover:bg-slate-100 transition">Rollout</a>
+        <a href="#pricing" class="px-3 py-2 rounded-lg hover:text-slate-900 hover:bg-slate-100 transition">Pricing</a>
+      </nav>
+
+      <!-- Interactive Demo Tour Button -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="launchTourBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl bg-slate-900 hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Live Preview Deck</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- COMPACT INTRO HEADER & 3 PRIMARY ACTION BUTTONS                       -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative bg-white border-b border-slate-200/80 overflow-hidden">
+    <div class="absolute inset-0 bg-dot-pattern opacity-60 pointer-events-none"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 text-center">
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight">
+        Study Hubs Built for <span class="text-blue-600">Any Topic</span> &amp; <span class="text-indigo-600">Any Language</span>
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        Custom interactive study sites with tailored visuals, step-by-step walkthroughs, flashcards, games, and practice exams—generated straight from tutor uploads or prompts.
+      </p>
+
+      <!-- Primary Action Buttons -->
+      <div class="mt-7 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-3">
+        <a
+          href="#intake-demos"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm shadow-blue-600/20 transition"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+          <span>See Automated Samples</span>
+        </a>
+
+        <a
+          href="#all-hubs"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+          <span>See Live Pages</span>
+        </a>
+
+        <a
+          href="#how-it-works"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 text-sm font-semibold shadow-sm transition"
+        >
+          <svg class="w-4 h-4 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+          </svg>
+          <span>How It Works</span>
+        </a>
+
+        <a
+          href="#pricing"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-sm font-semibold shadow-sm transition"
+        >
+          <svg class="w-4 h-4 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>API Pricing</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: LIVE AUTOMATED INTAKE-FORM PIPELINE DEMOS                  -->
+  <!-- ===================================================================== -->
+  <section id="intake-demos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-12 sm:pb-16">
+    <div class="p-5 sm:p-8 rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white shadow-xl border border-slate-800">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold mb-2.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            Built with the Intake Form
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            Automated Samples
+          </h2>
+          <p class="mt-1.5 text-sm sm:text-base text-slate-300">
+            These were made using the form in just the past few days for real students. Click any preview to open it live.
+          </p>
+        </div>
+        <button
+          id="tourIntakeBtn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-blue-50 text-sm font-semibold transition shrink-0 cursor-pointer"
+        >
+          <span>Walk Through All 4</span>
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Rendered via JS with live interactive visual previews -->
+      <div id="intakeDemosGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: COMPLETE LIVE PAGES DIRECTORY (SORTED & FILTERED BY TOPIC) -->
+  <!-- ===================================================================== -->
+  <section id="all-hubs" class="bg-white border-y border-slate-200/80 py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">Live Pages • Organized by Topic</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            Browse All <span id="totalCountHeading">51</span> Live Study Pages
+          </h2>
+          <p class="mt-1.5 text-sm text-slate-600">
+            Sorted automatically by topic—filter by Math, Science, ELA, World Languages, History &amp; more, or search by student.
+          </p>
+        </div>
+
+        <!-- Search + View Switcher -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full lg:w-auto">
+          <div class="relative flex-1 sm:w-72">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search student, subject, or topic..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 focus:bg-white transition"
+            />
+          </div>
+
+          <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
+            <button
+              id="viewGridBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer"
+              aria-label="Grid View"
+            >
+              Cards
+            </button>
+            <button
+              id="viewListBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer"
+              aria-label="Compact List View"
+            >
+              Compact List
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Bar: Subject Pills + Platform Filter -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-6 mb-6 border-b border-slate-100">
+        <!-- Subject Pills -->
+        <div id="subjectFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0"></div>
+
+        <!-- Platform Select -->
+        <div class="flex items-center gap-2 shrink-0">
+          <label for="platformSelect" class="text-xs font-semibold text-slate-500">Platform:</label>
+          <select
+            id="platformSelect"
+            class="px-3 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 cursor-pointer"
+          >
+            <option value="all">All Platforms (51)</option>
+            <option value="github">GitHub Pages (21)</option>
+            <option value="gsites">Google Sites (24)</option>
+            <option value="gemini">Gemini Prototypes (6)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Result Counter -->
+      <div class="flex items-center justify-between mb-4 text-xs text-slate-500 font-medium">
+        <span id="showingText">Showing 51 of 51 study hubs</span>
+        <button id="resetFiltersBtn" type="button" class="hidden text-blue-600 hover:text-blue-700 font-semibold cursor-pointer">
+          Reset filters
+        </button>
+      </div>
+
+      <!-- Directory Container (Cards or Compact List) -->
+      <div id="directoryContainer"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: HOW THE INTAKE FORM PIPELINE WORKS                         -->
+  <!-- ===================================================================== -->
+  <section id="how-it-works" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-16 pb-2">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">End-to-End Automation</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          How the Next Level Hub Intake Form Works
+        </h2>
+      </div>
+      <p class="text-sm text-slate-600 max-w-xl">
+        No coding required for tutors. Every submission logs directly into the <strong>Next Level Study Hub Tracker</strong> and emails a review-ready link to text straight to families.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Step 1 -->
+      <div class="relative p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="w-8 h-8 rounded-xl bg-blue-50 text-blue-700 font-bold text-sm flex items-center justify-center">1</span>
+          <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Tutor Input</span>
+        </div>
+        <h3 class="font-bold text-slate-900 text-base">Submit Intake Form</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+          Enter student name, subject &amp; test date, select desired modules (visuals, walkthroughs, flashcards, exams), add optional notes, and snap photos/PDFs of worksheets.
+        </p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="relative p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="w-8 h-8 rounded-xl bg-indigo-50 text-indigo-700 font-bold text-sm flex items-center justify-center">2</span>
+          <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">AI Synthesis</span>
+        </div>
+        <h3 class="font-bold text-slate-900 text-base">Auto-Build Study App</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+          The pipeline reads uploaded <code>.HEIC</code>, <code>.JPG</code>, or <code>.PDF</code> files plus tutor prompts to generate a custom interactive web hub tailored to the student.
+        </p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="relative p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 font-bold text-sm flex items-center justify-center">3</span>
+          <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Live Deploy</span>
+        </div>
+        <h3 class="font-bold text-slate-900 text-base">Instant Tracker &amp; URL</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+          Automatically publishes to GitHub Pages (<code>/nextlevel-hubs/...</code>) in ~30–60 seconds and updates the central Google Sheet tracker to <strong>READY FOR REVIEW</strong>.
+        </p>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="relative p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="w-8 h-8 rounded-xl bg-amber-50 text-amber-700 font-bold text-sm flex items-center justify-center">4</span>
+          <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Family Share</span>
+        </div>
+        <h3 class="font-bold text-slate-900 text-base">Review Email &amp; Text</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+          An automated email delivers the live URL and source file summary—ready for a quick QA check and one-tap texting to parents and students.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 5: PLATFORM MEETING DISCUSSION & NEXT STEPS                   -->
+  <!-- ===================================================================== -->
+  <section id="next-steps" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+    <div class="rounded-3xl bg-white border border-slate-200 shadow-sm p-6 sm:p-10">
+      <div class="max-w-2xl mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600">Dec 17 Meeting Agenda</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Key Discussion Points for Rollout
+        </h2>
+        <p class="mt-2 text-sm text-slate-600">
+          With the automated intake pipeline live and 51 hubs validated across students, here are the three biggest opportunities to discuss with the team.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-sm mb-3">01</div>
+          <h3 class="font-bold text-slate-900">Tutor Pilot &amp; QA Flow</h3>
+          <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+            Roll out the Intake Form to a pilot group of Next Level tutors. Tutors submit materials after a session and receive a review-ready URL within 60 seconds to text parents.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold text-sm mb-3">02</div>
+          <h3 class="font-bold text-slate-900">Custom Branded Domain</h3>
+          <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+            Connect a clean custom subdomain (e.g., <code>hubs.nextleveleducate.com</code>) to the GitHub Pages repo so every parent link carries official Next Level branding at $0/mo hosting cost.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm mb-3">03</div>
+          <h3 class="font-bold text-slate-900">Parent Retention &amp; Value-Add</h3>
+          <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+            Use personalized Study Hubs as a signature differentiator for exam weeks, finals prep, and re-engagement—giving parents tangible proof of customized instruction between sessions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 6: API MODEL PRICING, TOKEN ESTIMATES & PROS / CONS           -->
+  <!-- ===================================================================== -->
+  <section id="pricing" class="bg-white border-t border-slate-200/80 py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header + Hub Size Toggle -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-600">Unit Economics • $0 Static Hosting</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            API Model Pricing &amp; Cost per Study Hub
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Hosting on GitHub Pages is <strong>$0/month</strong>—the only variable cost is the AI API call that builds each hub. Choose between fast, budget-friendly <strong>Gemini</strong> runs or deeper, heavy-duty <strong>Claude</strong> runs depending on packet size.
+          </p>
+        </div>
+
+        <!-- Scenario Toggle: Standard vs Large Study Guide -->
+        <div class="flex flex-col items-start lg:items-end gap-1.5 shrink-0">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Estimate Cost For:</span>
+          <div class="inline-flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200/80">
+            <button
+              id="scenarioStandardBtn"
+              type="button"
+              class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer"
+            >
+              Standard (&lt;10 pages / imgs)
+            </button>
+            <button
+              id="scenarioLargeBtn"
+              type="button"
+              class="px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer"
+            >
+              Large Guide (10–30+ pages)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Practical Workflow Rule-of-Thumb Callout -->
+      <div class="mb-8 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-blue-50 via-indigo-50/70 to-amber-50/60 border border-blue-200/70 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-700">Everyday Default (&lt;10 Images / Pages)</div>
+            <p class="mt-0.5 text-sm text-slate-700 leading-relaxed">
+              <strong>Gemini Neon High</strong> is my go-to model for almost all regular quizzes, unit reviews, and worksheet uploads under 10 pages—fast turnaround (~1–3 min) at roughly <strong>$0.42–$0.78 per hub</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3 md:border-l md:border-slate-200/80 md:pl-4">
+          <div class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-800">Heavy Finals &amp; Massive Packets (10+ Pages)</div>
+            <p class="mt-0.5 text-sm text-slate-700 leading-relaxed">
+              <strong>Claude (Opus 5.5 Extra &amp; Fable 5 Extra)</strong> produces noticeably more detailed explanations and holds much larger packets together without dropping material—worth the longer run time (<strong>up to 30 mins</strong>).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Model Comparison Cards (Rendered via JS for dynamic scenario updates) -->
+      <div id="pricingCardsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5"></div>
+
+      <!-- Interactive Monthly Spend Estimator -->
+      <div class="mt-8 p-5 sm:p-6 rounded-3xl bg-slate-900 text-white border border-slate-800 shadow-lg">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-md">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">Monthly Cost Estimator</span>
+            <h3 class="mt-1 text-lg sm:text-xl font-extrabold tracking-tight">
+              Projected Team API Spend
+            </h3>
+            <p class="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Slide to estimate monthly hubs created across Next Level tutors. Smart Hybrid assumes <strong>80% Gemini Neon High</strong> (standard hubs) + <strong>20% Opus 5.5 Extra</strong> (large study guides).
+            </p>
+
+            <div class="mt-4">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-300">Study Hubs Built per Month</span>
+                <span id="monthlyVolumeLabel" class="px-2.5 py-0.5 rounded-full bg-blue-600 text-white font-bold">40 hubs / mo</span>
+              </div>
+              <input
+                id="monthlyVolumeSlider"
+                type="range"
+                min="10"
+                max="200"
+                step="5"
+                value="40"
+                class="w-full accent-blue-500 cursor-pointer"
+              />
+              <div class="flex justify-between text-[10px] text-slate-400 mt-1 font-medium">
+                <span>10 hubs</span>
+                <span>50 hubs</span>
+                <span>100 hubs</span>
+                <span>200 hubs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 flex-1">
+            <!-- Smart Hybrid -->
+            <div class="p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400/35">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Recommended Mix</div>
+              <div id="estHybridCost" class="mt-1 text-2xl sm:text-3xl font-extrabold text-white">$41</div>
+              <div class="text-[11px] text-emerald-200/90 mt-1">80% Neon High + 20% Opus 5.5</div>
+            </div>
+
+            <!-- All Neon High -->
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-blue-300">100% Neon High</div>
+              <div id="estNeonCost" class="mt-1 text-2xl sm:text-3xl font-extrabold text-white">$24</div>
+              <div class="text-[11px] text-slate-400 mt-1">Fastest &amp; lowest-cost baseline</div>
+            </div>
+
+            <!-- Heavy Finals All Claude -->
+            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300">100% Opus 5.5 (Large)</div>
+              <div id="estOpusCost" class="mt-1 text-2xl sm:text-3xl font-extrabold text-white">$110</div>
+              <div class="text-[11px] text-slate-400 mt-1">If every hub were a huge guide</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-4 pt-3.5 border-t border-white/10 text-[11px] text-slate-400 leading-relaxed">
+          * Rates reflect current Dec 2026 standard API pricing (thinking/reasoning tokens are billed as output tokens). Using cached prompts or batch/flex tiers can reduce API costs by up to 50%. Note: Upgrading from Fable 5 ($10/$50) to Fable 5.2 ($8/$40) lowers Fable costs by ~20%.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-slate-200 bg-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-slate-800">Next Level Education</span>
+        <span>•</span>
+        <span>Study Hub Platform Showcase</span>
+      </div>
+      <div>Prepared by Dillon Khoubian • Platform Meeting (Dec 17, 2026)</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LIVE INTERACTIVE PREVIEW MODAL (DECK MODE)                            -->
+  <!-- ===================================================================== -->
+  <div
+    id="previewModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-5 bg-slate-950/75 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="bg-white w-full max-w-6xl h-[92vh] rounded-2xl sm:rounded-3xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+      <!-- Modal Top Controls -->
+      <div class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0 flex-1">
+          <!-- Deck Prev / Next Navigation -->
+          <div class="flex items-center gap-1 shrink-0">
+            <button
+              id="modalPrevBtn"
+              type="button"
+              class="p-2 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition cursor-pointer"
+              title="Previous Hub (Left Arrow)"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              id="modalNextBtn"
+              type="button"
+              class="p-2 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition cursor-pointer"
+              title="Next Hub (Right Arrow)"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <h3 id="modalTitle" class="text-sm sm:text-base font-bold text-slate-900 truncate">Hub Title</h3>
+              <span id="modalDeckCounter" class="hidden sm:inline-flex px-2 py-0.5 rounded-md bg-slate-200/80 text-slate-600 text-[11px] font-semibold shrink-0">1 / 12</span>
+            </div>
+            <p id="modalSubtitle" class="text-xs text-slate-500 truncate">Category • Platform</p>
+          </div>
+        </div>
+
+        <!-- Viewport Switcher + External Link + Copy + Close -->
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- Desktop / Mobile Preview Toggle (for iframe-supported GitHub hubs) -->
+          <div id="viewportToggleGroup" class="hidden md:flex items-center gap-1 bg-slate-200/70 p-1 rounded-lg">
+            <button id="vpDesktopBtn" type="button" class="px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-slate-900 shadow-sm cursor-pointer">Desktop</button>
+            <button id="vpMobileBtn" type="button" class="px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 cursor-pointer">Phone</button>
+          </div>
+
+          <button
+            id="modalCopyBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span class="hidden sm:inline">Copy Link</span>
+          </button>
+
+          <a
+            id="modalOpenTabLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition"
+          >
+            <span>Open Full Tab</span>
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+
+          <button
+            id="modalCloseBtn"
+            type="button"
+            class="p-2 rounded-xl bg-white border border-slate-200 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 text-slate-600 transition cursor-pointer"
+            title="Close Preview (Esc)"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Highlight Note Banner -->
+      <div id="modalNoteBanner" class="px-4 sm:px-5 py-2 bg-blue-50/80 border-b border-blue-100 text-xs text-blue-900 flex items-center justify-between gap-2">
+        <span id="modalNoteText" class="truncate"></span>
+        <span id="modalUrlPreview" class="hidden lg:inline font-mono text-[11px] text-blue-600/80 truncate max-w-md"></span>
+      </div>
+
+      <!-- Modal Content Stage -->
+      <div class="relative flex-1 bg-slate-100 flex items-center justify-center overflow-hidden">
+        <!-- Loading Spinner for Iframe -->
+        <div id="iframeLoader" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-slate-50 z-10 pointer-events-none">
+          <div class="w-9 h-9 rounded-full border-4 border-blue-200 border-t-blue-600 animate-spin"></div>
+          <p class="mt-3 text-xs font-semibold text-slate-500">Loading live Study Hub...</p>
+        </div>
+
+        <!-- Live Interactive Iframe (for GitHub Pages hubs) -->
+        <div id="iframeWrapper" class="w-full h-full flex items-center justify-center transition-all duration-300">
+          <iframe
+            id="previewIframe"
+            title="Live Study Hub Preview"
+            class="w-full h-full bg-white border-0 transition-all duration-300"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+          ></iframe>
+        </div>
+
+        <!-- Smart Fallback Card (for Google Sites / Gemini Share links that restrict iframe embedding) -->
+        <div id="externalFallbackCard" class="hidden max-w-2xl w-full mx-4 p-5 sm:p-6 rounded-3xl bg-white border border-slate-200 shadow-lg text-center">
+          <div class="relative w-full h-56 sm:h-64 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 mb-4">
+            <img
+              id="fallbackPreviewImg"
+              alt="Live site preview"
+              class="w-full h-full object-cover object-top"
+            />
+          </div>
+          <span id="fallbackPlatformTag" class="inline-flex px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold uppercase tracking-wider mb-2">
+            Google Sites
+          </span>
+          <h4 id="fallbackTitle" class="text-lg sm:text-xl font-extrabold text-slate-900">Site Title</h4>
+          <p id="fallbackDesc" class="mt-1.5 text-sm text-slate-600 leading-relaxed"></p>
+          <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-2.5">
+            <a
+              id="fallbackLaunchBtn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition"
+            >
+              <span>Launch Live Study Hub ↗</span>
+            </a>
+            <button
+              id="fallbackNextBtn"
+              type="button"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold transition cursor-pointer"
+            >
+              <span>Next in Deck →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION (Replaces alert())                                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="toast"
+    class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-lg flex items-center gap-2"
+  >
+    <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toastText">Link copied to clipboard!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA & INTERACTIVE LOGIC                                  -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * Complete, deduplicated portfolio of all 51 Study Hubs & Prototypes.
+     * Organized with priority tiers:
+     *  - tier: 'intake'   -> Live hubs generated end-to-end via the Dec 14 Intake Form Pipeline
+     *  - tier: 'flagship' -> Coolest / most diverse hand-crafted showcases
+     *  - tier: 'library'  -> Complete deduplicated student hub catalog
+     */
+    const STUDY_HUBS = [
+      // -----------------------------------------------------------------------
+      // TIER 1: AUTOMATED INTAKE-FORM PIPELINE DEMOS (4)
+      // -----------------------------------------------------------------------
+      {
+        id: 'intake-ethan-science',
+        title: "Ethan Torkian — Science Test Retake Hub",
+        student: "Ethan Torkian",
+        subject: "Science",
+        platform: "github",
+        tier: "intake",
+        badge: "3 Uploaded Photos • Auto-Deployed",
+        inputSummary: "3 worksheet photos (.jpeg) + Tutor Note: \"Use visuals!\"",
+        description: "End-to-end automated hub built from raw study guide photos with visual topic lessons, step-by-step walkthroughs, flashcards, and a full practice exam.",
+        url: "https://dillk26.github.io/nextlevel-hubs/ethan-torkian-ethan-science-test-retake-1214/"
+      },
+      {
+        id: 'intake-abby-transformations',
+        title: "Abby Torkian — Transformations Guide & Final",
+        student: "Abby Torkian",
+        subject: "Math",
+        platform: "github",
+        tier: "intake",
+        badge: "5 Review Scans • Auto-Deployed",
+        inputSummary: "5 review packet scans + Note: \"Make sure explanations are descriptive.\"",
+        description: "Auto-generated geometry transformations review hub featuring descriptive step-by-step explanations, unit drills, and a full final exam.",
+        url: "https://dillk26.github.io/nextlevel-hubs/abby-torkian-abby-transformations-guide-and-final-1214/"
+      },
+      {
+        id: 'intake-eli-states',
+        title: "Eli Zarabi — Western States & Capitals Game",
+        student: "Eli Zarabi",
+        subject: "Geography & Games",
+        platform: "github",
+        tier: "intake",
+        badge: "Prompt-Only Game • Auto-Deployed",
+        inputSummary: "Zero files uploaded — built from 1 tutor prompt requesting a visual game.",
+        description: "Proves tutors don't even need files: a single short prompt generated a gamified Western states & capitals trainer with interactive drills and visuals.",
+        url: "https://dillk26.github.io/nextlevel-hubs/eli-zarabi-states-test-1214/"
+      },
+      {
+        id: 'intake-jeff-algebra',
+        title: "Jeff Zarabi — Algebra Test Prep Hub",
+        student: "Jeff Zarabi",
+        subject: "Math",
+        platform: "github",
+        tier: "intake",
+        badge: "4 iPhone HEIC Scans • Auto-Deployed",
+        inputSummary: "4 raw iPhone .HEIC photos directly converted to an interactive hub.",
+        description: "Demonstrates seamless mobile workflow: iPhone HEIC worksheet photos automatically transformed into step-by-step Algebra practice tests.",
+        url: "https://dillk26.github.io/nextlevel-hubs/jeff-zarabi-algebra-test-prep-1214/"
+      },
+
+      // -----------------------------------------------------------------------
+      // TIER 2: COOLEST FLAGSHIP HUBS — TOP PICKS (8)
+      // -----------------------------------------------------------------------
+      {
+        id: 'flagship-chefs-guess',
+        title: "Chef's Guess Study Hub",
+        student: "Custom Gamified",
+        subject: "Geography & Games",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • Creative Game",
+        description: "Standout themed interactive game experience that turns review material into an engaging challenge students actually want to replay.",
+        url: "https://dillk26.github.io/chefs-guess/"
+      },
+      {
+        id: 'flagship-abby-bio',
+        title: "Abby's Biology Final Study Hub",
+        student: "Abby",
+        subject: "Science",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • Comprehensive Final",
+        description: "Polished, multi-section Biology final exam hub combining clear visual concept breakdowns with interactive self-checks.",
+        url: "https://dillk26.github.io/abby-science-final/"
+      },
+      {
+        id: 'flagship-eli-math',
+        title: "Eli's 5-Test Topic 3 Math Suite",
+        student: "Eli",
+        subject: "Math",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • 5-Test Suite",
+        description: "Structured five-test mastery progression allowing younger learners to build confidence through repeatable, scaffolded math checkpoints.",
+        url: "https://dillk26.github.io/Eli-Math/"
+      },
+      {
+        id: 'flagship-aaron-finance',
+        title: "Aaron's Finance Study Hub",
+        student: "Aaron",
+        subject: "History & Finance",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • Real-World Elective",
+        description: "Personal finance & economics hub showing how Next Level Hubs scale beyond core math and science into high school electives.",
+        url: "https://dillk26.github.io/aaron-finance/"
+      },
+      {
+        id: 'flagship-aaron-colony',
+        title: "Aaron's Colonial History Hub",
+        student: "Aaron",
+        subject: "History & Finance",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • Social Studies",
+        description: "Interactive American colonial history hub proving strong narrative, timeline, and humanities support alongside STEM.",
+        url: "https://dillk26.github.io/Aaron-Colony/"
+      },
+      {
+        id: 'flagship-eli-word',
+        title: "Eli's Word Quiz Master",
+        student: "Eli",
+        subject: "ELA & Literature",
+        platform: "github",
+        tier: "flagship",
+        badge: "Top Pick • Vocabulary Engine",
+        description: "Crisp, high-energy vocabulary and word mastery trainer hosted cleanly on GitHub Pages with instant feedback.",
+        url: "https://dillk26.github.io/Eli-Word-Test/"
+      },
+      {
+        id: 'flagship-braden-science',
+        title: "Braden's Science Test Prep Lab",
+        student: "Braden",
+        subject: "Science",
+        platform: "gsites",
+        tier: "flagship",
+        badge: "Top Pick • Live Parent Share",
+        description: "Full-page embedded Google Site lab actively shared with families for upcoming test prep—great proof of parent-facing polish.",
+        url: "https://sites.google.com/view/bradens-science-test-prep-lab/full-page-embed"
+      },
+      {
+        id: 'flagship-jeff-hebrew',
+        title: "Jeff's Hebrew Final Study Hub",
+        student: "Jeff",
+        subject: "World Languages",
+        platform: "gsites",
+        tier: "flagship",
+        badge: "Top Pick • World Languages",
+        description: "Custom Hebrew final exam prep hub proving the platform handles specialized scripts and world languages effortlessly.",
+        url: "https://sites.google.com/view/jeffshebrewfinalstudyhub/full-page-embed"
+      },
+
+      // -----------------------------------------------------------------------
+      // TIER 3: COMPLETE DEDUPLICATED DIRECTORY — GITHUB PAGES (11 MORE)
+      // -----------------------------------------------------------------------
+      {
+        id: 'gh-jeff-math-1',
+        title: "Jeff's Algebra Lab: Functions",
+        student: "Jeff",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Focused interactive Algebra 1 lab breaking down functions, inputs/outputs, and problem sets.",
+        url: "https://dillk26.github.io/jeff-math-1/"
+      },
+      {
+        id: 'gh-jeff-bio-vocab',
+        title: "Jeffery's Unit 4 Science Hub",
+        student: "Jeff",
+        subject: "Science",
+        platform: "github",
+        tier: "library",
+        description: "Unit 4 Biology vocabulary and concept mastery station with interactive practice.",
+        url: "https://dillk26.github.io/jeff-bio-vocab/"
+      },
+      {
+        id: 'gh-abby-math-review',
+        title: "Geometry: Congruent Triangles",
+        student: "Abby",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Visual geometry review covering SSS, SAS, ASA, AAS, and HL triangle congruence proofs.",
+        url: "https://dillk26.github.io/abby-math-review/"
+      },
+      {
+        id: 'gh-cyrus-practice',
+        title: "Cyrus's Algebra 1 Unit 1 Hub",
+        student: "Cyrus",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Foundational Algebra 1 Unit 1 practice portal with guided exercises and review checks.",
+        url: "https://dillk26.github.io/Cyrus-Practice/"
+      },
+      {
+        id: 'gh-jeff-math',
+        title: "Jeff's Algebra 1A–F Station",
+        student: "Jeff",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Targeted Algebra practice station organized across learning targets 1A through 1F.",
+        url: "https://dillk26.github.io/jeff-math/"
+      },
+      {
+        id: 'gh-jeff-quiz',
+        title: "Jeff's Algebra Prep Quiz (Targets 1A & 1B)",
+        student: "Jeff",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Focused diagnostic and prep quiz zeroing in on Algebra learning targets 1A and 1B.",
+        url: "https://dillk26.github.io/Jeff-Quiz/"
+      },
+      {
+        id: 'gh-jeff-bio-guide',
+        title: "Jeff's Biology Study Guide",
+        student: "Jeff",
+        subject: "Science",
+        platform: "github",
+        tier: "library",
+        description: "Structured Biology concept review guide paired with interactive comprehension checks.",
+        url: "https://dillk26.github.io/jeff-bio-study-guide/"
+      },
+      {
+        id: 'gh-jeff-bio-exam',
+        title: "Jeff's Biology Practice Exam",
+        student: "Jeff",
+        subject: "Science",
+        platform: "github",
+        tier: "library",
+        description: "Simulated Biology exam environment for building test-day stamina and accuracy.",
+        url: "https://dillk26.github.io/jeff-bio-exam/"
+      },
+      {
+        id: 'gh-jeff-functions',
+        title: "Jeff's Functions Practice Hub",
+        student: "Jeff",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "Dedicated functions practice station with instant feedback on algebra expressions.",
+        url: "https://dillk26.github.io/jeff-functions/"
+      },
+      {
+        id: 'gh-ethan-test',
+        title: "Ethan's Interactive Test Prep",
+        student: "Ethan",
+        subject: "Science",
+        platform: "github",
+        tier: "library",
+        description: "Custom interactive assessment built for Ethan's upcoming test review.",
+        url: "https://dillk26.github.io/ethan-test/"
+      },
+      {
+        id: 'gh-aiden-math-final',
+        title: "Aiden's Math Final Exam Prep",
+        student: "Aiden",
+        subject: "Math",
+        platform: "github",
+        tier: "library",
+        description: "End-of-semester math final practice test and review portal built for Aiden.",
+        url: "https://dillk26.github.io/aiden-math-test-final-1/"
+      },
+
+      // -----------------------------------------------------------------------
+      // TIER 3: COMPLETE DEDUPLICATED DIRECTORY — GOOGLE SITES (22 MORE)
+      // -----------------------------------------------------------------------
+      {
+        id: 'gs-12-angry-men',
+        title: "12 Angry Men Act 2 Study Guide",
+        student: "Literature",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Interactive literature analysis hub covering character motives, themes, and Act 2 evidence.",
+        url: "https://sites.google.com/view/12-angry-men-act-2-study-guide/full-page-embed"
+      },
+      {
+        id: 'gs-braden-outsiders',
+        title: "Braden's The Outsiders Study Hub",
+        student: "Braden",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Novel study companion for S.E. Hinton's The Outsiders with comprehension and plot review.",
+        url: "https://sites.google.com/view/bradens-outsiders-study-hub/full-page-embed"
+      },
+      {
+        id: 'gs-aiden-spanish',
+        title: "Aiden's Spanish 1 Final Prep Hub",
+        student: "Aiden",
+        subject: "World Languages",
+        platform: "gsites",
+        tier: "library",
+        description: "Spanish 1 final exam station covering grammar, conjugations, and vocabulary recall.",
+        url: "https://sites.google.com/view/aidensspanish1studyhubfinalpre/full-page-embed"
+      },
+      {
+        id: 'gs-abby-spanish',
+        title: "Abby's Spanish 1 Final Prep Hub",
+        student: "Abby",
+        subject: "World Languages",
+        platform: "gsites",
+        tier: "library",
+        description: "Personalized Spanish 1 cumulative final review with interactive practice drills.",
+        url: "https://sites.google.com/view/abbysspanish1studyhubfinalprep/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-grammar',
+        title: "Jeff's Grade 9 Grammar Study Hub",
+        student: "Jeff",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "9th-grade grammar, mechanics, and sentence structure interactive study hub.",
+        url: "https://sites.google.com/view/jeffs-g9-grammar-study-hub/full-page-embed"
+      },
+      {
+        id: 'gs-eli-southeast',
+        title: "Eli's Southeast States Trainer",
+        student: "Eli",
+        subject: "Geography & Games",
+        platform: "gsites",
+        tier: "library",
+        description: "Regional geography trainer focused on U.S. Southeast states and capitals.",
+        url: "https://sites.google.com/view/elis-southeast-trainer/full-page-embed"
+      },
+      {
+        id: 'gs-eli-westsouthwest',
+        title: "Eli's West & Southwest States Trainer",
+        student: "Eli",
+        subject: "Geography & Games",
+        platform: "gsites",
+        tier: "library",
+        description: "Interactive state-and-capital practice trainer for the West and Southwest regions.",
+        url: "https://sites.google.com/view/eliswestsouthwesttrainer/full-page-embed"
+      },
+      {
+        id: 'gs-eli-midwest-1',
+        title: "Eli's Midwest States Trainer (Edition A)",
+        student: "Eli",
+        subject: "Geography & Games",
+        platform: "gsites",
+        tier: "library",
+        description: "Interactive Midwest states and capitals drill station built for Eli.",
+        url: "https://sites.google.com/view/elismidwesttrainer/full-page-embed"
+      },
+      {
+        id: 'gs-eli-midwest-2',
+        title: "Eli's Midwest States Trainer (Edition B)",
+        student: "Eli",
+        subject: "Geography & Games",
+        platform: "gsites",
+        tier: "library",
+        description: "Updated Midwest geography trainer iteration with streamlined drills.",
+        url: "https://sites.google.com/view/elis-midwest-trainer/full-page-embed"
+      },
+      {
+        id: 'gs-ethan-grade7-sci',
+        title: "Ethan's Grade 7 Science Unit 1 Lab",
+        student: "Ethan",
+        subject: "Science",
+        platform: "gsites",
+        tier: "library",
+        description: "7th-grade Science Unit 1 interactive lab and test preparation hub.",
+        url: "https://sites.google.com/view/ethansgrade7scienceunit1studyl/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-cells-energy',
+        title: "Jeff's Unit 4: Cells & Energy Study Hub",
+        student: "Jeff",
+        subject: "Science",
+        platform: "gsites",
+        tier: "library",
+        description: "Biology Unit 4 deep dive into cellular respiration, photosynthesis, and energy transfer.",
+        url: "https://sites.google.com/view/jeffs-unit-4-cells-energy-stud/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-bio-interactive',
+        title: "Jeff's Unit 4 Biology Interactive Hub",
+        student: "Jeff",
+        subject: "Science",
+        platform: "gsites",
+        tier: "library",
+        description: "Interactive Google Site edition of Jeff's Unit 4 Biology review.",
+        url: "https://sites.google.com/view/jeffs-unit-4-biology-interacti/full-page-embed"
+      },
+      {
+        id: 'gs-abby-angles',
+        title: "Abby's Angle Relationships Study Guide",
+        student: "Abby",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Geometry hub covering vertical, supplementary, complementary, and parallel-line angles.",
+        url: "https://sites.google.com/view/abbysanglerelationshipsstudygu/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-alg1-final',
+        title: "Jeff's Algebra 1 Final Exam Prep Hub",
+        student: "Jeff",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Comprehensive Algebra 1 cumulative final exam review portal.",
+        url: "https://sites.google.com/view/jeffsalgebra1finalexamprephub/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-systems',
+        title: "Jeff's Algebra 1: Systems of Equations",
+        student: "Jeff",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Step-by-step Algebra 1 hub covering graphing, substitution, and elimination methods.",
+        url: "https://sites.google.com/view/jeffsalgebra1systemsofequation/full-page-embed"
+      },
+      {
+        id: 'gs-unit3-alg1',
+        title: "Algebra 1 Unit 3 Study Guide & Practice",
+        student: "Algebra 1",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Unit 3 Algebra 1 study guide paired with interactive practice problems.",
+        url: "https://sites.google.com/view/unit3algebra1studyguidepractic/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-alg-b',
+        title: "Jeff's Algebra B Test Prep",
+        student: "Jeff",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Targeted Algebra B exam prep station with worked examples and review checks.",
+        url: "https://sites.google.com/view/jeffs-algebra-b-test-prep/full-page-embed"
+      },
+      {
+        id: 'gs-jeff-alg-1-prep',
+        title: "Jeff's Algebra 1 Test Prep",
+        student: "Jeff",
+        subject: "Math",
+        platform: "gsites",
+        tier: "library",
+        description: "Core Algebra 1 test preparation portal with guided practice problems.",
+        url: "https://sites.google.com/view/jeffs-algebra-1-test-prep/full-page-embed"
+      },
+      {
+        id: 'gs-eli-word-wisdom',
+        title: "Eli's Word Wisdom Practice",
+        student: "Eli",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Word Wisdom vocabulary curriculum practice station built for Eli.",
+        url: "https://sites.google.com/view/eli-word-wisdom-practice/full-page-embed"
+      },
+      {
+        id: 'gs-eli-word-hub-share',
+        title: "Eli's Word Quiz Learning Hub (Share View)",
+        student: "Eli",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Shareable Google Site version of Eli's interactive vocabulary quiz hub.",
+        url: "https://sites.google.com/view/elis-word-quiz-learning-hub?usp=sharing"
+      },
+      {
+        id: 'gs-eli-word-hub-embed',
+        title: "Eli's Word Quiz Learning Hub (Full Embed)",
+        student: "Eli",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Full-page embedded Google Site edition of Eli's Word Quiz Learning Hub.",
+        url: "https://sites.google.com/view/eliswordquizlearninghub/full-page-embed"
+      },
+      {
+        id: 'gs-eli-words',
+        title: "Eli's Vocabulary Words Practice",
+        student: "Eli",
+        subject: "ELA & Literature",
+        platform: "gsites",
+        tier: "library",
+        description: "Quick-drill vocabulary review page designed for fast daily study sessions.",
+        url: "https://sites.google.com/view/eli-words/full-page-embed"
+      },
+
+      // -----------------------------------------------------------------------
+      // TIER 3: GEMINI INTERACTIVE SHARE PROTOTYPES (6)
+      // -----------------------------------------------------------------------
+      {
+        id: 'gem-1',
+        title: "Interactive Study Prototype #1",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas share link showcasing rapid interactive study app prototyping.",
+        url: "https://share.gemini.google/JqmOc4WWZkHG"
+      },
+      {
+        id: 'gem-2',
+        title: "Interactive Study Prototype #2",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas interactive learning experience prototype.",
+        url: "https://share.gemini.google/UC36A50IdB2L"
+      },
+      {
+        id: 'gem-3',
+        title: "Interactive Study Prototype #3",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas study tool prototype created during tutoring workflow testing.",
+        url: "https://share.gemini.google/gmFYsAVEshTy"
+      },
+      {
+        id: 'gem-4',
+        title: "Interactive Study Prototype #4",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas interactive review prototype.",
+        url: "https://share.gemini.google/Sv711Z5NsVMG"
+      },
+      {
+        id: 'gem-5',
+        title: "Interactive Study Prototype #5",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas interactive learning module prototype.",
+        url: "https://share.gemini.google/nyWU6BIAaV12"
+      },
+      {
+        id: 'gem-6',
+        title: "Interactive Study Prototype #6",
+        student: "Gemini Canvas",
+        subject: "Gemini Prototypes",
+        platform: "gemini",
+        tier: "library",
+        description: "Direct Gemini Canvas interactive study guide prototype.",
+        url: "https://share.gemini.google/UDFG8IYq5Pwo"
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    const state = {
+      search: '',
+      subject: 'All',
+      platform: 'all',
+      viewMode: 'grid', // 'grid' | 'list'
+      pricingScenario: 'standard', // 'standard' | 'large'
+      monthlyHubs: 40,
+      activeDeck: [],
+      activeDeckIndex: 0,
+      viewportMode: 'desktop', // 'desktop' | 'mobile'
+    };
+
+    // Verified Dec 2026 API Pricing & Study Hub Cost Estimates
+    const PRICING_MODELS = [
+      {
+        id: 'gemini-neon-high',
+        name: 'Gemini Neon High',
+        provider: 'Google Gemini API',
+        providerTone: 'bg-blue-100 text-blue-800',
+        cardBorder: 'border-blue-300 ring-2 ring-blue-500/15',
+        topBadge: 'My Daily Go-To • <10 Pages',
+        topBadgeTone: 'bg-blue-600 text-white',
+        inputPerM: 3.00,
+        outputPerM: 15.00,
+        cachePerM: 0.15,
+        runtime: { standard: '1–3 min', large: '2–5 min' },
+        estimates: {
+          standard: { inTok: '~25K', outTok: '~35K', avg: 0.60, range: '$0.42 – $0.78' },
+          large:    { inTok: '~65K', outTok: '~55K', avg: 1.02, range: '$0.80 – $1.25' },
+        },
+        bestFor: 'Everyday hubs with under 10 worksheet images or pages—quizzes, vocab drills, games, and single-unit reviews.',
+        pros: [
+          'Lowest cost per hub ($3 in / $15 out per 1M tokens)',
+          'Very fast turnaround (~1–3 min) for quick parent delivery',
+          'Great visual layouts & interactivity for <10 pages/images',
+        ],
+        cons: [
+          'Less exhaustive on dense, 15–30+ page cumulative packets',
+          'Can summarize or trim edge-case questions on huge finals',
+        ],
+      },
+      {
+        id: 'gemini-carbon-high',
+        name: 'Gemini Carbon High',
+        provider: 'Google Gemini API',
+        providerTone: 'bg-sky-100 text-sky-800',
+        cardBorder: 'border-slate-200',
+        topBadge: 'Mid-Tier Visual & Reasoning',
+        topBadgeTone: 'bg-slate-800 text-white',
+        inputPerM: 4.00,
+        outputPerM: 20.00,
+        cachePerM: 0.20,
+        runtime: { standard: '2–4 min', large: '3–7 min' },
+        estimates: {
+          standard: { inTok: '~25K', outTok: '~40K', avg: 0.90, range: '$0.65 – $1.20' },
+          large:    { inTok: '~65K', outTok: '~65K', avg: 1.56, range: '$1.25 – $1.95' },
+        },
+        bestFor: 'Medium-sized STEM packets where you want Google speed with slightly deeper reasoning than Neon.',
+        pros: [
+          'Strong multimodal image/PDF parsing and fast speed',
+          'Same $4/$20 token rate as Opus 5.5, but finishes much faster',
+          'Handles long 1M-token context cleanly without timing out',
+        ],
+        cons: [
+          'Costs ~33% more per token than Neon High for similar quality',
+          'Less thorough than Claude on massive multi-chapter study guides',
+        ],
+      },
+      {
+        id: 'opus-5-5-extra',
+        name: 'Opus 5.5 Extra',
+        provider: 'Anthropic Claude API',
+        providerTone: 'bg-amber-100 text-amber-900',
+        cardBorder: 'border-amber-300 ring-2 ring-amber-500/15',
+        topBadge: 'Best for Large Study Guides',
+        topBadgeTone: 'bg-amber-600 text-white',
+        inputPerM: 4.00,
+        outputPerM: 20.00,
+        cachePerM: 0.20,
+        runtime: { standard: '5–15 min', large: '15–30 min' },
+        estimates: {
+          standard: { inTok: '~30K', outTok: '~60K', avg: 1.32, range: '$0.95 – $1.75' },
+          large:    { inTok: '~90K', outTok: '~120K', avg: 2.76, range: '$2.10 – $3.60' },
+        },
+        bestFor: 'Large study guides (10–30+ pages), semester finals, and multi-unit review packets requiring rich explanations.',
+        pros: [
+          'Much deeper step-by-step teaching & fewer missed details',
+          'Handles huge packets and complex multi-tab apps effortlessly',
+          'Same $4/$20 base rate as Carbon—best quality-to-price for big guides',
+        ],
+        cons: [
+          'Slow: extra reasoning + long output can take up to 30 minutes',
+          'Higher output token usage makes it overkill for tiny quizzes',
+        ],
+      },
+      {
+        id: 'fable-5-extra',
+        name: 'Fable 5 Extra',
+        provider: 'Anthropic Claude API',
+        providerTone: 'bg-rose-100 text-rose-900',
+        cardBorder: 'border-slate-200',
+        topBadge: 'Maximum Depth Flagship',
+        topBadgeTone: 'bg-rose-700 text-white',
+        inputPerM: 10.00,
+        outputPerM: 50.00,
+        cachePerM: 1.00,
+        runtime: { standard: '8–18 min', large: '15–30 min' },
+        estimates: {
+          standard: { inTok: '~30K', outTok: '~65K', avg: 3.55, range: '$2.60 – $4.50' },
+          large:    { inTok: '~90K', outTok: '~130K', avg: 7.40, range: '$5.50 – $9.50' },
+        },
+        bestFor: 'VIP cumulative finals, AP/Honors mega-packets, or the hardest multi-subject exams where maximum rigor matters.',
+        pros: [
+          'Highest reasoning depth and richest instructional detail available',
+          'Best synthesis across massive, dense, or messy source materials',
+          'Strongest accuracy on tough AP STEM, proofs, and nuanced rubrics',
+        ],
+        cons: [
+          'Most expensive ($10 in / $50 out per 1M tokens; ~2.5x Opus 5.5)',
+          'Long runtimes (up to 30 min) — not suited for instant turnarounds',
+        ],
+      },
+    ];
+
+    // =========================================================================
+    // TOPIC ORDERING, BADGE STYLES & UTILITY HELPERS
+    // =========================================================================
+    const TOPIC_ORDER = [
+      'Math',
+      'Science',
+      'ELA & Literature',
+      'Geography & Games',
+      'World Languages',
+      'History & Finance',
+      'Gemini Prototypes',
+    ];
+
+    const SUBJECT_STYLES = {
+      'Math': {
+        bg: 'bg-blue-50',
+        text: 'text-blue-700',
+        border: 'border-blue-200',
+        dot: 'bg-blue-500',
+      },
+      'Science': {
+        bg: 'bg-emerald-50',
+        text: 'text-emerald-700',
+        border: 'border-emerald-200',
+        dot: 'bg-emerald-500',
+      },
+      'ELA & Literature': {
+        bg: 'bg-amber-50',
+        text: 'text-amber-700',
+        border: 'border-amber-200',
+        dot: 'bg-amber-500',
+      },
+      'Geography & Games': {
+        bg: 'bg-indigo-50',
+        text: 'text-indigo-700',
+        border: 'border-indigo-200',
+        dot: 'bg-indigo-500',
+      },
+      'World Languages': {
+        bg: 'bg-rose-50',
+        text: 'text-rose-700',
+        border: 'border-rose-200',
+        dot: 'bg-rose-500',
+      },
+      'History & Finance': {
+        bg: 'bg-teal-50',
+        text: 'text-teal-700',
+        border: 'border-teal-200',
+        dot: 'bg-teal-500',
+      },
+      'Gemini Prototypes': {
+        bg: 'bg-purple-50',
+        text: 'text-purple-700',
+        border: 'border-purple-200',
+        dot: 'bg-purple-500',
+      },
+    };
+
+    const PLATFORM_LABELS = {
+      github: {
+        label: 'GitHub Pages',
+        badge: 'bg-slate-200/80 text-slate-700',
+        embeddable: true,
+      },
+      gsites: {
+        label: 'Google Sites',
+        badge: 'bg-blue-100 text-blue-700',
+        embeddable: false,
+      },
+      gemini: {
+        label: 'Gemini Share',
+        badge: 'bg-purple-100 text-purple-700',
+        embeddable: false,
+      },
+    };
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      if (!toast || !toastText) return;
+
+      toastText.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2400);
+    }
+
+    function copyToClipboard(text, successMsg = 'Link copied to clipboard!') {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Unable to copy link automatically.');
+      }
+    }
+
+    // =========================================================================
+    // RENDER: SECTION 1 — AUTOMATED INTAKE-FORM PIPELINE DEMOS
+    // =========================================================================
+    function renderIntakeDemos() {
+      const container = document.getElementById('intakeDemosGrid');
+      if (!container) return;
+
+      const intakeHubs = STUDY_HUBS.filter(h => h.tier === 'intake');
+
+      container.innerHTML = intakeHubs.map(hub => {
+        const shortUrl = hub.url.replace(/^https?:\/\//, '');
+        return `
+          <article class="group rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-blue-400/50 transition p-4 sm:p-5 flex flex-col justify-between">
+            <div>
+              <!-- Clickable Live Scaled Preview Window -->
+              <div class="relative w-full h-48 sm:h-52 rounded-xl overflow-hidden bg-slate-950 border border-white/15 mb-4 shadow-md">
+                <div class="h-6 px-2.5 bg-slate-900 border-b border-white/10 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1 shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-rose-400/80"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400/80"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400/80"></span>
+                  </div>
+                  <span class="text-[9px] font-mono text-slate-400 truncate">${escapeHtml(shortUrl)}</span>
+                  <span class="text-[9px] font-bold text-emerald-400 shrink-0">LIVE</span>
+                </div>
+
+                <div class="relative w-full h-[calc(100%-1.5rem)] overflow-hidden bg-white">
+                  <iframe
+                    src="${escapeHtml(hub.url)}"
+                    loading="lazy"
+                    tabindex="-1"
+                    title="Live preview of ${escapeHtml(hub.title)}"
+                    class="origin-top-left border-0 pointer-events-none select-none"
+                    style="width: 285.71%; height: 285.71%; transform: scale(0.35);"
+                    sandbox="allow-scripts allow-same-origin"
+                  ></iframe>
+
+                  <button
+                    type="button"
+                    onclick="openPreviewById('${hub.id}', 'intake')"
+                    aria-label="Open interactive preview for ${escapeHtml(hub.title)}"
+                    class="absolute inset-0 w-full h-full bg-slate-950/0 group-hover:bg-slate-950/35 transition flex items-center justify-center cursor-pointer"
+                  >
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900/90 text-white text-xs font-semibold shadow-lg border border-white/20 opacity-0 group-hover:opacity-100 group-hover:scale-105 transition">
+                      <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                      </svg>
+                      <span>Click to Preview Live</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Minimal Title & Tag -->
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-400/25 text-emerald-300 text-[10px] font-bold">
+                  ${escapeHtml(hub.badge || hub.subject)}
+                </span>
+                <span class="text-[11px] font-medium text-slate-400">${escapeHtml(hub.subject)}</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-blue-300 transition leading-snug">
+                <a href="${escapeHtml(hub.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(hub.title)}</a>
+              </h3>
+            </div>
+
+            <!-- Action Controls -->
+            <div class="mt-4 pt-3 border-t border-white/10 flex items-center gap-2">
+              <button
+                type="button"
+                onclick="openPreviewById('${hub.id}', 'intake')"
+                class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white text-slate-900 hover:bg-blue-50 text-xs font-semibold transition cursor-pointer"
+              >
+                <span>Live Preview</span>
+              </button>
+              <a
+                href="${escapeHtml(hub.url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition"
+              >
+                Open ↗
+              </a>
+              <button
+                type="button"
+                onclick="copyToClipboard('${escapeHtml(hub.url)}', 'Copied link for ${escapeHtml(hub.student)}!')"
+                class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 transition cursor-pointer"
+                title="Copy URL"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function getFilteredHubs() {
+      const q = state.search.trim().toLowerCase();
+      return STUDY_HUBS.filter(hub => {
+        if (state.subject === 'Automated Samples' && hub.tier !== 'intake') return false;
+        if (state.subject !== 'All' && state.subject !== 'Automated Samples' && hub.subject !== state.subject) return false;
+        if (state.platform !== 'all' && hub.platform !== state.platform) return false;
+        if (q) {
+          const hay = `${hub.title} ${hub.student} ${hub.subject} ${hub.description} ${hub.url}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderSubjectFilters() {
+      const container = document.getElementById('subjectFilters');
+      const subjects = [
+        { key: 'All', label: 'All Topics', count: STUDY_HUBS.length },
+        { key: 'Math', label: 'Math', count: STUDY_HUBS.filter(h => h.subject === 'Math').length },
+        { key: 'Science', label: 'Science', count: STUDY_HUBS.filter(h => h.subject === 'Science').length },
+        { key: 'ELA & Literature', label: 'ELA & Literature', count: STUDY_HUBS.filter(h => h.subject === 'ELA & Literature').length },
+        { key: 'Geography & Games', label: 'Geography & Games', count: STUDY_HUBS.filter(h => h.subject === 'Geography & Games').length },
+        { key: 'World Languages', label: 'World Languages', count: STUDY_HUBS.filter(h => h.subject === 'World Languages').length },
+        { key: 'History & Finance', label: 'History & Finance', count: STUDY_HUBS.filter(h => h.subject === 'History & Finance').length },
+        { key: 'Automated Samples', label: 'Automated Samples', count: STUDY_HUBS.filter(h => h.tier === 'intake').length },
+        { key: 'Gemini Prototypes', label: 'Gemini Prototypes', count: STUDY_HUBS.filter(h => h.subject === 'Gemini Prototypes').length },
+      ];
+
+      container.innerHTML = subjects.map(s => {
+        const active = state.subject === s.key;
+        return `
+          <button
+            type="button"
+            onclick="setSubjectFilter('${s.key}')"
+            class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+              active
+                ? 'bg-slate-900 text-white shadow-sm'
+                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+            }"
+          >
+            <span>${escapeHtml(s.label)}</span>
+            <span class="${active ? 'text-slate-300' : 'text-slate-400'}">${s.count}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    /**
+     * Groups filtered study hubs by Topic (Math, Science, ELA, etc.) in TOPIC_ORDER
+     * so users can either browse all live pages sorted cleanly by topic or filter to one topic.
+     */
+    function groupHubsByTopic(hubs) {
+      const grouped = new Map();
+      TOPIC_ORDER.forEach(topic => grouped.set(topic, []));
+
+      hubs.forEach(hub => {
+        if (!grouped.has(hub.subject)) grouped.set(hub.subject, []);
+        grouped.get(hub.subject).push(hub);
+      });
+
+      // Return only non-empty topic groups in defined order
+      return Array.from(grouped.entries()).filter(([, items]) => items.length > 0);
+    }
+
+    /**
+     * Builds real live screenshot URLs (primary + fallback) for external platforms
+     * (Google Sites & Gemini Share) that block cross-origin iframe embedding.
+     */
+    function getLiveScreenshotUrls(targetUrl) {
+      return {
+        primary: `https://image.thum.io/get/width/700/crop/750/noanimate/${targetUrl}`,
+        fallback: `https://s0.wp.com/mshots/v1/${encodeURIComponent(targetUrl)}?w=800&h=520`,
+      };
+    }
+
+    /**
+     * Renders a real mini-browser preview thumbnail for every Live Pages card:
+     *  - GitHub Pages: real lazy-loaded scaled live webpage iframe
+     *  - Google Sites / Gemini: real lazy-loaded live webpage screenshot
+     */
+    function renderCardThumbnail(hub, pMeta) {
+      const shortUrl = hub.url.replace(/^https?:\/\//, '');
+
+      if (pMeta.embeddable) {
+        return `
+          <div class="relative w-full h-44 rounded-xl overflow-hidden bg-slate-900 border border-slate-200 mb-3.5 shadow-sm">
+            <!-- Mini Browser Header -->
+            <div class="h-6 px-2.5 bg-slate-900 border-b border-slate-800 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1 shrink-0">
+                <span class="w-1.5 h-1.5 rounded-full bg-rose-400/80"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <span class="text-[9px] font-mono text-slate-400 truncate">${escapeHtml(shortUrl)}</span>
+              <span class="text-[9px] font-bold text-emerald-400 shrink-0">LIVE</span>
+            </div>
+
+            <!-- Lazy-Loaded Live Scaled Webpage -->
+            <div class="relative w-full h-[calc(100%-1.5rem)] overflow-hidden bg-white">
+              <div class="lazy-placeholder absolute inset-0 bg-slate-100 animate-pulse flex items-center justify-center text-[11px] font-medium text-slate-400">
+                Loading live page...
+              </div>
+              <iframe
+                data-src="${escapeHtml(hub.url)}"
+                loading="lazy"
+                tabindex="-1"
+                title="Live preview of ${escapeHtml(hub.title)}"
+                class="lazy-hub-frame origin-top-left border-0 pointer-events-none select-none opacity-0 transition-opacity duration-300"
+                style="width: 285.71%; height: 285.71%; transform: scale(0.35);"
+                sandbox="allow-scripts allow-same-origin"
+              ></iframe>
+
+              <button
+                type="button"
+                onclick="openPreviewById('${hub.id}', 'filtered')"
+                aria-label="Open interactive preview for ${escapeHtml(hub.title)}"
+                class="absolute inset-0 w-full h-full bg-slate-950/0 group-hover:bg-slate-950/35 transition flex items-center justify-center cursor-pointer"
+              >
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900/90 text-white text-xs font-semibold shadow-lg border border-white/20 opacity-0 group-hover:opacity-100 group-hover:scale-105 transition">
+                  <svg class="w-3.5 h-3.5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg>
+                  <span>Click to Preview</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const shots = getLiveScreenshotUrls(hub.url);
+      return `
+        <a
+          href="${escapeHtml(hub.url)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open live site for ${escapeHtml(hub.title)}"
+          class="block relative w-full h-44 rounded-xl overflow-hidden bg-white border border-slate-200 mb-3.5 shadow-sm"
+        >
+          <!-- Mini Browser Header -->
+          <div class="h-6 px-2.5 bg-slate-800 border-b border-slate-700 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1 shrink-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-rose-400/80"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400/80"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400/80"></span>
+            </div>
+            <span class="text-[9px] font-mono text-slate-300 truncate">${escapeHtml(shortUrl)}</span>
+            <span class="text-[9px] font-bold text-emerald-400 shrink-0">LIVE</span>
+          </div>
+
+          <!-- Real Lazy-Loaded Live Screenshot -->
+          <div class="relative w-full h-[calc(100%-1.5rem)] overflow-hidden bg-slate-100">
+            <div class="lazy-placeholder absolute inset-0 bg-slate-100 animate-pulse flex items-center justify-center gap-2 text-[11px] font-medium text-slate-400">
+              <span class="w-3.5 h-3.5 rounded-full border-2 border-slate-300 border-t-blue-500 animate-spin"></span>
+              <span>Capturing live site...</span>
+            </div>
+            <img
+              data-src="${escapeHtml(shots.primary)}"
+              data-fallback="${escapeHtml(shots.fallback)}"
+              alt="Live screenshot of ${escapeHtml(hub.title)}"
+              class="lazy-hub-shot w-full h-full object-cover object-top opacity-0 transition-opacity duration-300"
+            />
+            <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/30 transition flex items-center justify-center">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-semibold shadow-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 transition">
+                <span>Open Live Site ↗</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      `;
+    }
+
+    // IntersectionObserver so both live iframes and real screenshots load smoothly on scroll
+    let lazyPreviewObserver = null;
+    function observeLazyPreviews() {
+      if (lazyPreviewObserver) {
+        lazyPreviewObserver.disconnect();
+        lazyPreviewObserver = null;
+      }
+
+      const targets = document.querySelectorAll('iframe.lazy-hub-frame[data-src], img.lazy-hub-shot[data-src]');
+      if (!targets.length) return;
+
+      const loadTarget = (el) => {
+        const targetUrl = el.getAttribute('data-src');
+        if (!targetUrl) return;
+        el.removeAttribute('data-src');
+
+        const hidePlaceholder = () => {
+          el.classList.remove('opacity-0');
+          const placeholder = el.previousElementSibling;
+          if (placeholder && placeholder.classList.contains('lazy-placeholder')) {
+            placeholder.classList.add('hidden');
+          }
+        };
+
+        if (el.tagName === 'IMG') {
+          el.addEventListener('load', hidePlaceholder, { once: true });
+          el.addEventListener('error', () => {
+            const fallbackUrl = el.getAttribute('data-fallback');
+            if (fallbackUrl && el.src !== fallbackUrl) {
+              el.removeAttribute('data-fallback');
+              el.src = fallbackUrl;
+            } else {
+              const placeholder = el.previousElementSibling;
+              if (placeholder && placeholder.classList.contains('lazy-placeholder')) {
+                placeholder.classList.remove('animate-pulse');
+                placeholder.innerHTML = '<span class="text-slate-500 font-semibold">Click to open live site ↗</span>';
+              }
+            }
+          });
+          el.src = targetUrl;
+        } else {
+          el.addEventListener('load', hidePlaceholder, { once: true });
+          el.src = targetUrl;
+        }
+      };
+
+      if ('IntersectionObserver' in window) {
+        lazyPreviewObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              loadTarget(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '300px 0px' });
+
+        targets.forEach(el => lazyPreviewObserver.observe(el));
+      } else {
+        targets.forEach(loadTarget);
+      }
+    }
+
+    function renderDirectory() {
+      const container = document.getElementById('directoryContainer');
+      const showingText = document.getElementById('showingText');
+      const resetBtn = document.getElementById('resetFiltersBtn');
+      const filtered = getFilteredHubs();
+
+      showingText.textContent = `Showing ${filtered.length} of ${STUDY_HUBS.length} live pages`;
+      const isFiltered = state.search || state.subject !== 'All' || state.platform !== 'all';
+      resetBtn.classList.toggle('hidden', !isFiltered);
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="py-14 text-center rounded-2xl bg-slate-50 border border-dashed border-slate-300">
+            <p class="text-sm font-semibold text-slate-700">No study hubs match your current filter.</p>
+            <button type="button" onclick="resetAllFilters()" class="mt-3 px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-semibold hover:bg-blue-700 transition cursor-pointer">
+              Show All ${STUDY_HUBS.length} Live Pages
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const topicGroups = groupHubsByTopic(filtered);
+
+      if (state.viewMode === 'list') {
+        container.innerHTML = `
+          <div class="space-y-8">
+            ${topicGroups.map(([topic, items]) => {
+              const sStyle = SUBJECT_STYLES[topic] || SUBJECT_STYLES['Math'];
+              return `
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-3">
+                    <div class="flex items-center gap-2.5">
+                      <span class="w-2.5 h-2.5 rounded-full ${sStyle.dot}"></span>
+                      <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${escapeHtml(topic)}</h3>
+                      <span class="px-2 py-0.5 rounded-full text-xs font-bold ${sStyle.bg} ${sStyle.text}">${items.length}</span>
+                    </div>
+                  </div>
+                  <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                    <table class="w-full text-left border-collapse">
+                      <thead>
+                        <tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                          <th class="py-3 px-4">Study Hub</th>
+                          <th class="py-3 px-4 hidden md:table-cell">Platform</th>
+                          <th class="py-3 px-4 text-right">Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-slate-100 text-sm bg-white">
+                        ${items.map(hub => {
+                          const pMeta = PLATFORM_LABELS[hub.platform];
+                          return `
+                            <tr class="hover:bg-slate-50/80 transition">
+                              <td class="py-3 px-4">
+                                <div class="flex flex-wrap items-center gap-2">
+                                  <a href="${escapeHtml(hub.url)}" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-blue-600 transition">
+                                    ${escapeHtml(hub.title)}
+                                  </a>
+                                  ${hub.tier === 'intake' ? '<span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-bold">AUTO SAMPLE</span>' : ''}
+                                  ${hub.tier === 'flagship' ? '<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-bold">TOP PICK</span>' : ''}
+                                </div>
+                                <div class="text-xs text-slate-500 mt-0.5 line-clamp-1">${escapeHtml(hub.description)}</div>
+                              </td>
+                              <td class="py-3 px-4 hidden md:table-cell whitespace-nowrap">
+                                <span class="inline-flex px-2 py-0.5 rounded-md text-[11px] font-semibold ${pMeta.badge}">
+                                  ${escapeHtml(pMeta.label)}
+                                </span>
+                              </td>
+                              <td class="py-3 px-4 text-right whitespace-nowrap">
+                                <div class="inline-flex items-center gap-1.5">
+                                  ${pMeta.embeddable ? `
+                                    <button type="button" onclick="openPreviewById('${hub.id}', 'filtered')" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-blue-600 text-white text-xs font-semibold transition cursor-pointer">
+                                      Preview
+                                    </button>
+                                  ` : ''}
+                                  <a href="${escapeHtml(hub.url)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg ${pMeta.embeddable ? 'bg-slate-100 hover:bg-slate-200 text-slate-800' : 'bg-blue-600 hover:bg-blue-700 text-white'} text-xs font-semibold transition">
+                                    Open ↗
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                          `;
+                        }).join('')}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      // Default Card Grid View — Grouped & Sorted by Topic
+      container.innerHTML = `
+        <div class="space-y-10">
+          ${topicGroups.map(([topic, items]) => {
+            const sStyle = SUBJECT_STYLES[topic] || SUBJECT_STYLES['Math'];
+            return `
+              <div>
+                <div class="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-100">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-2.5 rounded-full ${sStyle.dot}"></span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${escapeHtml(topic)}</h3>
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${sStyle.bg} ${sStyle.text} border ${sStyle.border}">${items.length} ${items.length === 1 ? 'hub' : 'hubs'}</span>
+                  </div>
+                  ${state.subject === 'All' ? `
+                    <button type="button" onclick="setSubjectFilter('${topic}')" class="text-xs font-semibold text-blue-600 hover:text-blue-700 cursor-pointer">
+                      Filter only ${escapeHtml(topic)} →
+                    </button>
+                  ` : ''}
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  ${items.map(hub => {
+                    const pMeta = PLATFORM_LABELS[hub.platform];
+                    return `
+                      <article class="group rounded-2xl bg-slate-50/70 hover:bg-white border border-slate-200/90 hover:border-blue-300 hover:shadow-md transition p-4 sm:p-5 flex flex-col justify-between">
+                        <div>
+                          ${renderCardThumbnail(hub, pMeta)}
+
+                          <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${sStyle.bg} ${sStyle.text} border ${sStyle.border}">
+                              <span class="w-1.5 h-1.5 rounded-full ${sStyle.dot}"></span>
+                              ${escapeHtml(hub.subject)}
+                            </span>
+                            <div class="flex items-center gap-1.5">
+                              ${hub.tier === 'intake' ? '<span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-bold">AUTO</span>' : ''}
+                              ${hub.tier === 'flagship' ? '<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-bold">TOP PICK</span>' : ''}
+                              <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${pMeta.badge}">${escapeHtml(pMeta.label)}</span>
+                            </div>
+                          </div>
+
+                          <h4 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-blue-600 transition leading-snug">
+                            <a href="${escapeHtml(hub.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(hub.title)}</a>
+                          </h4>
+                          <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">
+                            ${escapeHtml(hub.description)}
+                          </p>
+                        </div>
+
+                        <div class="mt-4 pt-3 border-t border-slate-200/70 flex items-center gap-2">
+                          ${pMeta.embeddable ? `
+                            <button
+                              type="button"
+                              onclick="openPreviewById('${hub.id}', 'filtered')"
+                              class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-200 hover:border-slate-900 text-xs font-semibold transition cursor-pointer"
+                            >
+                              <span>Live Preview</span>
+                            </button>
+                            <a
+                              href="${escapeHtml(hub.url)}"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white text-xs font-semibold transition"
+                            >
+                              Open ↗
+                            </a>
+                          ` : `
+                            <a
+                              href="${escapeHtml(hub.url)}"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold shadow-sm transition"
+                            >
+                              <span>Open Site ↗</span>
+                            </a>
+                          `}
+                          <button
+                            type="button"
+                            onclick="copyToClipboard('${escapeHtml(hub.url)}', 'Copied hub link!')"
+                            class="p-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-500 hover:text-slate-800 transition cursor-pointer"
+                            title="Copy URL"
+                          >
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                          </button>
+                        </div>
+                      </article>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      // Activate smooth lazy loading for all real live previews & screenshots
+      observeLazyPreviews();
+    }
+
+    // =========================================================================
+    // RENDER: SECTION 6 — API PRICING CARDS & MONTHLY ESTIMATOR
+    // =========================================================================
+    function renderPricingCards() {
+      const container = document.getElementById('pricingCardsGrid');
+      if (!container) return;
+      const mode = state.pricingScenario;
+
+      container.innerHTML = PRICING_MODELS.map(m => {
+        const est = m.estimates[mode];
+        const runtime = m.runtime[mode];
+
+        return `
+          <article class="rounded-2xl bg-slate-50/70 hover:bg-white border ${m.cardBorder} transition p-5 flex flex-col justify-between shadow-sm">
+            <div>
+              <!-- Top Recommendation Pill & Provider -->
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="inline-flex px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide ${m.topBadgeTone}">
+                  ${escapeHtml(m.topBadge)}
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-extrabold text-slate-900 leading-tight">${escapeHtml(m.name)}</h3>
+              </div>
+              <span class="mt-1 inline-flex px-2 py-0.5 rounded-md text-[10px] font-semibold ${m.providerTone}">
+                ${escapeHtml(m.provider)}
+              </span>
+
+              <!-- Estimated Cost per Study Hub Box -->
+              <div class="mt-4 p-3.5 rounded-xl bg-white border border-slate-200/90">
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="text-[11px] font-semibold text-slate-500">Est. Cost / Hub</span>
+                  <span class="text-[11px] font-semibold text-slate-500">⏱ ${escapeHtml(runtime)}</span>
+                </div>
+                <div class="mt-1 text-2xl font-extrabold text-slate-900 tracking-tight">
+                  ${escapeHtml(est.range)}
+                </div>
+                <div class="mt-1 text-[11px] text-slate-500">
+                  Avg <strong>$${est.avg.toFixed(2)}</strong> • ${escapeHtml(est.inTok)} in / ${escapeHtml(est.outTok)} out
+                </div>
+              </div>
+
+              <!-- Official API Token Rates -->
+              <div class="mt-3 grid grid-cols-3 gap-1.5 text-center">
+                <div class="p-2 rounded-lg bg-slate-100/90">
+                  <div class="text-[10px] font-medium text-slate-500">Input / 1M</div>
+                  <div class="text-xs font-bold text-slate-900">$${m.inputPerM.toFixed(2)}</div>
+                </div>
+                <div class="p-2 rounded-lg bg-slate-100/90">
+                  <div class="text-[10px] font-medium text-slate-500">Output / 1M</div>
+                  <div class="text-xs font-bold text-slate-900">$${m.outputPerM.toFixed(2)}</div>
+                </div>
+                <div class="p-2 rounded-lg bg-slate-100/90">
+                  <div class="text-[10px] font-medium text-slate-500">Cache / 1M</div>
+                  <div class="text-xs font-bold text-slate-900">$${m.cachePerM.toFixed(2)}</div>
+                </div>
+              </div>
+
+              <p class="mt-3 text-xs text-slate-600 leading-relaxed">
+                <strong class="text-slate-800">Best for:</strong> ${escapeHtml(m.bestFor)}
+              </p>
+
+              <!-- Pros & Cons -->
+              <div class="mt-4 pt-3.5 border-t border-slate-200/80 space-y-3">
+                <div>
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 mb-1">Pros</div>
+                  <ul class="space-y-1">
+                    ${m.pros.map(p => `
+                      <li class="flex items-start gap-1.5 text-xs text-slate-700 leading-snug">
+                        <span class="text-emerald-600 font-bold shrink-0">+</span>
+                        <span>${escapeHtml(p)}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+
+                <div>
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-rose-700 mb-1">Cons</div>
+                  <ul class="space-y-1">
+                    ${m.cons.map(c => `
+                      <li class="flex items-start gap-1.5 text-xs text-slate-600 leading-snug">
+                        <span class="text-rose-500 font-bold shrink-0">–</span>
+                        <span>${escapeHtml(c)}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function updateMonthlyEstimator() {
+      const vol = state.monthlyHubs;
+      const neonAvg = PRICING_MODELS[0].estimates.standard.avg; // $0.60
+      const opusLargeAvg = PRICING_MODELS[2].estimates.large.avg; // $2.76
+
+      const hybridTotal = Math.round((vol * 0.8 * neonAvg) + (vol * 0.2 * opusLargeAvg));
+      const neonTotal = Math.round(vol * neonAvg);
+      const opusTotal = Math.round(vol * opusLargeAvg);
+
+      const labelEl = document.getElementById('monthlyVolumeLabel');
+      const hybridEl = document.getElementById('estHybridCost');
+      const neonEl = document.getElementById('estNeonCost');
+      const opusEl = document.getElementById('estOpusCost');
+
+      if (labelEl) labelEl.textContent = `${vol} hubs / mo`;
+      if (hybridEl) hybridEl.textContent = `$${hybridTotal}`;
+      if (neonEl) neonEl.textContent = `$${neonTotal}`;
+      if (opusEl) opusEl.textContent = `$${opusTotal}`;
+    }
+
+    // =========================================================================
+    // LIVE INTERACTIVE PREVIEW MODAL (DECK CONTROLLER)
+    // =========================================================================
+    function openPreviewDeck(deckList, startIndex = 0) {
+      if (!deckList || deckList.length === 0) return;
+      state.activeDeck = deckList;
+      state.activeDeckIndex = Math.max(0, Math.min(startIndex, deckList.length - 1));
+
+      const modal = document.getElementById('previewModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      renderModalContent();
+    }
+
+    function openPreviewById(hubId, scope = 'top') {
+      let deck;
+      if (scope === 'intake') {
+        deck = STUDY_HUBS.filter(h => h.tier === 'intake');
+      } else if (scope === 'top') {
+        deck = STUDY_HUBS.filter(h => h.tier === 'intake' || h.tier === 'flagship');
+      } else {
+        deck = getFilteredHubs();
+      }
+      const idx = deck.findIndex(h => h.id === hubId);
+      openPreviewDeck(deck, idx >= 0 ? idx : 0);
+    }
+
+    function renderModalContent() {
+      const hub = state.activeDeck[state.activeDeckIndex];
+      if (!hub) return;
+
+      const pMeta = PLATFORM_LABELS[hub.platform];
+
+      // Header text
+      document.getElementById('modalTitle').textContent = hub.title;
+      document.getElementById('modalSubtitle').textContent = `${hub.subject} • ${pMeta.label}`;
+      document.getElementById('modalDeckCounter').textContent = `${state.activeDeckIndex + 1} / ${state.activeDeck.length}`;
+      document.getElementById('modalOpenTabLink').href = hub.url;
+      document.getElementById('modalUrlPreview').textContent = hub.url;
+      document.getElementById('modalNoteText').textContent = hub.inputSummary
+        ? `Intake Pipeline Input: ${hub.inputSummary}`
+        : hub.description;
+
+      // Copy button binding
+      document.getElementById('modalCopyBtn').onclick = () => copyToClipboard(hub.url, `Copied link for ${hub.title}`);
+
+      const iframeWrapper = document.getElementById('iframeWrapper');
+      const iframe = document.getElementById('previewIframe');
+      const loader = document.getElementById('iframeLoader');
+      const fallback = document.getElementById('externalFallbackCard');
+      const vpToggle = document.getElementById('viewportToggleGroup');
+
+      if (pMeta.embeddable) {
+        // Show live interactive GitHub Pages hub right inside the modal!
+        fallback.classList.add('hidden');
+        iframeWrapper.classList.remove('hidden');
+        vpToggle.classList.remove('hidden');
+        vpToggle.classList.add('md:flex');
+        loader.classList.remove('hidden');
+
+        iframe.onload = () => {
+          loader.classList.add('hidden');
+        };
+        iframe.src = hub.url;
+        applyViewportMode();
+      } else {
+        // Google Sites / Gemini Share -> clean launch card (no broken iframe wall)
+        iframe.src = 'about:blank';
+        loader.classList.add('hidden');
+        iframeWrapper.classList.add('hidden');
+        vpToggle.classList.add('hidden');
+        vpToggle.classList.remove('md:flex');
+
+        document.getElementById('fallbackPlatformTag').textContent = pMeta.label;
+        document.getElementById('fallbackTitle').textContent = hub.title;
+        document.getElementById('fallbackDesc').textContent = hub.description;
+        document.getElementById('fallbackLaunchBtn').href = hub.url;
+
+        // Show real live screenshot inside the modal preview card as well
+        const shots = getLiveScreenshotUrls(hub.url);
+        const fbImg = document.getElementById('fallbackPreviewImg');
+        if (fbImg) {
+          fbImg.onerror = () => {
+            if (fbImg.src !== shots.fallback) fbImg.src = shots.fallback;
+          };
+          fbImg.src = shots.primary;
+        }
+        fallback.classList.remove('hidden');
+      }
+    }
+
+    function applyViewportMode() {
+      const iframe = document.getElementById('previewIframe');
+      const desktopBtn = document.getElementById('vpDesktopBtn');
+      const mobileBtn = document.getElementById('vpMobileBtn');
+
+      if (state.viewportMode === 'mobile') {
+        iframe.style.width = '390px';
+        iframe.style.height = '94%';
+        iframe.classList.add('rounded-3xl', 'shadow-2xl', 'border-4', 'border-slate-800');
+        mobileBtn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+        mobileBtn.classList.remove('text-slate-600');
+        desktopBtn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+        desktopBtn.classList.add('text-slate-600');
+      } else {
+        iframe.style.width = '100%';
+        iframe.style.height = '100%';
+        iframe.classList.remove('rounded-3xl', 'shadow-2xl', 'border-4', 'border-slate-800');
+        desktopBtn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+        desktopBtn.classList.remove('text-slate-600');
+        mobileBtn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+        mobileBtn.classList.add('text-slate-600');
+      }
+    }
+
+    function closePreviewModal() {
+      const modal = document.getElementById('previewModal');
+      const iframe = document.getElementById('previewIframe');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      iframe.src = 'about:blank';
+    }
+
+    function stepDeck(delta) {
+      if (!state.activeDeck.length) return;
+      state.activeDeckIndex = (state.activeDeckIndex + delta + state.activeDeck.length) % state.activeDeck.length;
+      renderModalContent();
+    }
+
+    // =========================================================================
+    // FILTER & VIEW HANDLERS
+    // =========================================================================
+    function setSubjectFilter(subjectKey) {
+      state.subject = subjectKey;
+      renderSubjectFilters();
+      renderDirectory();
+    }
+
+    function resetAllFilters() {
+      state.search = '';
+      state.subject = 'All';
+      state.platform = 'all';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('platformSelect').value = 'all';
+      renderSubjectFilters();
+      renderDirectory();
+    }
+
+    // =========================================================================
+    // INITIALIZATION & EVENT LISTENERS
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('totalCountHeading').textContent = STUDY_HUBS.length;
+
+      renderIntakeDemos();
+      renderSubjectFilters();
+      renderDirectory();
+      renderPricingCards();
+      updateMonthlyEstimator();
+
+      // Pricing scenario toggle (Standard <10 pages vs Large Study Guide 10–30+ pages)
+      const scenarioStdBtn = document.getElementById('scenarioStandardBtn');
+      const scenarioLargeBtn = document.getElementById('scenarioLargeBtn');
+      if (scenarioStdBtn && scenarioLargeBtn) {
+        scenarioStdBtn.addEventListener('click', () => {
+          state.pricingScenario = 'standard';
+          scenarioStdBtn.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer';
+          scenarioLargeBtn.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+          renderPricingCards();
+        });
+        scenarioLargeBtn.addEventListener('click', () => {
+          state.pricingScenario = 'large';
+          scenarioLargeBtn.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer';
+          scenarioStdBtn.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+          renderPricingCards();
+        });
+      }
+
+      // Monthly volume estimator slider
+      const volumeSlider = document.getElementById('monthlyVolumeSlider');
+      if (volumeSlider) {
+        volumeSlider.addEventListener('input', (e) => {
+          state.monthlyHubs = Number(e.target.value) || 40;
+          updateMonthlyEstimator();
+        });
+      }
+
+      // Search input
+      document.getElementById('searchInput').addEventListener('input', (e) => {
+        state.search = e.target.value;
+        renderDirectory();
+      });
+
+      // Platform filter select
+      document.getElementById('platformSelect').addEventListener('change', (e) => {
+        state.platform = e.target.value;
+        renderDirectory();
+      });
+
+      // Reset button
+      document.getElementById('resetFiltersBtn').addEventListener('click', resetAllFilters);
+
+      // View mode switcher
+      const gridBtn = document.getElementById('viewGridBtn');
+      const listBtn = document.getElementById('viewListBtn');
+      gridBtn.addEventListener('click', () => {
+        state.viewMode = 'grid';
+        gridBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer';
+        listBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        renderDirectory();
+      });
+      listBtn.addEventListener('click', () => {
+        state.viewMode = 'list';
+        listBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer';
+        gridBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        renderDirectory();
+      });
+
+      // Tour Launch buttons (opens live interactive showcase hubs)
+      const topShowcaseDeck = () => STUDY_HUBS.filter(h => (h.tier === 'intake' || h.tier === 'flagship') && PLATFORM_LABELS[h.platform].embeddable);
+      const intakeOnlyDeck = () => STUDY_HUBS.filter(h => h.tier === 'intake');
+
+      document.getElementById('launchTourBtn').addEventListener('click', () => openPreviewDeck(topShowcaseDeck(), 0));
+      document.getElementById('tourIntakeBtn').addEventListener('click', () => openPreviewDeck(intakeOnlyDeck(), 0));
+
+      // Modal Controls
+      document.getElementById('modalCloseBtn').addEventListener('click', closePreviewModal);
+      document.getElementById('modalPrevBtn').addEventListener('click', () => stepDeck(-1));
+      document.getElementById('modalNextBtn').addEventListener('click', () => stepDeck(1));
+      document.getElementById('fallbackNextBtn').addEventListener('click', () => stepDeck(1));
+
+      document.getElementById('vpDesktopBtn').addEventListener('click', () => {
+        state.viewportMode = 'desktop';
+        applyViewportMode();
+      });
+      document.getElementById('vpMobileBtn').addEventListener('click', () => {
+        state.viewportMode = 'mobile';
+        applyViewportMode();
+      });
+
+      // Click outside modal content to close
+      document.getElementById('previewModal').addEventListener('click', (e) => {
+        if (e.target.id === 'previewModal') closePreviewModal();
+      });
+
+      // Keyboard navigation when Preview Deck is open
+      document.addEventListener('keydown', (e) => {
+        const modalOpen = !document.getElementById('previewModal').classList.contains('hidden');
+        if (!modalOpen) return;
+        if (e.key === 'Escape') closePreviewModal();
+        if (e.key === 'ArrowRight') stepDeck(1);
+        if (e.key === 'ArrowLeft') stepDeck(-1);
+      });
+    });
+  </script>
+</body>
+</html>
