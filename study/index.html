@@ -311,6 +311,11 @@ h1 span{margin-inline:auto;padding-right:0}
 .sheet{width:min(58cqw,64cqh)}
 .one .phone{--w:min(50cqw,38.6cqh);right:5%;top:8%}
 }
+@media (min-width:560px) and (max-width:859px){
+/* 19 pages in rows of three: the last card fills the row */
+.wall:not(:has(li[hidden])) .yours{grid-column:span 2}
+.wall:not(:has(li[hidden])) .yours a{aspect-ratio:2.8}
+}
 @media (max-width:719px){
 .form{grid-template-columns:1fr;gap:20px;padding:26px 24px}
 .form h3{font-size:clamp(17px,5.500vw,28px)}
@@ -469,7 +474,7 @@ h1 span{margin-inline:auto;padding-right:0}
     <article class="form leo">
       <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>Subject <br>pages</h3>
       <div class="time"><span class="clock" style="--m:6" aria-hidden="true"></span><span class="num">6</span><span class="unit">minutes,<br>on average</span></div>
-      <div><div class="cost"><span class="num">80¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:16%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Up to $1.50</p></div>
+      <div><div class="cost"><span class="num">80¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:16%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Usually under $1.50</p></div>
     </article>
     <article class="form sam">
       <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>Study <br>guides</h3>
@@ -479,7 +484,7 @@ h1 span{margin-inline:auto;padding-right:0}
     <article class="form test">
       <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>SAT &amp; ACT <br>homework</h3>
       <div class="time"><span class="clock" style="--m:4" aria-hidden="true"></span><span class="num">4</span><span class="unit">minutes,<br>on average</span></div>
-      <div><div class="cost"><span class="num">70¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:14%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Up to $1.50</p></div>
+      <div><div class="cost"><span class="num">70¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:14%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Usually under $1.50</p></div>
     </article>
   </div>
   <div class="half">
@@ -487,7 +492,7 @@ h1 span{margin-inline:auto;padding-right:0}
       <div class="bill"><div><h3>Setup fee</h3><p>One time</p></div><div class="year" aria-hidden="true"><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
       <div class="bill"><div><h3>Subscription</h3><p>Monthly</p></div><div class="year" aria-hidden="true"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div></div>
     </div>
-    <div class="hundreds"><div class="piles" aria-hidden="true"><div><img src="img/more/plant-cell.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/word-quiz.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/western-states.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-geometry.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/spanish-final.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/thirteen-colonies.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/geometry-final.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/algebra-1.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/twelve-angry-men.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/cell-organelles.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/credit-and-cards.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"></div></div><h3><b>100s</b> of pages<br>made for<br>real students</h3></div>
+    <div class="hundreds"><div class="piles" aria-hidden="true"><div><img src="img/more/western-states.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/word-quiz.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-geometry.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/fifth-grade-math.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/algebra-quiz.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/credit-and-cards.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/geometry-cheat-sheet.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/act-math.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/twelve-angry-men.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/algebra-practice.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/quadratics.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"></div></div><h3><b>50+</b> pages<br>made for<br>real students</h3></div>
   </div>
 </div></section>
 
@@ -514,40 +519,30 @@ h1 span{margin-inline:auto;padding-right:0}
 
 <section class="more"><div class="wrap">
   <h2>Take a look</h2>
-  <div class="chips" role="group" aria-label="Which pages to show"><button type="button" data-k="" aria-pressed="true">All 29</button><button type="button" data-k="math" aria-pressed="false">Math</button><button type="button" data-k="science" aria-pressed="false">Science</button><button type="button" data-k="test" aria-pressed="false">SAT &amp; ACT</button><button type="button" data-k="words" aria-pressed="false">English, history &amp; more</button></div>
+  <div class="chips" role="group" aria-label="Which pages to show"><button type="button" data-k="" aria-pressed="true">All 19</button><button type="button" data-k="math" aria-pressed="false">Math &amp; science</button><button type="button" data-k="test" aria-pressed="false">SAT &amp; ACT</button><button type="button" data-k="words" aria-pressed="false">English &amp; more</button></div>
   <ul class="wall" id="wall">
-    <li data-k="science"><a href="try/plant-cell/" target="_blank" rel="noopener"><img src="img/more/plant-cell.webp" width="640" height="480" alt="" loading="lazy"><b>Plant cell</b><span>Science</span></a></li>
     <li data-k="words"><a href="try/western-states/" target="_blank" rel="noopener"><img src="img/more/western-states.webp" width="640" height="480" alt="" loading="lazy"><b>Western states</b><span>Geography</span></a></li>
-    <li data-k="science"><a href="try/chemistry-final/" target="_blank" rel="noopener"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><b>Chemistry final</b><span>Science</span></a></li>
+    <li data-k="math"><a href="try/chemistry-final/" target="_blank" rel="noopener"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><b>Chemistry final</b><span>Science</span></a></li>
     <li data-k="test"><a href="try/sat-geometry/" target="_blank" rel="noopener"><img src="img/more/sat-geometry.webp" width="640" height="480" alt="" loading="lazy"><b>SAT geometry</b><span>SAT</span></a></li>
-    <li data-k="words"><a href="try/spanish-final/" target="_blank" rel="noopener"><img src="img/more/spanish-final.webp" width="640" height="480" alt="" loading="lazy"><b>Spanish final</b><span>Spanish</span></a></li>
-    <li data-k="words"><a href="try/thirteen-colonies/" target="_blank" rel="noopener"><img src="img/more/thirteen-colonies.webp" width="640" height="480" alt="" loading="lazy"><b>Thirteen colonies</b><span>History</span></a></li>
-    <li data-k="math"><a href="try/geometry-final/" target="_blank" rel="noopener"><img src="img/more/geometry-final.webp" width="640" height="480" alt="" loading="lazy"><b>Geometry final</b><span>Math</span></a></li>
-    <li data-k="test"><a href="try/act-science/" target="_blank" rel="noopener"><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><b>ACT Science</b><span>ACT</span></a></li>
     <li data-k="words"><a href="try/word-quiz/" target="_blank" rel="noopener"><img src="img/more/word-quiz.webp" width="640" height="480" alt="" loading="lazy"><b>Word quiz</b><span>English</span></a></li>
-    <li data-k="science"><a href="try/cell-organelles/" target="_blank" rel="noopener"><img src="img/more/cell-organelles.webp" width="640" height="480" alt="" loading="lazy"><b>Cell organelles</b><span>Science</span></a></li>
-    <li data-k="math"><a href="try/what-is-a-function/" target="_blank" rel="noopener"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><b>What is a function?</b><span>Math</span></a></li>
     <li data-k="words"><a href="try/twelve-angry-men/" target="_blank" rel="noopener"><img src="img/more/twelve-angry-men.webp" width="640" height="480" alt="" loading="lazy"><b>Twelve Angry Men</b><span>English</span></a></li>
-    <li data-k="test"><a href="try/sat-math/" target="_blank" rel="noopener"><img src="img/more/sat-math.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Math</b><span>SAT</span></a></li>
-    <li data-k="science"><a href="try/organic-molecules/" target="_blank" rel="noopener"><img src="img/more/organic-molecules.webp" width="640" height="480" alt="" loading="lazy"><b>Organic molecules</b><span>Science</span></a></li>
-    <li data-k="math"><a href="try/congruent-triangles/" target="_blank" rel="noopener"><img src="img/more/congruent-triangles.webp" width="640" height="480" alt="" loading="lazy"><b>Congruent triangles</b><span>Math</span></a></li>
+    <li data-k="math"><a href="try/what-is-a-function/" target="_blank" rel="noopener"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><b>What is a function?</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-science/" target="_blank" rel="noopener"><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><b>ACT Science</b><span>ACT</span></a></li>
     <li data-k="words"><a href="try/credit-and-cards/" target="_blank" rel="noopener"><img src="img/more/credit-and-cards.webp" width="640" height="480" alt="" loading="lazy"><b>Credit and cards</b><span>Finance</span></a></li>
+    <li data-k="test"><a href="try/sat-math/" target="_blank" rel="noopener"><img src="img/more/sat-math.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Math</b><span>SAT</span></a></li>
     <li data-k="math"><a href="try/algebra-practice/" target="_blank" rel="noopener"><img src="img/more/algebra-practice.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra practice</b><span>Math</span></a></li>
     <li data-k="test"><a href="try/act-math/" target="_blank" rel="noopener"><img src="img/more/act-math.webp" width="640" height="480" alt="" loading="lazy"><b>ACT Math</b><span>ACT</span></a></li>
-    <li data-k="math"><a href="try/geometry-cheat-sheet/" target="_blank" rel="noopener"><img src="img/more/geometry-cheat-sheet.webp" width="640" height="480" alt="" loading="lazy"><b>Geometry cheat sheet</b><span>Math</span></a></li>
-    <li data-k="test"><a href="try/sat-mixed/" target="_blank" rel="noopener"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"><b>SAT mix</b><span>SAT</span></a></li>
     <li data-k="math"><a href="try/fifth-grade-math/" target="_blank" rel="noopener"><img src="img/more/fifth-grade-math.webp" width="640" height="480" alt="" loading="lazy"><b>Fifth grade math</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/sat-mixed/" target="_blank" rel="noopener"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"><b>SAT mix</b><span>SAT</span></a></li>
+    <li data-k="math"><a href="try/geometry-cheat-sheet/" target="_blank" rel="noopener"><img src="img/more/geometry-cheat-sheet.webp" width="640" height="480" alt="" loading="lazy"><b>Geometry cheat sheet</b><span>Math</span></a></li>
     <li data-k="test"><a href="try/act-graphs/" target="_blank" rel="noopener"><img src="img/more/act-graphs.webp" width="640" height="480" alt="" loading="lazy"><b>ACT graphs and tables</b><span>ACT</span></a></li>
-    <li data-k="math"><a href="try/domain-and-range/" target="_blank" rel="noopener"><img src="img/more/domain-and-range.webp" width="640" height="480" alt="" loading="lazy"><b>Domain and range</b><span>Math</span></a></li>
-    <li data-k="science"><a href="try/organic-molecules-test/" target="_blank" rel="noopener"><img src="img/more/organic-molecules-test.webp" width="640" height="480" alt="" loading="lazy"><b>Organic molecules test</b><span>Science</span></a></li>
-    <li data-k="test"><a href="try/sat-reading-writing/" target="_blank" rel="noopener"><img src="img/more/sat-reading-writing.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Reading and Writing</b><span>SAT</span></a></li>
-    <li data-k="math"><a href="try/algebra-1/" target="_blank" rel="noopener"><img src="img/more/algebra-1.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra 1</b><span>Math</span></a></li>
     <li data-k="math"><a href="try/quadratics/" target="_blank" rel="noopener"><img src="img/more/quadratics.webp" width="640" height="480" alt="" loading="lazy"><b>Quadratics</b><span>Math</span></a></li>
-    <li data-k="test"><a href="try/act-english/" target="_blank" rel="noopener"><img src="img/more/act-english.webp" width="640" height="480" alt="" loading="lazy"><b>ACT English</b><span>ACT</span></a></li>
+    <li data-k="test"><a href="try/sat-reading-writing/" target="_blank" rel="noopener"><img src="img/more/sat-reading-writing.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Reading and Writing</b><span>SAT</span></a></li>
     <li data-k="math"><a href="try/algebra-quiz/" target="_blank" rel="noopener"><img src="img/more/algebra-quiz.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra quiz</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-english/" target="_blank" rel="noopener"><img src="img/more/act-english.webp" width="640" height="480" alt="" loading="lazy"><b>ACT English</b><span>ACT</span></a></li>
     <li class="yours"><a href="#contact"><h3>Yours<br>next</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
   </ul>
-  <button type="button" class="btn big" id="rest">Show all 29</button>
+  <button type="button" class="btn big" id="rest">Show all 19</button>
 </div></section>
 
 <section class="talk" id="contact">
@@ -561,7 +556,7 @@ h1 span{margin-inline:auto;padding-right:0}
 </main>
 
 <footer><div class="wrap">
-  <p>© 2026 <a href="https://www.cura-concept.com/">Cura Concept</a></p>
+  <p>© <a href="https://www.cura-concept.com/">Cura Concept</a></p>
   <p>All student names shown are made up. SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is connected with Cura Concept.</p>
 </div></footer>
 

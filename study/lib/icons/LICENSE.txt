@@ -1,3 +1,0 @@
-ph-*.woff2: Phosphor Icons, MIT License, https://phosphoricons.com
-fa-solid.woff2: Font Awesome Free 6.5.1, SIL OFL 1.1, https://fontawesome.com/license/free
-(only the icons used here)
