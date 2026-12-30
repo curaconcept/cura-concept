@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050505">
+<title>Cura Study | Study pages made for each student</title>
+<meta name="description" content="Study pages made for each student, with your logo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cura-concept.com/study/">
+<meta property="og:title" content="Cura Study">
+<meta property="og:description" content="Study pages made for each student, with your logo.">
+<meta property="og:image" content="https://www.cura-concept.com/study/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050505'/%3E%3Cpath d='M20.5 11.2a7 7 0 1 0 0 9.6' fill='none' stroke='%23fff' stroke-width='4.6'/%3E%3Ccircle cx='25' cy='21.6' r='2.5' fill='%2334d399'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050505;--dim:#b8b8b8;--green:#34d399;--ink:#0a0a0a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:#fff;font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,figure{margin:0;padding:0}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.96}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.wrap{max-width:clamp(1312px,76vw,1560px);margin-inline:auto;padding-inline:max(3.4vw,16px)}
+.fade{background:linear-gradient(90deg,#fff 30%,#8a8a8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border:0;border-radius:32px;background:#fff;color:var(--ink);font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:#d9d9d9}
+.btn:active{transform:scale(.97)}
+.btn.big{min-height:62px;padding:14px 36px;font-size:19px}
+.btn svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:background .3s}
+.js .bar:not(.on){background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.logo{display:flex;align-items:center;min-height:44px;font:800 25px/1 Syne,sans-serif;letter-spacing:-.05em;text-decoration:none}
+.bar .btn{min-height:44px;padding:8px 20px;font-size:15px}
+
+/* a phone, drawn from its width */
+.phone{--w:270px;position:relative;width:var(--w);padding:calc(var(--w)*.034);border-radius:calc(var(--w)*.15);background:#0b0b0d;box-shadow:0 0 0 1.5px #55555c,0 34px 70px -8px rgba(0,0,0,.5)}
+.phone .in{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:calc(var(--w)*.118);background:#fff}
+.phone .in::before{content:"";flex:none;height:calc(var(--w)*.12);background:#fff}
+.phone::after{content:"";position:absolute;left:50%;top:calc(var(--w)*.066);width:calc(var(--w)*.27);height:calc(var(--w)*.07);translate:-50% 0;border-radius:99px;background:#0b0b0d}
+.phone img{width:100%}
+
+/* hero, on the dotted landscape of cura-concept.com */
+.hero{position:relative;overflow:hidden;overflow:clip;margin-top:-68px;padding-top:68px}
+.hero .wrap>div{position:relative}
+.hero .wrap>:first-child{z-index:1;width:100%;container-type:inline-size}
+.wave{position:absolute;inset:auto 0 0;width:100%;height:80%;-webkit-mask:linear-gradient(#0000,#000 24% 74%,#0000);mask:linear-gradient(#0000,#000 24% 74%,#0000)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1fr);gap:clamp(30px,4.6vw,70px);align-items:center;min-height:min(820px,calc(100svh - 68px));padding-block:28px 64px}
+h1{font-size:clamp(46px,6.8vw,98px);font-size:min(17.5cqw,122px)}
+h1 span{display:block;width:max-content;padding:0 .05em .06em 0}
+.hero p{max-width:21em;margin:26px 0 34px;font-size:clamp(19px,1.75vw,24px);line-height:1.4;color:#dedede;text-wrap:balance}
+
+/* class notes on one side, the finished page on the other */
+.morph{--x:50%;position:relative;touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.morph::before{content:"";position:absolute;z-index:-1;inset:-8%;background:radial-gradient(38% 42% at 18% 24%,#7c3aed,#0000),radial-gradient(42% 42% at 84% 76%,#f59e0b,#0000),radial-gradient(40% 38% at 80% 14%,#0ea5e9,#0000),radial-gradient(40% 40% at 16% 84%,#10b981,#0000);filter:blur(44px);opacity:.6}
+.morph .in{position:relative;aspect-ratio:1000/960;overflow:hidden;border-radius:26px;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 40px 90px rgba(0,0,0,.55)}
+.morph img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.morph .note{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.morph .in::after{content:"";position:absolute;inset:0 auto;left:var(--x);width:4px;margin-left:-2px;background:var(--green);box-shadow:0 0 26px 5px rgba(16,185,129,.75)}
+.knob{position:absolute;left:var(--x);top:55.2%;width:56px;height:56px;margin:-28px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.35);cursor:ew-resize}
+.knob svg{width:28px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* four steps, a deck of cards */
+.how{padding-block:clamp(56px,8vw,120px) clamp(40px,6vw,90px)}
+h2{font-size:clamp(38px,6.6vw,92px);margin-bottom:clamp(26px,4vw,54px);text-wrap:balance}
+.deck{display:grid;gap:24px;list-style:none}
+.step{position:sticky;top:calc(80px + var(--n)*12px);display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1fr);height:clamp(480px,calc(100svh - 150px),640px);overflow:hidden;border-radius:38px;color:var(--ink);box-shadow:0 -14px 40px rgba(0,0,0,.35)}
+.words{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,3.4vw,50px);padding-right:0}
+.words i{display:grid;place-items:center;width:58px;height:58px;border:2.5px solid currentColor;border-radius:50%;font:800 26px/1 Syne,sans-serif;font-variant-numeric:lining-nums}
+.words h3{font-size:clamp(28px,3.2vw,44px)}
+.words p{margin-top:18px;font-size:clamp(17px,1.5vw,21px);line-height:1.4;font-weight:500;text-wrap:balance}
+.show{position:relative;container-type:size}
+.one{--n:0;background:#ffc940}
+.two{--n:1;background:linear-gradient(120deg,#0b7a70,#4338ca 52%,#7c3aed);color:#fff}
+.three{--n:2;background:#3ddc9f}
+.four{--n:3;--mood:#ffd9de;background:var(--mood);transition:background .5s}
+
+/* 1: paper and a phone camera */
+.sheet{position:absolute;width:min(50cqw,56cqh);border-radius:4px;box-shadow:0 16px 38px rgba(70,42,0,.32);transition:transform .9s cubic-bezier(.2,.9,.3,1)}
+.sheet:nth-child(1){left:-3%;top:26%;transform:rotate(-15deg)}
+.sheet:nth-child(2){left:12%;top:11%;transform:rotate(-4deg)}
+.sheet:nth-child(3){left:29%;top:22%;transform:rotate(7deg)}
+.one .phone{--w:min(37cqw,39.4cqh);position:absolute;right:7%;top:11%;transition:transform .9s .2s cubic-bezier(.2,.9,.3,1)}
+.one .phone .in{background:#000}
+.one .phone .in::before,.one .phone::after{display:none}
+.shot{position:relative;overflow:hidden}
+.shot::before{content:"";position:absolute;z-index:1;inset:8% 7% 9%;background:linear-gradient(#fff,#fff) 0 0,linear-gradient(#fff,#fff) 0 0,linear-gradient(#fff,#fff) 100% 0,linear-gradient(#fff,#fff) 100% 0,linear-gradient(#fff,#fff) 0 100%,linear-gradient(#fff,#fff) 0 100%,linear-gradient(#fff,#fff) 100% 100%,linear-gradient(#fff,#fff) 100% 100%;background-size:26px 3px,3px 26px;background-repeat:no-repeat}
+.shot::after{content:"";position:absolute;inset:0;background:#fff;opacity:0}
+.shutter{display:grid;place-items:center;height:calc(var(--w)*.33)}
+.shutter::before{content:"";width:calc(var(--w)*.17);aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 0 calc(var(--w)*.018) #000,0 0 0 calc(var(--w)*.034) #fff}
+
+/* 2: from blueprint to page */
+.win{position:absolute;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 30px 70px rgba(4,4,40,.5)}
+.win::before{content:"";display:block;height:32px;background:radial-gradient(circle,#b3bccb 5px,#0000 5.6px) 12px 50%/18px 100% no-repeat,radial-gradient(circle,#b3bccb 5px,#0000 5.6px) 30px 50%/18px 100% no-repeat,radial-gradient(circle,#b3bccb 5px,#0000 5.6px) 48px 50%/18px 100% no-repeat,#eceff4}
+.two .win{left:3%;top:11%;width:max(104cqw,116cqh)}
+@property --p{syntax:"<percentage>";inherits:true;initial-value:100%}
+.plan{position:relative;--p:100%}
+.plan img{width:100%}
+.plan .made{position:absolute;inset:0;height:100%;clip-path:inset(0 0 calc(100% - var(--p)) 0)}
+.plan::after{content:"";position:absolute;inset:auto 0;top:var(--p);height:4px;margin-top:-4px;background:var(--green);box-shadow:0 0 30px 8px rgba(52,211,153,.7)}
+.ok{position:absolute;display:grid;place-items:center;width:clamp(34px,7cqw,50px);aspect-ratio:1;border-radius:50%;background:var(--green);color:var(--ink);box-shadow:0 0 0 5px rgba(52,211,153,.35),0 8px 20px rgba(0,0,0,.3)}
+.ok svg,.sent svg{width:55%;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* 3: the email with the button */
+.three .win{right:-9%;top:-9%;width:max(84cqw,72cqh);opacity:.95}
+.mail{position:absolute;left:5%;bottom:15%;width:min(86cqw,110cqh)}
+.mail img{width:100%;border-radius:18px;box-shadow:0 34px 70px rgba(0,40,24,.45)}
+.hand{position:absolute;left:47.5%;top:66%;width:clamp(34px,6.4cqw,46px);filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+.sent{position:absolute;right:-2%;top:-13%;display:flex;align-items:center;gap:10px;padding:13px 22px 13px 16px;border-radius:32px;background:var(--ink);color:#fff;font-weight:600;font-size:clamp(16px,2.8cqw,20px);box-shadow:0 14px 34px rgba(0,30,18,.4)}
+.sent svg{width:24px;color:var(--green)}
+
+/* 4: the student's phone */
+.four .phone{--w:min(76cqw,62cqh);position:absolute;left:50%;bottom:6%;translate:-50% 0}
+.lab{position:relative}
+.lab b{position:absolute;left:0;right:0;top:57.18%;height:34.62%;background:url(img/ph.webp) 0 calc(var(--v)*100%/12)/100% 1300%}
+.lab input{position:absolute;left:41%;top:84.6%;width:49.4%;height:10%;margin:0;opacity:0;cursor:grab;touch-action:pan-y}
+.lab input:focus-visible+span{outline:3px solid #0a0a0a;outline-offset:3px}
+.lab span{position:absolute;left:calc(48.4% + var(--v)*3.16%);top:90%;width:15%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:rgba(15,23,42,.2);border:2px solid rgba(15,23,42,.5);pointer-events:none;transition:left .25s}
+
+/* three to try */
+.try{padding-block:clamp(40px,6vw,90px)}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kind{position:relative;display:flex;flex-direction:column;align-items:flex-start;height:clamp(560px,49vw,680px);overflow:hidden;padding:clamp(24px,2.5vw,36px);border-radius:38px;color:var(--ink)}
+.kind h3{font-size:clamp(20px,2.02vw,29px)}
+.kind p{margin:12px 0 20px;font-size:18px;font-weight:500}
+.kind .go{display:flex;flex-wrap:wrap;gap:10px}
+.kind .btn{background:var(--ink);color:#fff}
+.kind .btn:hover{background:#333}
+.kind .phone{--w:min(100%,280px);--w:clamp(210px,21vw,280px);flex:none;align-self:center;margin-top:30px;transition:transform .9s cubic-bezier(.2,.9,.3,1)}
+.kind .phone img{transition:transform 5s cubic-bezier(.3,0,.3,1)}
+.leo{background:#8fdcff}
+.sam{background:#6236ef;color:#fff}
+.sam .btn{background:#fff;color:var(--ink)}
+.sam .btn:hover{background:#dcdcdc}
+.test{background:#ff9d47}
+
+/* contact */
+.talk{position:relative;overflow:hidden;overflow:clip;text-align:center}
+.talk .wrap{position:relative;padding-block:clamp(84px,13vw,190px)}
+.talk h2{font-size:clamp(34px,10vw,132px);margin-bottom:clamp(28px,3.4vw,48px)}
+.mailto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin-top:26px;font-size:18px;font-weight:500}
+.mailto button{min-height:44px;padding:6px 18px;border:1.5px solid rgba(255,255,255,.4);border-radius:24px;background:rgba(5,5,5,.7);font-size:15px;font-weight:600;cursor:pointer}
+.mailto button:hover{border-color:#fff}
+footer{padding-block:26px 34px;border-top:1px solid rgba(255,255,255,.14);color:var(--dim);font-size:13.5px;line-height:1.6}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px}
+footer p{max-width:78ch}
+footer a{display:inline-block;padding-block:6px;margin-block:-6px;color:#fff;text-underline-offset:4px}
+
+/* motion */
+@media (prefers-reduced-motion:no-preference){
+.js .step:not(.on) .sheet{transform:translateY(90cqh) rotate(0)}
+.js .step:not(.on) .phone{transform:translateY(100cqh)}
+.one.on .shot::after{animation:flash .5s 1.2s ease-out}
+.js .two:not(.on) .plan{--p:0%}
+.two.on .plan{animation:make 7s 3 ease-in-out both}
+.two.on .ok{animation:7s 3 both}
+.two.on .ok:nth-of-type(1){animation-name:tick1}.two.on .ok:nth-of-type(2){animation-name:tick2}.two.on .ok:nth-of-type(3){animation-name:tick3}
+.three.on .hand{animation:press 6.5s 3 cubic-bezier(.4,0,.2,1) both}
+.three.on .sent{animation:sent 6.5s 3 both}
+.js .kind:not(.on) .phone{transform:translateY(45%)}
+}
+@keyframes flash{0%{opacity:1}100%{opacity:0}}
+@keyframes make{0%,4%{--p:0%}50%,100%{--p:100%}}
+@keyframes tick1{0%,25%{opacity:0;scale:.3}31%,100%{opacity:1;scale:1}}@keyframes tick2{0%,33%{opacity:0;scale:.3}39%,100%{opacity:1;scale:1}}@keyframes tick3{0%,44%{opacity:0;scale:.3}50%,100%{opacity:1;scale:1}}
+@keyframes press{0%,6%{transform:translate(190%,330%)}32%{transform:none}37%{transform:scale(.8)}42%,100%{transform:none}}
+@keyframes sent{0%,40%{opacity:0;transform:translateY(28px) scale(.8)}47%,100%{opacity:1;transform:none}}
+@media (hover:hover){.kind:hover .phone img{transform:translateY(var(--to))}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media (max-width:999px){
+.kinds{grid-template-columns:1fr}
+.kind{height:420px;padding-right:46%}
+.kind h3{font-size:clamp(25px,4.3vw,38px)}
+.kind .phone{--w:clamp(190px,33vw,270px);position:absolute;right:6%;top:36px;margin:0}
+}
+@media (max-width:859px){
+.hero .wrap{grid-template-columns:1fr;justify-items:center;min-height:0;gap:44px;padding-block:34px 72px;text-align:center}
+h1 span{margin-inline:auto;padding-right:0}
+.hero p{margin:18px auto 24px;font-size:20px}
+.morph{width:100%;max-width:600px}
+.step{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);height:clamp(500px,calc(100svh - 128px),640px);border-radius:30px}
+.words{display:grid;grid-template-columns:auto 1fr;gap:0 16px;padding:24px 22px 0}
+.words i{width:44px;height:44px;font-size:20px}
+.words h3{align-self:center;font-size:clamp(21px,6.3vw,36px)}
+.words p{grid-column:1/-1;margin-top:10px}
+.show{overflow:clip;margin-top:10px}
+.four .show{-webkit-mask:linear-gradient(#0000,#000 44px);mask:linear-gradient(#0000,#000 44px)}
+.three .win{right:-12%;top:7%;width:96cqw}
+.mail{left:5%;bottom:7%;width:90cqw}
+.sent{right:-1%}
+.hand{width:38px}
+.four .phone{--w:min(74cqw,74cqh)}
+.sheet{width:min(58cqw,64cqh)}
+.one .phone{--w:min(50cqw,38.6cqh);right:5%;top:8%}
+}
+@media (max-width:559px){
+.kind{height:560px;padding:26px 24px;border-radius:30px}
+.kind h3{font-size:clamp(23px,6.9vw,38px)}
+.sent{top:-15%;gap:6px;padding:8px 15px 8px 11px;font-size:14.5px}
+.sent svg{width:18px}
+.kind .phone{--w:min(64vw,270px);position:relative;right:auto;top:auto;margin-top:28px}
+.knob{width:48px;height:48px;margin:-24px}
+.morph .in{border-radius:20px}
+}
+@media (max-height:619px){.step{position:relative;top:0}}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="logo" href="https://www.cura-concept.com/" aria-label="CURA. home page">CURA.</a>
+  <a class="btn" href="#contact">Contact us</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <canvas class="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <h1><span class="fade">Cura</span> <span class="fade">Study</span></h1>
+      <p>Study pages made for each student, with your logo.</p>
+      <a class="btn big" href="#contact">Contact us</a>
+    </div>
+    <div class="morph" id="morph">
+      <div class="in">
+        <img src="img/page.webp" width="1400" height="1344" alt="The finished study page: a colorful mole map to click through" fetchpriority="high">
+        <img class="note" src="img/note.webp" width="1400" height="1344" alt="A student's class notes: the same mole map, drawn with a pen" fetchpriority="high">
+      </div>
+      <div class="knob" id="knob" role="slider" tabindex="0" aria-label="From class notes to study page" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M9.5 8l-6 6 6 6M18.5 8l6 6-6 6"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="deck">
+    <li class="step one">
+      <div class="words"><i>1</i><div><h3>Send the notes</h3><p>Photos, a worksheet, an old quiz.</p></div></div>
+      <div class="show">
+        <img class="sheet" src="img/notes-3.webp" width="700" height="906" alt="" loading="lazy">
+        <img class="sheet" src="img/quiz-2.webp" width="700" height="906" alt="" loading="lazy">
+        <img class="sheet" src="img/notes-2.webp" width="700" height="906" alt="Handwritten class notes and a graded quiz" loading="lazy">
+        <div class="phone"><div class="in"><div class="shot"><img src="img/photo.webp" width="640" height="1280" alt="A phone taking a photo of a quiz" loading="lazy"></div><div class="shutter"></div></div></div>
+      </div>
+    </li>
+    <li class="step two">
+      <div class="words"><i>2</i><div><h3>We build the page</h3><p>AI makes it. A second AI checks the answers.</p></div></div>
+      <div class="show">
+        <div class="win"><div class="plan">
+          <img src="img/blueprint.svg" width="1000" height="800" alt="" loading="lazy">
+          <img class="made" src="img/build.webp" width="1500" height="1200" alt="Sam's Chem Lab, a study page for a chemistry final, with a logo at the top" loading="lazy">
+          <span class="ok" style="left:78%;top:29%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.7 4.700L19 7.5"/></svg></span>
+          <span class="ok" style="left:47%;top:48.5%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.7 4.700L19 7.5"/></svg></span>
+          <span class="ok" style="left:32%;top:78%"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.7 4.700L19 7.5"/></svg></span>
+        </div></div>
+      </div>
+    </li>
+    <li class="step three">
+      <div class="words"><i>3</i><div><h3>You approve it</h3><p>Nothing goes out until you say so.</p></div></div>
+      <div class="show">
+        <div class="win"><img src="img/build.webp" width="1500" height="1200" alt="" loading="lazy"></div>
+        <div class="mail">
+          <img src="img/email.webp" width="1100" height="475" alt="An email: Sam's chemistry final is ready for review, with the buttons Preview the page and Approve and Send" loading="lazy">
+          <svg class="hand" viewBox="0 0 32 40" aria-hidden="true"><path d="M3 2v29l7.6-6.8 5 11.8 6-2.5-5-11.500H27z" fill="#0a0a0a" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg>
+          <span class="sent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.7 4.700L19 7.5"/></svg>Sent to Sam</span>
+        </div>
+      </div>
+    </li>
+    <li class="step four" id="four" style="--v:2">
+      <div class="words"><i>4</i><div><h3>They learn</h3><p>On any phone, tablet or laptop.</p></div></div>
+      <div class="show">
+        <div class="phone"><div class="in"><div class="lab">
+          <img src="img/phone-ph.webp" width="780" height="1560" alt="A lab on the study page: move the slider and the liquid changes color" loading="lazy">
+          <b></b>
+          <input type="range" id="ph" min="1" max="13" value="3" aria-label="Try it: slide the pH">
+          <span></span>
+        </div></div></div>
+      </div>
+    </li>
+  </ol>
+</div></section>
+
+<section class="try"><div class="wrap">
+  <h2>Try one</h2>
+  <div class="kinds">
+    <article class="kind leo">
+      <h3>Subject<br>pages</h3><p>One unit or one quiz.</p>
+      <div class="go"><a class="btn" href="try/western-states/" target="_blank" rel="noopener">Western states <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></div>
+      <div class="phone" aria-hidden="true"><div class="in"><img src="img/phone-states.webp" width="700" height="2692" alt="" loading="lazy" style="--to:-46%"></div></div>
+    </article>
+    <article class="kind sam">
+      <h3>Study<br>guides</h3><p>Finals and big tests.</p>
+      <div class="go"><a class="btn" href="try/chemistry-final/" target="_blank" rel="noopener">Chemistry final <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></div>
+      <div class="phone" aria-hidden="true"><div class="in"><img src="img/phone-chem.webp" width="700" height="2692" alt="" loading="lazy" style="--to:-46%"></div></div>
+    </article>
+    <article class="kind test">
+      <h3>SAT &amp; ACT<br>homework</h3><p>The score comes back to you.</p>
+      <div class="go"><a class="btn" href="try/sat-math/" target="_blank" rel="noopener">SAT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a><a class="btn" href="try/act-science/" target="_blank" rel="noopener">ACT <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></div>
+      <div class="phone" aria-hidden="true"><div class="in"><img src="img/phone-sat.webp" width="700" height="3410" alt="" loading="lazy" style="--to:-52%"></div></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="talk" id="contact">
+  <canvas class="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="fade">Let’s talk</h2>
+    <a class="btn big" href="mailto:curaconcept@gmail.com?subject=Cura%20Study">Email us</a>
+    <p class="mailto"><span id="address">curaconcept@gmail.com</span><button type="button" id="copy">Copy</button></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 <a href="https://www.cura-concept.com/">Cura Concept</a></p>
+  <p>All students shown are made up. SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is connected with Cura Concept.</p>
+</div></footer>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id), all = (s) => [...document.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  document.documentElement.classList.add('js');
+
+  const bar = document.querySelector('.bar'), top = () => bar.classList.toggle('on', scrollY > 24);
+  addEventListener('scroll', top, { passive: true }); top();
+
+  // Pictures start to move when they come into view
+  const seen = new IntersectionObserver((list) => list.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); seen.unobserve(e.target); } }), { threshold: .35 });
+  all('.step,.kind').forEach((e) => seen.observe(e));
+
+  // Class notes turn into the page: once by itself, then by hand
+  const morph = $('morph'), knob = $('knob'), rest = 50;
+  let touched = false;
+  const cut = (x) => { morph.style.setProperty('--x', `${x}%`); knob.setAttribute('aria-valuenow', Math.round(x)); };
+  const by = (e) => { const b = morph.getBoundingClientRect(); touched = true; cut(Math.max(3, Math.min(97, (e.clientX - b.left) / b.width * 100))); };
+  let start = null, drag = false;
+  morph.addEventListener('pointerdown', (e) => { if (e.button) return; start = e; drag = e.pointerType !== 'touch'; morph.setPointerCapture(e.pointerId); if (drag) by(e); });
+  morph.addEventListener('pointermove', (e) => {
+    if (!start) return;
+    const x = Math.abs(e.clientX - start.clientX), y = Math.abs(e.clientY - start.clientY);
+    if (!drag && x > 6 && x > y) drag = true; // a finger going up or down scrolls the page
+    if (drag) by(e);
+  });
+  morph.addEventListener('pointerup', (e) => { if (start && !drag && Math.hypot(e.clientX - start.clientX, e.clientY - start.clientY) < 8) by(e); start = null; });
+  morph.addEventListener('pointercancel', () => { start = null; });
+  knob.addEventListener('keydown', (e) => {
+    const at = +knob.getAttribute('aria-valuenow'), to = { ArrowLeft: at - 5, ArrowDown: at - 5, ArrowRight: at + 5, ArrowUp: at + 5, Home: 3, End: 97 }[e.key];
+    if (to !== undefined) { e.preventDefault(); touched = true; cut(Math.max(3, Math.min(97, to))); }
+  });
+  const ease = (t) => t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
+  const slide = (from, to, ms) => new Promise((done) => {
+    const start = performance.now();
+    const go = (now) => { if (touched) return; const t = Math.min(1, (now - start) / ms); cut(from + (to - from) * ease(Math.max(0, t))); t < 1 ? requestAnimationFrame(go) : done(); };
+    requestAnimationFrame(go);
+  });
+  const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+  Promise.all([...morph.querySelectorAll('img')].map((i) => i.decode().catch(() => {}))).then(async () => {
+    if (calm.matches || touched) return;
+    cut(100); await wait(900); await slide(100, 3, 2100); await wait(1200); await slide(3, rest, 1100);
+  });
+
+  // The pH slider: moves by itself until someone takes it
+  const four = $('four'), ph = $('ph'), mood = (v) => v < 4 ? '#ffd9de' : v < 7 ? '#ffe9bd' : v === 7 ? '#cbf5e2' : v < 11 ? '#cfeaff' : '#e6dbff';
+  const set = (v) => { ph.value = v; four.style.setProperty('--v', v - 1); four.style.setProperty('--mood', mood(+v)); };
+  let mine = false;
+  ph.addEventListener('input', () => { mine = true; set(+ph.value); });
+  ph.addEventListener('pointerdown', () => { mine = true; });
+  new IntersectionObserver(async ([e], io) => {
+    if (!e.isIntersecting || calm.matches) return;
+    io.disconnect(); await wait(1100);
+    for (const end of [13, 2, 10]) while (!mine && +ph.value !== end) { set(+ph.value + Math.sign(end - ph.value)); await wait(ph.value % 5 === 2 ? 620 : 170); }
+  }, { threshold: .5 }).observe(four);
+
+  $('copy').addEventListener('click', async (e) => {
+    try { await navigator.clipboard.writeText($('address').textContent); e.target.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren($('address')); }
+  });
+
+  // The dotted landscape
+  for (const cv of all('.wave')) {
+    const cx = cv.getContext('2d');
+    let near = true, before = 0;
+    const paint = (t) => {
+      const w = cv.clientWidth, h = cv.clientHeight, sharp = Math.min(devicePixelRatio || 1, 2);
+      if (cv.width !== Math.round(w * sharp) || cv.height !== Math.round(h * sharp)) { cv.width = Math.round(w * sharp); cv.height = Math.round(h * sharp); }
+      cx.setTransform(sharp, 0, 0, sharp, 0, 0); cx.clearRect(0, 0, w, h); cx.fillStyle = '#fff';
+      const half = w < 700 ? 44 : 88, rows = 34;
+      for (let r = 0; r < rows; r++) {
+        const close = (r / (rows - 1)) ** 1.8, spread = w * (.62 + close * 1.6), size = 1.1 + close * 1.6;
+        cx.globalAlpha = .34 + close * .3;
+        for (let c = -half; c <= half; c++) {
+          const x = w / 2 + c / half * spread * .9;
+          if (x < -3 || x > w + 3) continue;
+          const u = c / half * 3.1, y = Math.sin(u * 1.7 + r * .13 + t * .00035) + Math.sin(u * .9 - r * .08 - t * .00022);
+          cx.fillRect(x, h * (.17 + close * .86) - y * h * (.05 + close * .03), size, size);
+        }
+      }
+    };
+    const loop = (t) => { if (!near || calm.matches) return; if (t - before > 32) { before = t; paint(t); } requestAnimationFrame(loop); };
+    new IntersectionObserver(([e]) => { const was = near; near = e.isIntersecting; if (near && !was) requestAnimationFrame(loop); }).observe(cv);
+    new ResizeObserver(() => paint(before)).observe(cv);
+    paint(0); requestAnimationFrame(loop);
+  }
+})();
+</script>
+</body>
+</html>
