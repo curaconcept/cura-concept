@@ -172,14 +172,14 @@ html:not(.js) .nav{display:none}
 .form{position:relative;overflow:hidden;overflow:clip;padding:clamp(24px,2.5vw,36px);border-radius:38px;color:var(--ink);--t:10,10,10}
 .paper{position:absolute;right:clamp(10px,1.3vw,20px);top:-7px;width:clamp(60px,5.2vw,82px);transform:rotate(7deg);filter:drop-shadow(0 10px 16px rgba(10,10,40,.28))}
 .form.sam{color:#fff;--t:255,255,255}
-.form h3{font-size:clamp(17px,1.6vw,23px)}
+.form h3{font:600 clamp(20px,1.75vw,25px)/1.2 Inter,system-ui,sans-serif;letter-spacing:-.02em;text-transform:none}
 .time{display:flex;align-items:center;gap:14px;margin:clamp(22px,2.6vw,36px) 0 clamp(24px,2.8vw,40px)}
 @property --m{syntax:"<number>";inherits:true;initial-value:0}
-.clock{position:relative;flex:none;width:clamp(72px,6vw,92px);aspect-ratio:1;border:5px solid currentColor;border-radius:50%;background:conic-gradient(currentColor calc(var(--m)*6deg),#0000 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat content-box;padding:5px}
+.clock{position:relative;flex:none;width:clamp(60px,4.9vw,74px);aspect-ratio:1;border:5px solid currentColor;border-radius:50%;background:conic-gradient(currentColor calc(var(--m)*6deg),#0000 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat content-box;padding:5px}
 .clock::before{content:"";position:absolute;inset:5px;border-radius:50%;background:conic-gradient(currentColor calc(var(--m)*6deg),rgba(var(--t),.14) 0)}
-.num{flex:none;font:800 clamp(46px,4.7vw,72px)/.9 Syne,sans-serif;letter-spacing:-.05em;font-variant-numeric:lining-nums}
+.num{flex:none;font:600 clamp(36px,3.2vw,46px)/1 Inter,system-ui,sans-serif;letter-spacing:-.03em}
 .unit{flex:none;white-space:nowrap;font-size:clamp(15px,1.25vw,18px);line-height:1.25;font-weight:600}
-.cost{display:flex;align-items:flex-end;gap:14px}
+.cost{display:flex;align-items:center;gap:14px}
 .range{position:relative;height:16px;margin-top:20px;border-radius:8px;background:rgba(var(--t),.14)}
 .range::before,.range i{content:"";position:absolute;inset:0 auto 0 0;border-radius:8px}
 .range::before{width:var(--max);background:rgba(var(--t),.34)}
@@ -269,7 +269,7 @@ footer a{display:inline-block;padding-block:6px;margin-block:-6px;color:#fff;tex
 .trio,.half{gap:16px}
 .trio{grid-template-columns:1fr}
 .form{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(24px,6vw,60px);align-items:center}
-.form h3{grid-column:1/-1;font-size:clamp(20px,3.6vw,32px)}
+.form h3{grid-column:1/-1;font-size:clamp(20px,3vw,26px)}
 .form h3 br{display:none}
 .paper{width:88px;right:22px;top:-9px}
 .time{margin:0}
@@ -318,12 +318,12 @@ h1 span{margin-inline:auto;padding-right:0}
 }
 @media (max-width:719px){
 .form{grid-template-columns:1fr;gap:20px;padding:26px 24px}
-.form h3{font-size:clamp(17px,5.500vw,28px)}
+.form h3{font-size:clamp(19px,5.800vw,25px)}
 .form h3 br{display:inline}
 .paper{right:16px;width:clamp(52px,18vw,96px)}
 .time{gap:12px}
-.form .clock{width:clamp(64px,21vw,84px)}
-.num{font-size:clamp(40px,14.600vw,60px)}
+.form .clock{width:clamp(56px,17vw,68px)}
+.num{font-size:clamp(34px,11.500vw,46px)}
 .unit{font-size:clamp(15px,4.600vw,18px)}
 .bills{grid-template-columns:1fr}
 }
