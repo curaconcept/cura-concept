@@ -144,6 +144,83 @@ h2{font-size:clamp(38px,6.6vw,92px);margin-bottom:clamp(26px,4vw,54px);text-wrap
 .sam .btn:hover{background:#dcdcdc}
 .test{background:#ff9d47}
 
+/* the slideshow */
+.flow,.forms,.more{padding-block:clamp(40px,6vw,90px)}
+.reel{display:flex;gap:24px;margin:0;padding:0;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:38px}
+.reel::-webkit-scrollbar{display:none}
+.flow h2,.forms h2,.more h2{margin-bottom:clamp(22px,2.9vw,42px)}
+.slide{position:relative;flex:0 0 100%;display:grid;grid-template-columns:minmax(0,.46fr) minmax(0,1fr);height:clamp(420px,calc(100svh - 300px),620px);overflow:hidden;border-radius:38px;background:var(--c);color:var(--ink);scroll-snap-align:center;scroll-snap-stop:always}
+.slide .words{padding-right:12px}
+.slide .words h3{font-size:clamp(24px,2.35vw,36px);text-wrap:balance}
+.only{display:inline-block;margin-top:18px;padding:7px 16px;border-radius:24px;background:var(--ink);color:#fff;font-size:15px;font-weight:600}
+.screen{display:grid;place-items:center;container-type:size;transition:transform .7s cubic-bezier(.2,.9,.3,1)}
+.screen .win{position:relative;width:min(94cqw,calc((92cqh - 32px)*1.6));box-shadow:0 26px 60px rgba(8,8,40,.32)}
+.screen img{width:100%}
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px}
+.nav ol{display:flex;gap:4px;margin:0;padding:0;list-style:none}
+.nav ol button{min-height:48px;padding:8px 17px;border:0;border-radius:24px;background:none;color:var(--dim);font-size:16px;font-weight:600;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.nav ol button:hover{color:#fff}
+.nav ol button[aria-current]{background:#262629;color:#fff}
+.arrow{display:grid;place-items:center;flex:none;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,opacity .2s}
+.arrow:hover{background:#d9d9d9}
+.arrow:disabled{background:#262629;color:#8d8d8d;cursor:default}
+.arrow svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html:not(.js) .nav{display:none}
+
+/* three forms: time and cost */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.form{position:relative;overflow:hidden;overflow:clip;padding:clamp(24px,2.5vw,36px);border-radius:38px;color:var(--ink);--t:10,10,10}
+.paper{position:absolute;right:clamp(10px,1.3vw,20px);top:-7px;width:clamp(60px,5.2vw,82px);transform:rotate(7deg);filter:drop-shadow(0 10px 16px rgba(10,10,40,.28))}
+.form.sam{color:#fff;--t:255,255,255}
+.form h3{font-size:clamp(17px,1.6vw,23px)}
+.time{display:flex;align-items:center;gap:14px;margin:clamp(22px,2.6vw,36px) 0 clamp(24px,2.8vw,40px)}
+@property --m{syntax:"<number>";inherits:true;initial-value:0}
+.clock{position:relative;flex:none;width:clamp(72px,6vw,92px);aspect-ratio:1;border:5px solid currentColor;border-radius:50%;background:conic-gradient(currentColor calc(var(--m)*6deg),#0000 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat content-box;padding:5px}
+.clock::before{content:"";position:absolute;inset:5px;border-radius:50%;background:conic-gradient(currentColor calc(var(--m)*6deg),rgba(var(--t),.14) 0)}
+.num{flex:none;font:800 clamp(46px,4.7vw,72px)/.9 Syne,sans-serif;letter-spacing:-.05em;font-variant-numeric:lining-nums}
+.unit{flex:none;white-space:nowrap;font-size:clamp(15px,1.25vw,18px);line-height:1.25;font-weight:600}
+.cost{display:flex;align-items:flex-end;gap:14px}
+.range{position:relative;height:16px;margin-top:20px;border-radius:8px;background:rgba(var(--t),.14)}
+.range::before,.range i{content:"";position:absolute;inset:0 auto 0 0;border-radius:8px}
+.range::before{width:var(--max);background:rgba(var(--t),.34)}
+.range i{width:var(--avg);background:currentColor}
+.upto{margin-top:10px;font-size:18px;font-weight:600}
+.half{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+.bills{display:grid;gap:24px}
+.bill{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:clamp(22px,2vw,30px);border-radius:30px;background:#1a1a1d}
+.bill h3{font-size:clamp(20px,1.9vw,27px)}
+.bill p{margin-top:8px;color:var(--dim);font-size:18px;font-weight:500}
+.year{display:grid;grid-template-columns:repeat(12,1fr);gap:5px}
+.year i{height:22px;border-radius:5px;background:#3a3a40}
+.year i.x{background:var(--green)}
+.hundreds{position:relative;grid-column:span 2;display:flex;align-items:flex-end;min-height:clamp(320px,29vw,400px);overflow:hidden;overflow:clip;padding:clamp(24px,2.5vw,36px);border-radius:38px;background:#3ddc9f;color:var(--ink)}
+.hundreds h3{position:relative;z-index:1;font-size:clamp(20px,1.75vw,27px);line-height:1.1}
+.hundreds b{display:block;margin-bottom:14px;font-size:clamp(72px,7.5vw,114px);line-height:.8;letter-spacing:-.06em;text-transform:none;font-variant-numeric:lining-nums}
+.hundreds::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#3ddc9f 53%,rgba(61,220,159,0) 67%)}
+.piles{position:absolute;left:54%;top:-14%;width:78%;display:grid;gap:14px;transform:rotate(-9deg)}
+.piles div{display:flex;gap:14px;transition:transform 4.5s cubic-bezier(.15,.7,.25,1)}
+.piles div:nth-child(even){margin-left:-90px}
+.piles img{flex:none;width:clamp(150px,13.5vw,205px);border-radius:12px;box-shadow:0 10px 24px rgba(0,50,30,.28)}
+
+/* every page to open */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chips button{min-height:48px;padding:9px 20px;border:1.5px solid rgba(255,255,255,.34);border-radius:26px;background:none;font-size:16px;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.chips button:hover{border-color:#fff}
+.chips button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--ink)}
+html:not(.js) .chips,html:not(.js) #rest{display:none}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 20px;margin:0;padding:0;list-style:none}
+.wall li[hidden]{display:none}
+.wall a{display:block;text-decoration:none}
+.wall img{width:100%;border-radius:18px;background:#1a1a1d;transition:transform .35s cubic-bezier(.2,.9,.3,1)}
+.wall a:hover img{transform:scale(1.035) rotate(-.6deg)}
+.wall b{display:block;margin-top:12px;font-size:17px;line-height:1.25;font-weight:600}
+.wall span{color:var(--dim);font-size:15px}
+.yours a{display:grid;align-content:space-between;aspect-ratio:4/3;padding:clamp(14px,1.4vw,22px);border-radius:18px;background:var(--green);color:var(--ink)}
+.yours h3{font-size:clamp(19px,1.9vw,28px)}
+.yours svg{justify-self:end;width:clamp(26px,2.8vw,40px);fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.yours a:hover svg{transform:translateX(6px)}
+#rest{display:none}
+
 /* contact */
 .talk{position:relative;overflow:hidden;overflow:clip;text-align:center}
 .talk .wrap{position:relative;padding-block:clamp(84px,13vw,190px)}
@@ -168,6 +245,13 @@ footer a{display:inline-block;padding-block:6px;margin-block:-6px;color:#fff;tex
 .three.on .hand{animation:press 6.5s 3 cubic-bezier(.4,0,.2,1) both}
 .three.on .sent{animation:sent 6.5s 3 both}
 .js .kind:not(.on) .phone{transform:translateY(45%)}
+.js .slide:not(.on) .screen{transform:translateY(34px) scale(.95)}
+.js .form:not(.on) .clock{--m:0!important}
+.clock{transition:--m 1.6s .2s cubic-bezier(.3,.6,.3,1)}
+.js .form:not(.on) .range::before,.js .form:not(.on) .range i{width:0}
+.range::before,.range i{transition:width 1.2s .3s cubic-bezier(.2,.8,.3,1)}
+.js .hundreds:not(.on) .piles div{transform:translateX(-46%)}
+.js .hundreds:not(.on) .piles div:nth-child(even){transform:translateX(30%)}
 }
 @keyframes flash{0%{opacity:1}100%{opacity:0}}
 @keyframes make{0%,4%{--p:0%}50%,100%{--p:100%}}
@@ -182,6 +266,18 @@ footer a{display:inline-block;padding-block:6px;margin-block:-6px;color:#fff;tex
 .kind{height:420px;padding-right:46%}
 .kind h3{font-size:clamp(25px,4.3vw,38px)}
 .kind .phone{--w:clamp(190px,33vw,270px);position:absolute;right:6%;top:36px;margin:0}
+.trio,.half{gap:16px}
+.trio{grid-template-columns:1fr}
+.form{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(24px,6vw,60px);align-items:center}
+.form h3{grid-column:1/-1;font-size:clamp(20px,3.6vw,32px)}
+.form h3 br{display:none}
+.paper{width:88px;right:22px;top:-9px}
+.time{margin:0}
+.half{grid-template-columns:1fr}
+.bills{grid-template-columns:1fr 1fr;gap:16px}
+.hundreds{grid-column:auto}
+.wall{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nav ol button{padding:8px 12px;font-size:15px}
 }
 @media (max-width:859px){
 .hero .wrap{grid-template-columns:1fr;justify-items:center;min-height:0;gap:44px;padding-block:34px 72px;text-align:center}
@@ -200,8 +296,31 @@ h1 span{margin-inline:auto;padding-right:0}
 .sent{right:-1%}
 .hand{width:38px}
 .four .phone{--w:min(74cqw,74cqh)}
+.slide{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:auto;padding-bottom:22px;border-radius:30px}
+.slide .words{align-content:start;padding-bottom:18px}
+.slide .words h3{font-size:clamp(21px,6vw,36px)}
+.only{margin-top:10px;padding:5px 14px}
+.screen{container-type:inline-size;align-self:end}
+.screen .win{width:92cqw}
+.nav ol button{position:relative;width:30px;min-height:44px;padding:0;font-size:0}
+.nav ol button::before{content:"";display:block;width:11px;height:11px;margin:auto;border-radius:6px;background:#6d6d73;transition:background .2s,width .2s}
+.nav ol button[aria-current]{background:none}
+.nav ol button[aria-current]::before{width:24px;background:#fff}
+.form{border-radius:30px}
+.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 16px}
 .sheet{width:min(58cqw,64cqh)}
 .one .phone{--w:min(50cqw,38.6cqh);right:5%;top:8%}
+}
+@media (max-width:719px){
+.form{grid-template-columns:1fr;gap:20px;padding:26px 24px}
+.form h3{font-size:clamp(17px,5.500vw,28px)}
+.form h3 br{display:inline}
+.paper{right:16px;width:clamp(52px,18vw,96px)}
+.time{gap:12px}
+.form .clock{width:clamp(64px,21vw,84px)}
+.num{font-size:clamp(40px,14.600vw,60px)}
+.unit{font-size:clamp(15px,4.600vw,18px)}
+.bills{grid-template-columns:1fr}
 }
 @media (max-width:559px){
 .kind{height:560px;padding:26px 24px;border-radius:30px}
@@ -209,6 +328,22 @@ h1 span{margin-inline:auto;padding-right:0}
 .sent{top:-15%;gap:6px;padding:8px 15px 8px 11px;font-size:14.5px}
 .sent svg{width:18px}
 .kind .phone{--w:min(64vw,270px);position:relative;right:auto;top:auto;margin-top:28px}
+.reel{gap:14px;border-radius:30px}
+.screen .win{width:min(88cqw,330px);border-radius:20px}
+.screen .win::before{height:0}
+.nav{gap:6px}
+.hundreds{min-height:470px;border-radius:30px}
+.hundreds::after{background:linear-gradient(0deg,#3ddc9f 43%,rgba(61,220,159,0) 60%)}
+.hundreds b{font-size:clamp(60px,20.500vw,112px)}
+.piles{left:-8%;top:-6%;width:130%}
+.piles div:nth-child(3){display:none}
+.chips{gap:8px}
+.chips button{padding:8px 15px;font-size:15px}
+.wall{grid-template-columns:1fr 1fr;gap:22px 14px}
+.wall img,.yours a{border-radius:14px}
+.wall b{margin-top:9px;font-size:16px}
+.js .wall:not(.all) li:nth-child(n+12):not(.yours){display:none}
+.js #rest:not([hidden]){display:flex;width:100%;margin-top:26px}
 .knob{width:48px;height:48px;margin:-24px}
 .morph .in{border-radius:20px}
 }
@@ -289,6 +424,73 @@ h1 span{margin-inline:auto;padding-right:0}
   </ol>
 </div></section>
 
+<section class="flow"><div class="wrap">
+  <h2>See it happen</h2>
+  <ol class="reel" id="reel" tabindex="0" aria-label="One homework from start to finish, in seven steps">
+    <li class="slide" style="--c:#cdc6ff">
+      <div class="words"><i>1</i><div><h3>Ask for a page</h3><p>With a Google Form.</p></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/form-phone.webp" width="900" height="1154"><img src="img/flow/form.webp" width="1600" height="1000" alt="A Google Form for SAT and ACT homework, filled in for Maya" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#c8f169">
+      <div class="words"><i>2</i><div><h3>See it come in</h3><p>On your dashboard.</p></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/dashboard-phone.webp" width="900" height="1154"><img src="img/flow/dashboard.webp" width="1600" height="1000" alt="The dashboard: Maya’s SAT Math homework is at the top and is being built" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#ffc940">
+      <div class="words"><i>3</i><div><h3>Check and approve</h3><p>The tutor gets this email.</p></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/review-phone.webp" width="900" height="1154"><img src="img/flow/review.webp" width="1600" height="1000" alt="An email that says Maya’s SAT Math homework is ready for review, with the buttons Preview the page and Approve and Send" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#ffb0c4">
+      <div class="words"><i>4</i><div><h3>Off to Maya</h3><p>The student gets this one.</p></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/student-phone.webp" width="900" height="1154"><img src="img/flow/student.webp" width="1600" height="1000" alt="An email to Maya with the button Open my homework" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#8fdcff">
+      <div class="words"><i>5</i><div><h3>Maya gets to work</h3><p>With steps after every answer.</p></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/homework-phone.webp" width="900" height="1154"><img src="img/flow/homework.webp" width="1600" height="1000" alt="The homework page: a geometry question answered correctly, with the steps underneath" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#6ff0c0">
+      <div class="words"><i>6</i><div><h3>Maya sends it back</h3><span class="only">SAT &amp; ACT homework</span></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/submit-phone.webp" width="900" height="1154"><img src="img/flow/submit.webp" width="1600" height="1000" alt="The end of the homework: a list of right and missed questions, a note to the tutor and the button Submit Homework to Alex" loading="lazy"></picture></div></div>
+    </li>
+    <li class="slide" style="--c:#ff9d47">
+      <div class="words"><i>7</i><div><h3>You see the score</h3><span class="only">SAT &amp; ACT homework</span></div></div>
+      <div class="screen"><div class="win"><picture><source media="(max-width:559px)" srcset="img/flow/score-phone.webp" width="900" height="1154"><img src="img/flow/score.webp" width="1600" height="1000" alt="An email that says Maya scored 8 out of 10, with the questions to go over and a note from Maya" loading="lazy"></picture></div></div>
+    </li>
+  </ol>
+  <div class="nav" id="nav">
+    <button type="button" class="arrow" aria-label="Previous step" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <ol><li><button type="button" aria-label="Step 1: Form" aria-current="step">Form</button></li><li><button type="button" aria-label="Step 2: Dashboard">Dashboard</button></li><li><button type="button" aria-label="Step 3: Tutor’s email">Tutor’s email</button></li><li><button type="button" aria-label="Step 4: Student’s email">Student’s email</button></li><li><button type="button" aria-label="Step 5: The page">The page</button></li><li><button type="button" aria-label="Step 6: Sent back">Sent back</button></li><li><button type="button" aria-label="Step 7: Score">Score</button></li></ol>
+    <button type="button" class="arrow" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div></section>
+
+<section class="forms"><div class="wrap">
+  <h2>Three forms</h2>
+  <div class="trio">
+    <article class="form leo">
+      <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>Subject <br>pages</h3>
+      <div class="time"><span class="clock" style="--m:6" aria-hidden="true"></span><span class="num">6</span><span class="unit">minutes,<br>on average</span></div>
+      <div><div class="cost"><span class="num">80¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:16%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Up to $1.50</p></div>
+    </article>
+    <article class="form sam">
+      <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>Study <br>guides</h3>
+      <div class="time"><span class="clock" style="--m:17" aria-hidden="true"></span><span class="num">17</span><span class="unit">minutes,<br>on average</span></div>
+      <div><div class="cost"><span class="num">$2</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:40%;--max:100%" aria-hidden="true"><i></i></div><p class="upto">Up to $5</p></div>
+    </article>
+    <article class="form test">
+      <svg class="paper" viewBox="0 0 100 122" aria-hidden="true"><rect width="100" height="122" rx="8" fill="#fff"/><path d="M0 14V8a8 8 0 0 1 8-8h84a8 8 0 0 1 8 8v6z" fill="#5447db"/><rect x="12" y="27" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 33.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="30" width="52" height="7" rx="3.5" fill="#565b66"/><rect x="13" y="48" width="11" height="11" rx="2.5" fill="none" stroke="#8b8f98" stroke-width="2"/><rect x="33" y="50" width="40" height="7" rx="3.5" fill="#c9ccd3"/><rect x="12" y="67" width="13" height="13" rx="3" fill="#5447db"/><path d="M15 73.5l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="70" width="47" height="7" rx="3.5" fill="#565b66"/><rect x="12" y="92" width="40" height="17" rx="5" fill="#5447db"/></svg><h3>SAT &amp; ACT <br>homework</h3>
+      <div class="time"><span class="clock" style="--m:4" aria-hidden="true"></span><span class="num">4</span><span class="unit">minutes,<br>on average</span></div>
+      <div><div class="cost"><span class="num">70¢</span><span class="unit">each,<br>on average</span></div><div class="range" style="--avg:14%;--max:30%" aria-hidden="true"><i></i></div><p class="upto">Up to $1.50</p></div>
+    </article>
+  </div>
+  <div class="half">
+    <div class="bills">
+      <div class="bill"><div><h3>Setup fee</h3><p>One time</p></div><div class="year" aria-hidden="true"><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="bill"><div><h3>Subscription</h3><p>Monthly</p></div><div class="year" aria-hidden="true"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div></div>
+    </div>
+    <div class="hundreds"><div class="piles" aria-hidden="true"><div><img src="img/more/plant-cell.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/word-quiz.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/western-states.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-geometry.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/spanish-final.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/thirteen-colonies.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/geometry-final.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/algebra-1.webp" width="640" height="480" alt="" loading="lazy"></div><div><img src="img/more/twelve-angry-men.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/cell-organelles.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/credit-and-cards.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"></div></div><h3><b>100s</b> of pages<br>made for<br>real students</h3></div>
+  </div>
+</div></section>
+
 <section class="try"><div class="wrap">
   <h2>Try one</h2>
   <div class="kinds">
@@ -310,6 +512,44 @@ h1 span{margin-inline:auto;padding-right:0}
   </div>
 </div></section>
 
+<section class="more"><div class="wrap">
+  <h2>Take a look</h2>
+  <div class="chips" role="group" aria-label="Which pages to show"><button type="button" data-k="" aria-pressed="true">All 29</button><button type="button" data-k="math" aria-pressed="false">Math</button><button type="button" data-k="science" aria-pressed="false">Science</button><button type="button" data-k="test" aria-pressed="false">SAT &amp; ACT</button><button type="button" data-k="words" aria-pressed="false">English, history &amp; more</button></div>
+  <ul class="wall" id="wall">
+    <li data-k="science"><a href="try/plant-cell/" target="_blank" rel="noopener"><img src="img/more/plant-cell.webp" width="640" height="480" alt="" loading="lazy"><b>Plant cell</b><span>Science</span></a></li>
+    <li data-k="words"><a href="try/western-states/" target="_blank" rel="noopener"><img src="img/more/western-states.webp" width="640" height="480" alt="" loading="lazy"><b>Western states</b><span>Geography</span></a></li>
+    <li data-k="science"><a href="try/chemistry-final/" target="_blank" rel="noopener"><img src="img/more/chemistry-final.webp" width="640" height="480" alt="" loading="lazy"><b>Chemistry final</b><span>Science</span></a></li>
+    <li data-k="test"><a href="try/sat-geometry/" target="_blank" rel="noopener"><img src="img/more/sat-geometry.webp" width="640" height="480" alt="" loading="lazy"><b>SAT geometry</b><span>SAT</span></a></li>
+    <li data-k="words"><a href="try/spanish-final/" target="_blank" rel="noopener"><img src="img/more/spanish-final.webp" width="640" height="480" alt="" loading="lazy"><b>Spanish final</b><span>Spanish</span></a></li>
+    <li data-k="words"><a href="try/thirteen-colonies/" target="_blank" rel="noopener"><img src="img/more/thirteen-colonies.webp" width="640" height="480" alt="" loading="lazy"><b>Thirteen colonies</b><span>History</span></a></li>
+    <li data-k="math"><a href="try/geometry-final/" target="_blank" rel="noopener"><img src="img/more/geometry-final.webp" width="640" height="480" alt="" loading="lazy"><b>Geometry final</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-science/" target="_blank" rel="noopener"><img src="img/more/act-science.webp" width="640" height="480" alt="" loading="lazy"><b>ACT Science</b><span>ACT</span></a></li>
+    <li data-k="words"><a href="try/word-quiz/" target="_blank" rel="noopener"><img src="img/more/word-quiz.webp" width="640" height="480" alt="" loading="lazy"><b>Word quiz</b><span>English</span></a></li>
+    <li data-k="science"><a href="try/cell-organelles/" target="_blank" rel="noopener"><img src="img/more/cell-organelles.webp" width="640" height="480" alt="" loading="lazy"><b>Cell organelles</b><span>Science</span></a></li>
+    <li data-k="math"><a href="try/what-is-a-function/" target="_blank" rel="noopener"><img src="img/more/what-is-a-function.webp" width="640" height="480" alt="" loading="lazy"><b>What is a function?</b><span>Math</span></a></li>
+    <li data-k="words"><a href="try/twelve-angry-men/" target="_blank" rel="noopener"><img src="img/more/twelve-angry-men.webp" width="640" height="480" alt="" loading="lazy"><b>Twelve Angry Men</b><span>English</span></a></li>
+    <li data-k="test"><a href="try/sat-math/" target="_blank" rel="noopener"><img src="img/more/sat-math.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Math</b><span>SAT</span></a></li>
+    <li data-k="science"><a href="try/organic-molecules/" target="_blank" rel="noopener"><img src="img/more/organic-molecules.webp" width="640" height="480" alt="" loading="lazy"><b>Organic molecules</b><span>Science</span></a></li>
+    <li data-k="math"><a href="try/congruent-triangles/" target="_blank" rel="noopener"><img src="img/more/congruent-triangles.webp" width="640" height="480" alt="" loading="lazy"><b>Congruent triangles</b><span>Math</span></a></li>
+    <li data-k="words"><a href="try/credit-and-cards/" target="_blank" rel="noopener"><img src="img/more/credit-and-cards.webp" width="640" height="480" alt="" loading="lazy"><b>Credit and cards</b><span>Finance</span></a></li>
+    <li data-k="math"><a href="try/algebra-practice/" target="_blank" rel="noopener"><img src="img/more/algebra-practice.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra practice</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-math/" target="_blank" rel="noopener"><img src="img/more/act-math.webp" width="640" height="480" alt="" loading="lazy"><b>ACT Math</b><span>ACT</span></a></li>
+    <li data-k="math"><a href="try/geometry-cheat-sheet/" target="_blank" rel="noopener"><img src="img/more/geometry-cheat-sheet.webp" width="640" height="480" alt="" loading="lazy"><b>Geometry cheat sheet</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/sat-mixed/" target="_blank" rel="noopener"><img src="img/more/sat-mixed.webp" width="640" height="480" alt="" loading="lazy"><b>SAT mix</b><span>SAT</span></a></li>
+    <li data-k="math"><a href="try/fifth-grade-math/" target="_blank" rel="noopener"><img src="img/more/fifth-grade-math.webp" width="640" height="480" alt="" loading="lazy"><b>Fifth grade math</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-graphs/" target="_blank" rel="noopener"><img src="img/more/act-graphs.webp" width="640" height="480" alt="" loading="lazy"><b>ACT graphs and tables</b><span>ACT</span></a></li>
+    <li data-k="math"><a href="try/domain-and-range/" target="_blank" rel="noopener"><img src="img/more/domain-and-range.webp" width="640" height="480" alt="" loading="lazy"><b>Domain and range</b><span>Math</span></a></li>
+    <li data-k="science"><a href="try/organic-molecules-test/" target="_blank" rel="noopener"><img src="img/more/organic-molecules-test.webp" width="640" height="480" alt="" loading="lazy"><b>Organic molecules test</b><span>Science</span></a></li>
+    <li data-k="test"><a href="try/sat-reading-writing/" target="_blank" rel="noopener"><img src="img/more/sat-reading-writing.webp" width="640" height="480" alt="" loading="lazy"><b>SAT Reading and Writing</b><span>SAT</span></a></li>
+    <li data-k="math"><a href="try/algebra-1/" target="_blank" rel="noopener"><img src="img/more/algebra-1.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra 1</b><span>Math</span></a></li>
+    <li data-k="math"><a href="try/quadratics/" target="_blank" rel="noopener"><img src="img/more/quadratics.webp" width="640" height="480" alt="" loading="lazy"><b>Quadratics</b><span>Math</span></a></li>
+    <li data-k="test"><a href="try/act-english/" target="_blank" rel="noopener"><img src="img/more/act-english.webp" width="640" height="480" alt="" loading="lazy"><b>ACT English</b><span>ACT</span></a></li>
+    <li data-k="math"><a href="try/algebra-quiz/" target="_blank" rel="noopener"><img src="img/more/algebra-quiz.webp" width="640" height="480" alt="" loading="lazy"><b>Algebra quiz</b><span>Math</span></a></li>
+    <li class="yours"><a href="#contact"><h3>Yours<br>next</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+  </ul>
+  <button type="button" class="btn big" id="rest">Show all 29</button>
+</div></section>
+
 <section class="talk" id="contact">
   <canvas class="wave" aria-hidden="true"></canvas>
   <div class="wrap">
@@ -322,7 +562,7 @@ h1 span{margin-inline:auto;padding-right:0}
 
 <footer><div class="wrap">
   <p>© 2026 <a href="https://www.cura-concept.com/">Cura Concept</a></p>
-  <p>All students shown are made up. SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is connected with Cura Concept.</p>
+  <p>All student names shown are made up. SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is connected with Cura Concept.</p>
 </div></footer>
 
 <script>
@@ -336,7 +576,25 @@ h1 span{margin-inline:auto;padding-right:0}
 
   // Pictures start to move when they come into view
   const seen = new IntersectionObserver((list) => list.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); seen.unobserve(e.target); } }), { threshold: .35 });
-  all('.step,.kind').forEach((e) => seen.observe(e));
+  all('.step,.kind,.form,.hundreds').forEach((e) => seen.observe(e));
+
+  // The slideshow: arrows, step names, arrow keys, or a swipe
+  const reel = $('reel'), slides = [...reel.children], [back, ...steps] = $('nav').querySelectorAll('button'), next = steps.pop();
+  let at = 0;
+  const show = (n) => { at = n; slides.forEach((s, i) => s.classList.toggle('on', i === n)); steps.forEach((b, i) => (i === n ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'))); back.disabled = n === 0; next.disabled = n === slides.length - 1; };
+  const go = (n) => { n = Math.max(0, Math.min(slides.length - 1, n)); reel.scrollTo({ left: slides[n].offsetLeft - slides[0].offsetLeft, behavior: calm.matches ? 'auto' : 'smooth' }); show(n); };
+  let still;
+  reel.addEventListener('scroll', () => { clearTimeout(still); still = setTimeout(() => show(Math.round(reel.scrollLeft / (slides[1].offsetLeft - slides[0].offsetLeft))), 90); }, { passive: true });
+  back.addEventListener('click', () => go(at - 1)); next.addEventListener('click', () => go(at + 1));
+  steps.forEach((b, i) => b.addEventListener('click', () => go(i)));
+  for (const e of [reel, $('nav')]) e.addEventListener('keydown', (k) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[k.key]; if (d) { k.preventDefault(); go(at + d); } });
+  show(0);
+
+  // All the pages, or one kind
+  const wall = $('wall'), chips = all('.chips button'), more = $('rest');
+  const open = () => { wall.classList.add('all'); more.hidden = true; };
+  chips.forEach((c) => c.addEventListener('click', () => { chips.forEach((x) => x.setAttribute('aria-pressed', x === c)); for (const li of wall.children) li.hidden = Boolean(c.dataset.k && li.dataset.k && li.dataset.k !== c.dataset.k); if (c.dataset.k) open(); }));
+  more.addEventListener('click', () => { open(); wall.children[11].querySelector('a').focus({ preventScroll: true }); });
 
   // Class notes turn into the page: once by itself, then by hand
   const morph = $('morph'), knob = $('knob'), rest = 50;

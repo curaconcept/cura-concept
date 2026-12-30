@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 7 Geometry Cheat Sheet</title>
+    <script>window.tailwind={}</script>
+    <style>
+        @media print {
+            body { background: white !important; }
+            .print-break-inside-avoid { break-inside: avoid; }
+        }
+    </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.mb-1 {
+  margin-bottom: 0.25rem;
+}.mb-10 {
+  margin-bottom: 2.5rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.mb-4 {
+  margin-bottom: 1rem;
+}.mr-3 {
+  margin-right: 0.75rem;
+}.mt-4 {
+  margin-top: 1rem;
+}.mt-8 {
+  margin-top: 2rem;
+}.block {
+  display: block;
+}.flex {
+  display: flex;
+}.grid {
+  display: grid;
+}.h-16 {
+  height: 4rem;
+}.h-28 {
+  height: 7rem;
+}.h-40 {
+  height: 10rem;
+}.h-8 {
+  height: 2rem;
+}.w-40 {
+  width: 10rem;
+}.w-8 {
+  width: 2rem;
+}.w-full {
+  width: 100%;
+}.max-w-6xl {
+  max-width: 72rem;
+}.max-w-\[250px\] {
+  max-width: 250px;
+}.flex-grow {
+  flex-grow: 1;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-center {
+  align-items: center;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1 {
+  gap: 0.25rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.gap-8 {
+  gap: 2rem;
+}.rounded {
+  border-radius: 0.25rem;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-b-2 {
+  border-bottom-width: 2px;
+}.border-l-4 {
+  border-left-width: 4px;
+}.border-amber-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(251 191 36 / var(--tw-border-opacity, 1));
+}.border-emerald-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(52 211 153 / var(--tw-border-opacity, 1));
+}.border-indigo-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(224 231 255 / var(--tw-border-opacity, 1));
+}.border-indigo-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(199 210 254 / var(--tw-border-opacity, 1));
+}.border-indigo-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(129 140 248 / var(--tw-border-opacity, 1));
+}.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1));
+}.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+}.bg-amber-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
+}.bg-amber-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(245 158 11 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(236 253 245 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 185 129 / var(--tw-bg-opacity, 1));
+}.bg-emerald-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 242 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.fill-amber-100\/50 {
+  fill: rgb(254 243 199 / 0.5);
+}.fill-amber-100\/80 {
+  fill: rgb(254 243 199 / 0.8);
+}.fill-amber-600 {
+  fill: #d97706;
+}.fill-amber-700 {
+  fill: #b45309;
+}.fill-amber-800 {
+  fill: #92400e;
+}.fill-blue-600 {
+  fill: #2563eb;
+}.fill-emerald-100 {
+  fill: #d1fae5;
+}.fill-emerald-200 {
+  fill: #a7f3d0;
+}.fill-emerald-600 {
+  fill: #059669;
+}.fill-emerald-700 {
+  fill: #047857;
+}.fill-indigo-600 {
+  fill: #4f46e5;
+}.fill-none {
+  fill: none;
+}.fill-red-500 {
+  fill: #ef4444;
+}.fill-slate-700 {
+  fill: #334155;
+}.fill-transparent {
+  fill: transparent;
+}.stroke-amber-500 {
+  stroke: #f59e0b;
+}.stroke-emerald-500 {
+  stroke: #10b981;
+}.stroke-indigo-300 {
+  stroke: #a5b4fc;
+}.stroke-none {
+  stroke: none;
+}.stroke-red-400 {
+  stroke: #f87171;
+}.stroke-slate-300 {
+  stroke: #cbd5e1;
+}.stroke-slate-700 {
+  stroke: #334155;
+}.stroke-slate-800 {
+  stroke: #1e293b;
+}.stroke-transparent {
+  stroke: transparent;
+}.stroke-1 {
+  stroke-width: 1;
+}.stroke-2 {
+  stroke-width: 2;
+}.stroke-\[2\.5\] {
+  stroke-width: 2.5;
+}.stroke-\[3\] {
+  stroke-width: 3;
+}.stroke-\[6\] {
+  stroke-width: 6;
+}.p-3 {
+  padding: 0.75rem;
+}.p-4 {
+  padding: 1rem;
+}.p-6 {
+  padding: 1.5rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.pb-10 {
+  padding-bottom: 2.5rem;
+}.pb-6 {
+  padding-bottom: 1.5rem;
+}.text-center {
+  text-align: center;
+}.font-sans {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}.text-\[10px\] {
+  font-size: 10px;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-semibold {
+  font-weight: 600;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.text-amber-600 {
+  --tw-text-opacity: 1;
+  color: rgb(217 119 6 / var(--tw-text-opacity, 1));
+}.text-amber-900 {
+  --tw-text-opacity: 1;
+  color: rgb(120 53 15 / var(--tw-text-opacity, 1));
+}.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1));
+}.text-emerald-900 {
+  --tw-text-opacity: 1;
+  color: rgb(6 78 59 / var(--tw-text-opacity, 1));
+}.text-indigo-600 {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.text-indigo-700 {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.text-indigo-900 {
+  --tw-text-opacity: 1;
+  color: rgb(49 46 129 / var(--tw-text-opacity, 1));
+}.text-red-600 {
+  --tw-text-opacity: 1;
+  color: rgb(220 38 38 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.selection\:bg-indigo-200 *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(199 210 254 / var(--tw-bg-opacity, 1));
+}.selection\:bg-indigo-200::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(199 210 254 / var(--tw-bg-opacity, 1));
+}.hover\:bg-emerald-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(4 120 87 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-200:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}@media (min-width: 640px) {
+
+  .sm\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:gap-2 {
+    gap: 0.5rem;
+  }
+
+  .sm\:text-\[12px\] {
+    font-size: 12px;
+  }
+
+  .sm\:text-xs {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}@media (min-width: 768px) {
+
+  .md\:w-1\/3 {
+    width: 33.333333%;
+  }
+
+  .md\:w-2\/3 {
+    width: 66.666667%;
+  }
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
+  .md\:p-8 {
+    padding: 2rem;
+  }
+
+  .md\:text-5xl {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}</style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans p-4 md:p-8 selection:bg-indigo-200"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="mb-10 text-center border-b-2 border-indigo-200 pb-6">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-indigo-700 mb-2 tracking-tight">Unit 7: Geometry Cheat Sheet</h1>
+            <p class="text-lg text-slate-600 font-medium">Visual Guide to Angles, Surface Area, and Volume</p>
+        </header>
+
+        <!-- SECTION: Basic Angles -->
+        <h2 class="text-2xl font-bold text-slate-800 mb-4 mt-8 flex items-center">
+            <span class="bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">1</span>
+            Basic Angle Relationships
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            
+            <!-- Complementary -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 print-break-inside-avoid">
+                <h3 class="text-xl font-bold text-indigo-600 mb-2">Complementary Angles</h3>
+                <p class="text-sm text-slate-500 mb-4">Two angles that add up to exactly 90&deg; (a right angle).</p>
+                <div class="flex flex-col items-center">
+                    <svg viewBox="0 0 100 100" class="w-40 h-40 stroke-slate-700 stroke-[2.5] fill-none stroke-linecap-round">
+                        <path d="M 20 80 L 80 80 M 20 80 L 20 20 M 20 80 L 60 30" />
+                        <!-- Right angle square -->
+                        <path d="M 20 70 L 30 70 L 30 80" class="stroke-red-400 stroke-2" />
+                        <text x="40" y="70" class="stroke-none fill-indigo-600 font-bold text-lg">a</text>
+                        <text x="28" y="50" class="stroke-none fill-emerald-600 font-bold text-lg">b</text>
+                    </svg>
+                    <div class="mt-4 bg-indigo-50 w-full rounded-lg p-3 text-center border-l-4 border-indigo-400">
+                        <code class="text-lg font-bold text-indigo-900">&ang;a + &ang;b = 90&deg;</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Supplementary -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 print-break-inside-avoid">
+                <h3 class="text-xl font-bold text-indigo-600 mb-2">Supplementary Angles</h3>
+                <p class="text-sm text-slate-500 mb-4">Two angles that add up to exactly 180&deg; (a straight line).</p>
+                <div class="flex flex-col items-center">
+                    <svg viewBox="0 0 100 100" class="w-40 h-40 stroke-slate-700 stroke-[2.5] fill-none stroke-linecap-round">
+                        <path d="M 10 70 L 90 70 M 50 70 L 75 25" />
+                        <!-- Arc -->
+                        <path d="M 35 70 A 15 15 0 0 1 65 70" class="stroke-indigo-300 stroke-2" stroke-dasharray="3" />
+                        <text x="35" y="60" class="stroke-none fill-indigo-600 font-bold text-lg">a</text>
+                        <text x="65" y="60" class="stroke-none fill-emerald-600 font-bold text-lg">b</text>
+                    </svg>
+                    <div class="mt-4 bg-indigo-50 w-full rounded-lg p-3 text-center border-l-4 border-indigo-400">
+                        <code class="text-lg font-bold text-indigo-900">&ang;a + &ang;b = 180&deg;</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: Transversal Lines -->
+        <h2 class="text-2xl font-bold text-slate-800 mb-4 mt-8 flex items-center">
+            <span class="bg-indigo-600 text-white w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">2</span>
+            Parallel Lines & Transversals
+        </h2>
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-10 print-break-inside-avoid">
+            
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <!-- Master Transversal Diagram -->
+                <div class="w-full md:w-1/3 flex justify-center bg-slate-50 rounded-xl p-4 border border-slate-100">
+                    <svg viewBox="0 0 150 150" class="w-full max-w-[250px] stroke-slate-800 stroke-[2.5] fill-none stroke-linecap-round font-sans">
+                        <line x1="20" y1="50" x2="130" y2="50" />
+                        <line x1="20" y1="100" x2="130" y2="100" />
+                        <line x1="55" y1="20" x2="95" y2="130" />
+                        <!-- Top Intersections -->
+                        <text x="50" y="42" class="stroke-none fill-blue-600 text-sm font-bold">1</text>
+                        <text x="75" y="42" class="stroke-none fill-red-500 text-sm font-bold">2</text>
+                        <text x="45" y="65" class="stroke-none fill-red-500 text-sm font-bold">3</text>
+                        <text x="70" y="65" class="stroke-none fill-blue-600 text-sm font-bold">4</text>
+                        <!-- Bottom Intersections -->
+                        <text x="68" y="92" class="stroke-none fill-blue-600 text-sm font-bold">5</text>
+                        <text x="93" y="92" class="stroke-none fill-red-500 text-sm font-bold">6</text>
+                        <text x="62" y="115" class="stroke-none fill-red-500 text-sm font-bold">7</text>
+                        <text x="88" y="115" class="stroke-none fill-blue-600 text-sm font-bold">8</text>
+                    </svg>
+                </div>
+                
+                <!-- Rules Grid -->
+                <div class="w-full md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-slate-800 mb-1">Vertical Angles</h4>
+                        <p class="text-sm text-slate-600 mb-2">Opposite each other. <span class="font-semibold text-indigo-600">Always Equal.</span></p>
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;1 = &ang;4</code>, 
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;5 = &ang;8</code>
+                    </div>
+                    
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-slate-800 mb-1">Corresponding Angles</h4>
+                        <p class="text-sm text-slate-600 mb-2">Same corner at each intersection. <span class="font-semibold text-indigo-600">Always Equal.</span></p>
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;1 = &ang;5</code>, 
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;3 = &ang;7</code>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-slate-800 mb-1">Alternate Interior</h4>
+                        <p class="text-sm text-slate-600 mb-2">Opposite sides, inside the parallels. <span class="font-semibold text-indigo-600">Always Equal.</span></p>
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;3 = &ang;6</code>, 
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;4 = &ang;5</code>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-slate-800 mb-1">Alternate Exterior</h4>
+                        <p class="text-sm text-slate-600 mb-2">Opposite sides, outside the parallels. <span class="font-semibold text-indigo-600">Always Equal.</span></p>
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;1 = &ang;8</code>, 
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm">&ang;2 = &ang;7</code>
+                    </div>
+
+                    <div class="bg-indigo-50 p-4 rounded-lg sm:col-span-2 border border-indigo-100">
+                        <h4 class="font-bold text-indigo-900 mb-1">Consecutive (Same-Side) Interior</h4>
+                        <p class="text-sm text-indigo-700 mb-2">Same side, inside the parallels. <span class="font-bold text-red-600">Supplementary (Adds to 180&deg;).</span></p>
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm text-indigo-900">&ang;3 + &ang;5 = 180&deg;</code>, 
+                        <code class="text-sm bg-white px-2 py-1 rounded border shadow-sm text-indigo-900">&ang;4 + &ang;6 = 180&deg;</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: Area & Surface Area -->
+        <h2 class="text-2xl font-bold text-slate-800 mb-4 mt-8 flex items-center">
+            <span class="bg-emerald-500 text-white w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">3</span>
+            Area & Surface Area (Interactive)
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            
+            <!-- Triangle Area -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">Area of a Triangle</h3>
+                    <p class="text-sm text-slate-500 mb-4">Click below to break down the formula.</p>
+                </div>
+                
+                <!-- Interactive Controls -->
+                <div class="flex gap-2 mb-4 justify-center">
+                    <button onclick="showTriArea('all', this)" class="tri-btn text-xs px-3 py-1 bg-emerald-600 text-white rounded-full hover:bg-emerald-700 transition">Full Area</button>
+                    <button onclick="showTriArea('base', this)" class="tri-btn text-xs px-3 py-1 bg-slate-100 text-slate-600 rounded-full hover:bg-slate-200 transition">Base (b)</button>
+                    <button onclick="showTriArea('height', this)" class="tri-btn text-xs px-3 py-1 bg-slate-100 text-slate-600 rounded-full hover:bg-slate-200 transition">Height (h)</button>
+                </div>
+
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <polygon id="tri-shape" points="20,90 100,90 60,20" class="fill-emerald-100 transition-all duration-300" />
+                        <line id="tri-height-line" x1="60" y1="20" x2="60" y2="90" stroke-dasharray="4" class="stroke-emerald-500 transition-all duration-300" />
+                        <!-- Right angle box -->
+                        <polyline points="60,82 68,82 68,90" class="stroke-emerald-500 stroke-1" />
+                        <text x="45" y="60" class="stroke-none fill-emerald-700 text-xs font-bold transition-all duration-300">h</text>
+                        <text x="58" y="108" class="stroke-none fill-slate-700 text-xs font-bold transition-all duration-300">base (b)</text>
+                        <line id="tri-base-line" x1="20" y1="90" x2="100" y2="90" class="stroke-transparent stroke-[6] transition-all duration-300" />
+                    </svg>
+                    <div class="bg-emerald-50 w-full rounded-lg p-3 text-center border-l-4 border-emerald-400 h-16 flex items-center justify-center">
+                        <code id="tri-area-formula" class="text-sm font-bold text-emerald-900 block transition-all duration-300">A = &frac12; &times; b &times; h</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rectangular Prism SA -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">SA: Rectangular Prism</h3>
+                    <p class="text-sm text-slate-500 mb-4">Explore the 3 pairs of rectangular faces.</p>
+                </div>
+                
+                <div class="flex gap-1 sm:gap-2 mb-4 justify-center flex-wrap">
+                    <button onclick="showRectSA('all', this)" class="rect-btn text-[10px] sm:text-xs px-2 py-1 bg-emerald-600 text-white rounded hover:bg-emerald-700 transition">All</button>
+                    <button onclick="showRectSA('fb', this)" class="rect-btn text-[10px] sm:text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 transition">Front/Back</button>
+                    <button onclick="showRectSA('tb', this)" class="rect-btn text-[10px] sm:text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 transition">Top/Bottom</button>
+                    <button onclick="showRectSA('lr', this)" class="rect-btn text-[10px] sm:text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 transition">Left/Right</button>
+                </div>
+
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <!-- Back -->
+                        <rect id="rect-back" x="40" y="20" width="60" height="40" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Bottom -->
+                        <polygon id="rect-bottom" points="20,90 40,60 100,60 80,90" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Top -->
+                        <polygon id="rect-top" points="20,50 40,20 100,20 80,50" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Left -->
+                        <polygon id="rect-left" points="20,50 40,20 40,60 20,90" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Right -->
+                        <polygon id="rect-right" points="80,50 100,20 100,60 80,90" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Front -->
+                        <rect id="rect-front" x="20" y="50" width="60" height="40" class="fill-emerald-100 stroke-slate-700 transition-all duration-300" />
+                        
+                        <text x="45" y="105" class="stroke-none fill-slate-700 text-[10px] font-bold">length (l)</text>
+                        <text x="85" y="80" class="stroke-none fill-slate-700 text-[10px] font-bold">width (w)</text>
+                        <text x="2" y="75" class="stroke-none fill-slate-700 text-[10px] font-bold">height (h)</text>
+                    </svg>
+                    <div class="bg-emerald-50 w-full rounded-lg p-3 text-center border-l-4 border-emerald-400 h-16 flex items-center justify-center">
+                        <code id="rect-formula" class="text-[11px] sm:text-[12px] font-bold text-emerald-900 block transition-all duration-300">
+                            SA = 2(l&times;h) + 2(l&times;w) + 2(w&times;h)
+                        </code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Triangular Prism SA -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-emerald-600 mb-2">SA: Triangular Prism</h3>
+                    <p class="text-sm text-slate-500 mb-4">Breakdown of bases and lateral faces.</p>
+                </div>
+                
+                <div class="flex gap-2 mb-4 justify-center flex-wrap">
+                    <button onclick="showTriPrismSA('all', this)" class="tp-btn text-[10px] sm:text-xs px-2 py-1 bg-emerald-600 text-white rounded hover:bg-emerald-700 transition">Total SA</button>
+                    <button onclick="showTriPrismSA('bases', this)" class="tp-btn text-[10px] sm:text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 transition">2 Bases</button>
+                    <button onclick="showTriPrismSA('rects', this)" class="tp-btn text-[10px] sm:text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded hover:bg-slate-200 transition">3 Rectangles</button>
+                </div>
+
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <!-- Back base -->
+                        <polygon id="tp-back" points="60,20 100,70 50,70" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Bottom rect -->
+                        <polygon id="tp-bottom" points="20,90 70,90 100,70 50,70" class="fill-transparent stroke-slate-300 transition-all duration-300" /> 
+                        <!-- Left rect -->
+                        <polygon id="tp-left" points="30,40 60,20 50,70 20,90" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Right rect -->
+                        <polygon id="tp-right" points="30,40 60,20 100,70 70,90" class="fill-transparent stroke-slate-300 transition-all duration-300" />
+                        <!-- Front base -->
+                        <polygon id="tp-front" points="30,40 70,90 20,90" class="fill-emerald-100 stroke-slate-700 transition-all duration-300" />
+                        
+                        <text x="40" y="80" class="stroke-none fill-slate-700 text-[10px] font-bold text-center">length</text>
+                    </svg>
+                    <div class="bg-emerald-50 w-full rounded-lg p-3 text-center border-l-4 border-emerald-400 h-16 flex items-center justify-center">
+                        <code id="tp-formula" class="text-[10px] sm:text-xs font-bold text-emerald-900 block transition-all duration-300">
+                            SA = 2(Base Area) + 3(Rect Areas)
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: Volume -->
+        <h2 class="text-2xl font-bold text-slate-800 mb-4 mt-8 flex items-center">
+            <span class="bg-amber-500 text-white w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">4</span>
+            Volume
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-10">
+            
+            <!-- Rectangular Prism Volume -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-amber-600 mb-2">Volume: Rectangular Prism</h3>
+                    <p class="text-sm text-slate-500 mb-4">The 3D space contained inside a box.</p>
+                </div>
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <rect x="40" y="20" width="60" height="40" class="stroke-slate-300" />
+                        <line x1="20" y1="50" x2="40" y2="20" class="stroke-slate-300"/>
+                        <line x1="80" y1="50" x2="100" y2="20" class="stroke-slate-300"/>
+                        <line x1="20" y1="90" x2="40" y2="60" class="stroke-slate-300"/>
+                        <line x1="80" y1="90" x2="100" y2="60" class="stroke-slate-300"/>
+                        <rect x="20" y="50" width="60" height="40" class="fill-amber-100/50" />
+                        <text x="45" y="65" class="stroke-none fill-amber-700 text-xs font-bold">Space Inside</text>
+                    </svg>
+                    <div class="bg-amber-50 w-full rounded-lg p-3 text-center border-l-4 border-amber-400">
+                        <code class="text-sm font-bold text-amber-900 block">V = l &times; w &times; h</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Triangular Prism Volume -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-amber-600 mb-2">Volume: Triangular Prism</h3>
+                    <p class="text-sm text-slate-500 mb-4">Area of the triangle multiplied by the prism's length.</p>
+                </div>
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <polygon points="60,20 100,70 50,70" class="stroke-slate-300" />
+                        <line x1="30" y1="40" x2="60" y2="20" class="stroke-slate-300" />
+                        <line x1="70" y1="90" x2="100" y2="70" class="stroke-slate-300" />
+                        <line x1="20" y1="90" x2="50" y2="70" class="stroke-slate-300" stroke-dasharray="3"/>
+                        <!-- Highlight Base -->
+                        <polygon points="30,40 70,90 20,90" class="fill-amber-100/80 stroke-amber-500 stroke-[3]" />
+                        <text x="40" y="70" class="stroke-none fill-amber-800 text-[10px] font-bold">Base Area (B)</text>
+                    </svg>
+                    <div class="bg-amber-50 w-full rounded-lg p-3 text-center border-l-4 border-amber-400">
+                        <code class="text-sm font-bold text-amber-900 block">V = Base Area &times; length</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pyramid Volume -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between print-break-inside-avoid">
+                <div>
+                    <h3 class="text-xl font-bold text-amber-600 mb-2">Volume: Pyramids</h3>
+                    <p class="text-sm text-slate-500 mb-4">Applies to both square/rectangular and triangular pyramids.</p>
+                </div>
+                <div class="flex-grow flex flex-col items-center justify-center">
+                    <svg viewBox="0 0 120 120" class="w-full h-28 stroke-slate-700 stroke-2 fill-none stroke-linejoin-round mb-4">
+                        <!-- Hidden lines -->
+                        <line x1="20" y1="90" x2="45" y2="75" class="stroke-slate-300" stroke-dasharray="3"/>
+                        <line x1="45" y1="75" x2="100" y2="75" class="stroke-slate-300" stroke-dasharray="3"/>
+                        <line x1="45" y1="75" x2="60" y2="20" class="stroke-slate-300" stroke-dasharray="3"/>
+                        <!-- Height -->
+                        <line x1="60" y1="82" x2="60" y2="20" class="stroke-amber-500" stroke-dasharray="4"/>
+                        <text x="65" y="55" class="stroke-none fill-amber-600 text-xs font-bold">h</text>
+                        <!-- Visible Base (highlighted) -->
+                        <polygon points="20,90 80,90 100,75 45,75" class="fill-amber-100/50 stroke-none" />
+                        <line x1="20" y1="90" x2="80" y2="90" />
+                        <line x1="80" y1="90" x2="100" y2="75" />
+                        <!-- Visible Edges to Apex -->
+                        <line x1="20" y1="90" x2="60" y2="20" />
+                        <line x1="80" y1="90" x2="60" y2="20" />
+                        <line x1="100" y1="75" x2="60" y2="20" />
+                        <text x="45" y="105" class="stroke-none fill-slate-700 text-xs font-bold">Base Area (B)</text>
+                    </svg>
+                    <div class="bg-amber-50 w-full rounded-lg p-3 text-center border-l-4 border-amber-400">
+                        <code class="text-sm font-bold text-amber-900 block">V = &#8531; &times; Base Area &times; h</code>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        // Triangle Area Interactive
+        function showTriArea(part, btn) {
+            document.querySelectorAll('.tri-btn').forEach(b => {
+                b.className = 'tri-btn text-xs px-3 py-1 rounded-full transition bg-slate-100 text-slate-600 hover:bg-slate-200';
+            });
+            btn.className = 'tri-btn text-xs px-3 py-1 rounded-full transition bg-emerald-600 text-white hover:bg-emerald-700';
+
+            const shape = document.getElementById('tri-shape');
+            const hLine = document.getElementById('tri-height-line');
+            const bLine = document.getElementById('tri-base-line');
+            const formula = document.getElementById('tri-area-formula');
+
+            shape.classList.remove('fill-emerald-100', 'fill-transparent');
+            hLine.classList.remove('stroke-emerald-500', 'stroke-slate-300', 'stroke-transparent');
+            bLine.classList.remove('stroke-emerald-500', 'stroke-slate-300', 'stroke-transparent');
+
+            if (part === 'all') {
+                shape.classList.add('fill-emerald-100');
+                hLine.classList.add('stroke-emerald-500');
+                bLine.classList.add('stroke-transparent');
+                formula.innerHTML = 'A = &frac12; &times; b &times; h';
+            } else if (part === 'base') {
+                shape.classList.add('fill-transparent');
+                hLine.classList.add('stroke-slate-300');
+                bLine.classList.add('stroke-emerald-500');
+                formula.innerHTML = 'Focus: Base (b)';
+            } else if (part === 'height') {
+                shape.classList.add('fill-transparent');
+                hLine.classList.add('stroke-emerald-500');
+                bLine.classList.add('stroke-transparent');
+                formula.innerHTML = 'Focus: Height (h)';
+            }
+        }
+
+        // Rectangular Prism SA Interactive
+        function showRectSA(part, btn) {
+            document.querySelectorAll('.rect-btn').forEach(b => {
+                b.className = 'rect-btn text-[10px] sm:text-xs px-2 py-1 rounded transition bg-slate-100 text-slate-600 hover:bg-slate-200';
+            });
+            btn.className = 'rect-btn text-[10px] sm:text-xs px-2 py-1 rounded transition bg-emerald-600 text-white hover:bg-emerald-700';
+
+            const faces = ['front', 'back', 'top', 'bottom', 'left', 'right'];
+            faces.forEach(f => {
+                const el = document.getElementById('rect-' + f);
+                el.classList.remove('fill-emerald-200', 'fill-emerald-100', 'fill-transparent');
+                el.classList.add('fill-transparent');
+            });
+
+            const formula = document.getElementById('rect-formula');
+
+            if (part === 'all') {
+                document.getElementById('rect-front').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'SA = 2(l&times;h) + 2(l&times;w) + 2(w&times;h)';
+            } else if (part === 'fb') {
+                document.getElementById('rect-front').classList.replace('fill-transparent', 'fill-emerald-200');
+                document.getElementById('rect-back').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'Front/Back = 2(l &times; h)';
+            } else if (part === 'tb') {
+                document.getElementById('rect-top').classList.replace('fill-transparent', 'fill-emerald-200');
+                document.getElementById('rect-bottom').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'Top/Bottom = 2(l &times; w)';
+            } else if (part === 'lr') {
+                document.getElementById('rect-left').classList.replace('fill-transparent', 'fill-emerald-200');
+                document.getElementById('rect-right').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'Left/Right = 2(w &times; h)';
+            }
+        }
+
+        // Triangular Prism SA Interactive
+        function showTriPrismSA(part, btn) {
+            document.querySelectorAll('.tp-btn').forEach(b => {
+                b.className = 'tp-btn text-[10px] sm:text-xs px-2 py-1 rounded transition bg-slate-100 text-slate-600 hover:bg-slate-200';
+            });
+            btn.className = 'tp-btn text-[10px] sm:text-xs px-2 py-1 rounded transition bg-emerald-600 text-white hover:bg-emerald-700';
+
+            ['front', 'back', 'bottom', 'left', 'right'].forEach(f => {
+                const el = document.getElementById('tp-' + f);
+                el.classList.remove('fill-emerald-200', 'fill-emerald-100', 'fill-transparent');
+                el.classList.add('fill-transparent');
+            });
+
+            const formula = document.getElementById('tp-formula');
+
+            if (part === 'all') {
+                document.getElementById('tp-front').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'SA = 2(Base Area) + 3(Rect Areas)';
+            } else if (part === 'bases') {
+                document.getElementById('tp-front').classList.replace('fill-transparent', 'fill-emerald-200');
+                document.getElementById('tp-back').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'Bases = 2 &times; (&frac12;bh)';
+            } else if (part === 'rects') {
+                document.getElementById('tp-bottom').classList.replace('fill-transparent', 'fill-emerald-100');
+                document.getElementById('tp-left').classList.replace('fill-transparent', 'fill-emerald-200');
+                document.getElementById('tp-right').classList.replace('fill-transparent', 'fill-emerald-100');
+                formula.innerHTML = 'Lateral Area = Sum of 3 Rectangles';
+            }
+        }
+    </script>
+</body>
+</html>
+

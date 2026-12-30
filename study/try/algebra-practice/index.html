@@ -1,0 +1,2788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miles's Algebra 1A-F Practice Station (50 Questions)</title>
+  
+  <!-- Tailwind CSS -->
+  <script>window.tailwind={}</script> 
+  
+  <!-- KaTeX for crisp mathematical formulas -->
+  
+  <link rel="stylesheet" href="../../lib/katex/katex.min.css"><script src="../../lib/katex/katex.min.js"></script>
+  
+  <!-- Tone.js for optional interactive sound effects -->
+  <script src="../../lib/tone.js"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    
+    .font-mono-math {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e293b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #475569;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+
+    .katex-display {
+      margin: 0.5em 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.25rem 0;
+    }
+  </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.container {
+  width: 100%;
+}@media (min-width: 640px) {
+
+  .container {
+    max-width: 640px;
+  }
+}@media (min-width: 768px) {
+
+  .container {
+    max-width: 768px;
+  }
+}@media (min-width: 1024px) {
+
+  .container {
+    max-width: 1024px;
+  }
+}@media (min-width: 1280px) {
+
+  .container {
+    max-width: 1280px;
+  }
+}@media (min-width: 1536px) {
+
+  .container {
+    max-width: 1536px;
+  }
+}.fixed {
+  position: fixed;
+}.absolute {
+  position: absolute;
+}.relative {
+  position: relative;
+}.sticky {
+  position: sticky;
+}.inset-0 {
+  inset: 0px;
+}.top-0 {
+  top: 0px;
+}.isolate {
+  isolation: isolate;
+}.z-40 {
+  z-index: 40;
+}.z-50 {
+  z-index: 50;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.mb-1 {
+  margin-bottom: 0.25rem;
+}.mb-1\.5 {
+  margin-bottom: 0.375rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.mb-3 {
+  margin-bottom: 0.75rem;
+}.mb-6 {
+  margin-bottom: 1.5rem;
+}.mt-6 {
+  margin-top: 1.5rem;
+}.mt-8 {
+  margin-top: 2rem;
+}.inline-block {
+  display: inline-block;
+}.inline {
+  display: inline;
+}.flex {
+  display: flex;
+}.grid {
+  display: grid;
+}.hidden {
+  display: none;
+}.h-10 {
+  height: 2.5rem;
+}.h-2\.5 {
+  height: 0.625rem;
+}.h-3 {
+  height: 0.75rem;
+}.h-5 {
+  height: 1.25rem;
+}.h-7 {
+  height: 1.75rem;
+}.h-9 {
+  height: 2.25rem;
+}.h-\[85vh\] {
+  height: 85vh;
+}.h-auto {
+  height: auto;
+}.h-full {
+  height: 100%;
+}.max-h-\[85vh\] {
+  max-height: 85vh;
+}.min-h-\[70px\] {
+  min-height: 70px;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-10 {
+  width: 2.5rem;
+}.w-3 {
+  width: 0.75rem;
+}.w-5 {
+  width: 1.25rem;
+}.w-7 {
+  width: 1.75rem;
+}.w-full {
+  width: 100%;
+}.max-w-2xl {
+  max-width: 42rem;
+}.max-w-3xl {
+  max-width: 48rem;
+}.max-w-6xl {
+  max-width: 72rem;
+}.flex-1 {
+  flex: 1 1 0%;
+}.cursor-crosshair {
+  cursor: crosshair;
+}.cursor-pointer {
+  cursor: pointer;
+}.select-none {
+  user-select: none;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}.grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-center {
+  align-items: center;
+}.justify-start {
+  justify-content: flex-start;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-3\.5 {
+  gap: 0.875rem;
+}.gap-4 {
+  gap: 1rem;
+}.space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.75rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.75rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.625rem * var(--tw-space-y-reverse));
+}.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}.overflow-hidden {
+  overflow: hidden;
+}.overflow-x-auto {
+  overflow-x: auto;
+}.overflow-y-auto {
+  overflow-y: auto;
+}.whitespace-nowrap {
+  white-space: nowrap;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-3xl {
+  border-radius: 1.5rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-2 {
+  border-width: 2px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-t {
+  border-top-width: 1px;
+}.border-emerald-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.border-emerald-500\/40 {
+  border-color: rgb(16 185 129 / 0.4);
+}.border-indigo-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(129 140 248 / var(--tw-border-opacity, 1));
+}.border-indigo-500\/30 {
+  border-color: rgb(99 102 241 / 0.3);
+}.border-rose-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(244 63 94 / var(--tw-border-opacity, 1));
+}.border-rose-500\/30 {
+  border-color: rgb(244 63 94 / 0.3);
+}.border-rose-500\/40 {
+  border-color: rgb(244 63 94 / 0.4);
+}.border-slate-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1));
+}.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1));
+}.border-slate-800\/60 {
+  border-color: rgb(30 41 59 / 0.6);
+}.border-slate-800\/80 {
+  border-color: rgb(30 41 59 / 0.8);
+}.border-white\/20 {
+  border-color: rgb(255 255 255 / 0.2);
+}.bg-amber-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(251 191 36 / var(--tw-bg-opacity, 1));
+}.bg-amber-500\/10 {
+  background-color: rgb(245 158 11 / 0.1);
+}.bg-blue-500\/10 {
+  background-color: rgb(59 130 246 / 0.1);
+}.bg-emerald-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(52 211 153 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 185 129 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500\/10 {
+  background-color: rgb(16 185 129 / 0.1);
+}.bg-emerald-950\/20 {
+  background-color: rgb(2 44 34 / 0.2);
+}.bg-emerald-950\/60 {
+  background-color: rgb(2 44 34 / 0.6);
+}.bg-indigo-500\/20 {
+  background-color: rgb(99 102 241 / 0.2);
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-purple-500\/10 {
+  background-color: rgb(168 85 247 / 0.1);
+}.bg-rose-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 63 94 / var(--tw-bg-opacity, 1));
+}.bg-rose-500\/20 {
+  background-color: rgb(244 63 94 / 0.2);
+}.bg-rose-950\/20 {
+  background-color: rgb(76 5 25 / 0.2);
+}.bg-rose-950\/60 {
+  background-color: rgb(76 5 25 / 0.6);
+}.bg-sky-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(56 189 248 / var(--tw-bg-opacity, 1));
+}.bg-slate-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}.bg-slate-800\/80 {
+  background-color: rgb(30 41 59 / 0.8);
+}.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}.bg-slate-900\/60 {
+  background-color: rgb(15 23 42 / 0.6);
+}.bg-slate-900\/70 {
+  background-color: rgb(15 23 42 / 0.7);
+}.bg-slate-900\/90 {
+  background-color: rgb(15 23 42 / 0.9);
+}.bg-slate-950 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 6 23 / var(--tw-bg-opacity, 1));
+}.bg-slate-950\/40 {
+  background-color: rgb(2 6 23 / 0.4);
+}.bg-slate-950\/50 {
+  background-color: rgb(2 6 23 / 0.5);
+}.bg-slate-950\/60 {
+  background-color: rgb(2 6 23 / 0.6);
+}.bg-slate-950\/70 {
+  background-color: rgb(2 6 23 / 0.7);
+}.bg-slate-950\/80 {
+  background-color: rgb(2 6 23 / 0.8);
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.bg-gradient-to-tr {
+  background-image: linear-gradient(to top right, var(--tw-gradient-stops));
+}.from-indigo-600 {
+  --tw-gradient-from: #4f46e5 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(79 70 229 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.to-violet-500 {
+  --tw-gradient-to: #8b5cf6 var(--tw-gradient-to-position);
+}.p-1\.5 {
+  padding: 0.375rem;
+}.p-2 {
+  padding: 0.5rem;
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3 {
+  padding: 0.75rem;
+}.p-3\.5 {
+  padding: 0.875rem;
+}.p-4 {
+  padding: 1rem;
+}.p-5 {
+  padding: 1.25rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}.pb-2 {
+  padding-bottom: 0.5rem;
+}.pb-4 {
+  padding-bottom: 1rem;
+}.pt-2 {
+  padding-top: 0.5rem;
+}.pt-3 {
+  padding-top: 0.75rem;
+}.pt-4 {
+  padding-top: 1rem;
+}.text-left {
+  text-align: left;
+}.text-right {
+  text-align: right;
+}.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}.font-sans {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-bold {
+  font-weight: 700;
+}.font-medium {
+  font-weight: 500;
+}.font-normal {
+  font-weight: 400;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.leading-relaxed {
+  line-height: 1.625;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-amber-300 {
+  --tw-text-opacity: 1;
+  color: rgb(252 211 77 / var(--tw-text-opacity, 1));
+}.text-amber-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 191 36 / var(--tw-text-opacity, 1));
+}.text-blue-400 {
+  --tw-text-opacity: 1;
+  color: rgb(96 165 250 / var(--tw-text-opacity, 1));
+}.text-emerald-200 {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}.text-emerald-400 {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}.text-indigo-300 {
+  --tw-text-opacity: 1;
+  color: rgb(165 180 252 / var(--tw-text-opacity, 1));
+}.text-indigo-400 {
+  --tw-text-opacity: 1;
+  color: rgb(129 140 248 / var(--tw-text-opacity, 1));
+}.text-purple-400 {
+  --tw-text-opacity: 1;
+  color: rgb(192 132 252 / var(--tw-text-opacity, 1));
+}.text-rose-200 {
+  --tw-text-opacity: 1;
+  color: rgb(254 205 211 / var(--tw-text-opacity, 1));
+}.text-rose-300 {
+  --tw-text-opacity: 1;
+  color: rgb(253 164 175 / var(--tw-text-opacity, 1));
+}.text-rose-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 113 133 / var(--tw-text-opacity, 1));
+}.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1));
+}.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-950 {
+  --tw-text-opacity: 1;
+  color: rgb(2 6 23 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.underline {
+  text-decoration-line: underline;
+}.opacity-60 {
+  opacity: 0.6;
+}.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-emerald-900\/30 {
+  --tw-shadow-color: rgb(6 78 59 / 0.3);
+  --tw-shadow: var(--tw-shadow-colored);
+}.shadow-indigo-500\/20 {
+  --tw-shadow-color: rgb(99 102 241 / 0.2);
+  --tw-shadow: var(--tw-shadow-colored);
+}.shadow-indigo-600\/30 {
+  --tw-shadow-color: rgb(79 70 229 / 0.3);
+  --tw-shadow: var(--tw-shadow-colored);
+}.shadow-slate-950\/40 {
+  --tw-shadow-color: rgb(2 6 23 / 0.4);
+  --tw-shadow: var(--tw-shadow-colored);
+}.ring-2 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-indigo-400 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(129 140 248 / var(--tw-ring-opacity, 1));
+}.ring-offset-2 {
+  --tw-ring-offset-width: 2px;
+}.ring-offset-slate-900 {
+  --tw-ring-offset-color: #0f172a;
+}.backdrop-blur-md {
+  --tw-backdrop-blur: blur(12px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.backdrop-blur-sm {
+  --tw-backdrop-blur: blur(4px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-200 {
+  transition-duration: 200ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.selection\:bg-indigo-500 *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.selection\:bg-indigo-500::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.hover\:border-indigo-500\/50:hover {
+  border-color: rgb(99 102 241 / 0.5);
+}.hover\:bg-indigo-500:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.hover\:bg-rose-500\/30:hover {
+  background-color: rgb(244 63 94 / 0.3);
+}.hover\:bg-slate-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-800:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}.hover\:text-rose-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(253 164 175 / var(--tw-text-opacity, 1));
+}.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.disabled\:pointer-events-none:disabled {
+  pointer-events: none;
+}.disabled\:opacity-30:disabled {
+  opacity: 0.3;
+}.group:hover .group-hover\:bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.group:hover .group-hover\:text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}@media (min-width: 640px) {
+
+  .sm\:block {
+    display: block;
+  }
+
+  .sm\:inline {
+    display: inline;
+  }
+
+  .sm\:grid-cols-10 {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .sm\:p-5 {
+    padding: 1.25rem;
+  }
+
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}@media (min-width: 768px) {
+
+  .md\:p-8 {
+    padding: 2rem;
+  }
+}</style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+  <header class="sticky top-0 z-40 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center shadow-lg shadow-indigo-500/20 text-white font-bold text-lg">M</div>
+        <div>
+          <h1 class="text-lg font-bold tracking-tight text-white flex items-center gap-2">
+            Miles's Algebra A Practice Station
+            <span class="text-xs px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">1A–F Review</span>
+          </h1>
+          <p class="text-xs text-slate-400">50 Targeted Practice Questions • Instant Answers & Graphs</p>
+        </div>
+      </div>
+
+      <!-- Action Tools (Sound, Scratchpad, Cheat Sheet, Question Map) -->
+      <div class="flex items-center space-x-2">
+        <button id="soundToggleBtn" onclick="toggleAudio()" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 border border-slate-700 transition flex items-center gap-1.5" title="Toggle audio chime">
+          <span id="soundIcon">🔊</span> <span class="hidden sm:inline">Audio</span>
+        </button>
+
+        <button onclick="toggleScratchpad()" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 border border-slate-700 transition flex items-center gap-1.5" title="Open digital scratchpad to show work">
+          <span>✏️</span> <span class="hidden sm:inline">Scratchpad</span>
+        </button>
+
+        <button onclick="toggleCheatSheet()" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 border border-slate-700 transition flex items-center gap-1.5" title="Algebra 1A-F formulas and rules">
+          <span>💡</span> <span class="hidden sm:inline">Rules & Sheet</span>
+        </button>
+
+        <button onclick="toggleGridModal()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/30 transition flex items-center gap-1.5">
+          <span>📋</span> <span class="hidden sm:inline">All 50</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 space-y-6">
+    <!-- Quick Stats Cards -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="bg-slate-900/70 border border-slate-800 p-3 rounded-2xl flex items-center space-x-3">
+        <div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 text-xl font-bold">🎯</div>
+        <div>
+          <div class="text-xs text-slate-400 font-medium">Question</div>
+          <div class="text-lg font-bold text-white"><span id="currentQNumber">1</span><span class="text-slate-500 text-sm font-normal"> / 50</span></div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/70 border border-slate-800 p-3 rounded-2xl flex items-center space-x-3">
+        <div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 text-xl font-bold">✅</div>
+        <div>
+          <div class="text-xs text-slate-400 font-medium">Correct</div>
+          <div class="text-lg font-bold text-emerald-400" id="correctScore">0</div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/70 border border-slate-800 p-3 rounded-2xl flex items-center space-x-3">
+        <div class="p-2.5 rounded-xl bg-amber-500/10 text-amber-400 text-xl font-bold">⚡</div>
+        <div>
+          <div class="text-xs text-slate-400 font-medium">Accuracy</div>
+          <div class="text-lg font-bold text-amber-300" id="accuracyPercent">0%</div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/70 border border-slate-800 p-3 rounded-2xl flex items-center space-x-3">
+        <div class="p-2.5 rounded-xl bg-purple-500/10 text-purple-400 text-xl font-bold">🔥</div>
+        <div>
+          <div class="text-xs text-slate-400 font-medium">Streak</div>
+          <div class="text-lg font-bold text-purple-400" id="streakCount">0</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overall Progress Bar -->
+    <div class="bg-slate-900/60 p-3 rounded-2xl border border-slate-800/80">
+      <div class="flex justify-between items-center text-xs text-slate-400 mb-1.5 font-medium">
+        <span>Completion Progress</span>
+        <span id="progressSummary">0 of 50 answered (0%)</span>
+      </div>
+      <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden flex">
+        <div id="progressBarCorrect" class="h-full bg-emerald-500 transition-all duration-300" style="width: 0%"></div>
+        <div id="progressBarIncorrect" class="h-full bg-rose-500 transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Category Tabs for fast hopping -->
+    <div class="flex items-center gap-2 overflow-x-auto pb-2 text-xs scrollbar-none">
+      <button onclick="filterCategory('ALL')" class="cat-pill active px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white font-medium whitespace-nowrap transition" data-cat="ALL">All (1-50)</button>
+      <button onclick="filterCategory('1A')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1A">1A: Expressions (1-12)</button>
+      <button onclick="filterCategory('1B')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1B">1B: Multi-Step Eq. (13-21)</button>
+      <button onclick="filterCategory('1D')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1D">1D: Inequalities (22-29)</button>
+      <button onclick="filterCategory('1E')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1E">1E: Compound (30-37)</button>
+      <button onclick="filterCategory('1F-Eq')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1F-Eq">1F: Abs Value Eq. (38-44)</button>
+      <button onclick="filterCategory('1F-Ineq')" class="cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition" data-cat="1F-Ineq">1F: Abs Value Ineq. (45-50)</button>
+    </div>
+
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 md:p-8 shadow-xl shadow-slate-950/40 relative">
+      <!-- Question meta bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4 mb-6">
+        <div class="flex items-center space-x-2">
+          <span id="badgeUnit" class="px-2.5 py-1 rounded-lg text-xs font-bold uppercase tracking-wider bg-indigo-500/20 text-indigo-400 border border-indigo-500/30">
+            Unit 1A
+          </span>
+          <span id="badgeTopic" class="text-xs text-slate-400 font-medium">
+            Evaluate Numerical Expression
+          </span>
+        </div>
+        <div class="text-xs text-slate-500 font-mono">
+          Question ID: #<span id="qDisplayId">1</span>
+        </div>
+      </div>
+
+      <!-- Problem Statement -->
+      <div class="mb-6">
+        <p class="text-sm uppercase tracking-wider font-semibold text-indigo-400 mb-2" id="qPromptType">Evaluate each expression:</p>
+        <div id="qLatexContent" class="text-2xl sm:text-3xl font-semibold text-slate-100 py-3 px-4 bg-slate-950/60 rounded-2xl border border-slate-800/80 min-h-[70px] flex items-center justify-start overflow-x-auto">
+          <!-- KaTeX will inject math here -->
+        </div>
+      </div>
+
+      <!-- Multiple Choice Options -->
+      <div id="optionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
+        <!-- Interactive option buttons will be rendered here dynamically -->
+      </div>
+
+      <!-- Instant Feedback & Step-by-Step Solution Card (Hidden until question is answered) -->
+      <div id="solutionBox" class="hidden mt-6 p-5 rounded-2xl border transition-all duration-300 bg-slate-950/80">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div id="feedbackBanner" class="flex items-center gap-2 font-bold text-base sm:text-lg">
+            <!-- Correct / Incorrect icon and message -->
+          </div>
+          <div class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+            Correct Answer: <strong id="correctAnswerBadge" class="text-emerald-400"></strong>
+          </div>
+        </div>
+
+        <!-- KaTeX / Algebraic Step by Step -->
+        <div class="text-slate-300 text-sm space-y-2.5 pt-2 border-t border-slate-800/80">
+          <div class="text-xs uppercase tracking-wider font-bold text-slate-400">Step-by-Step Algebraic Solution:</div>
+          <div id="solutionSteps" class="space-y-1.5 font-sans leading-relaxed">
+            <!-- Injected steps -->
+          </div>
+
+          <!-- Dynamic SVG Graph for Inequalities -->
+          <div id="graphContainer" class="hidden pt-3 border-t border-slate-800/60">
+            <div class="text-xs font-semibold text-slate-400 mb-1 flex items-center justify-between">
+              <span>Solution Number Line Graph:</span>
+              <span class="text-[11px] text-slate-500 font-normal">Matches your quiz review</span>
+            </div>
+            <div id="svgNumberLineWrapper" class="w-full overflow-x-auto bg-slate-900 rounded-xl p-3 border border-slate-800">
+              <!-- SVG graph inserted here -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Footer Navigation -->
+      <div class="flex items-center justify-between mt-8 pt-4 border-t border-slate-800">
+        <button id="prevBtn" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-800 hover:bg-slate-700 text-slate-300 transition flex items-center gap-2 disabled:opacity-30 disabled:pointer-events-none">
+          ← Previous
+        </button>
+
+        <div class="text-xs text-slate-500 hidden sm:block">
+          Use the <strong>All 50</strong> grid anytime to review or jump ahead
+        </div>
+
+        <button id="nextBtn" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/30 transition flex items-center gap-2">
+          Next Question →
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <div id="gridModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="p-5 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h2 class="text-base font-bold text-white">50-Question Practice Navigator</h2>
+          <p class="text-xs text-slate-400">Click any number to jump directly to that problem</p>
+        </div>
+        <button onclick="toggleGridModal()" class="text-slate-400 hover:text-white p-2 rounded-xl bg-slate-800/80">
+          ✕
+        </button>
+      </div>
+
+      <!-- Legend -->
+      <div class="px-5 py-2.5 bg-slate-950/50 flex flex-wrap gap-4 text-xs text-slate-400 border-b border-slate-800">
+        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-md bg-emerald-500 inline-block"></span> Correct</div>
+        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-md bg-rose-500 inline-block"></span> Incorrect</div>
+        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-md bg-slate-800 border border-slate-700 inline-block"></span> Unanswered</div>
+        <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-md border-2 border-indigo-400 inline-block"></span> Current</div>
+      </div>
+
+      <!-- Question Grid -->
+      <div class="p-5 overflow-y-auto flex-1">
+        <div id="modalButtonsGrid" class="grid grid-cols-5 sm:grid-cols-10 gap-2">
+          <!-- 50 buttons inserted dynamically -->
+        </div>
+      </div>
+
+      <div class="p-4 border-t border-slate-800 bg-slate-950/40 flex justify-between items-center text-xs text-slate-400">
+        <button onclick="resetAllProgress()" class="text-rose-400 hover:text-rose-300 font-medium transition">
+          Reset All Answers
+        </button>
+        <button onclick="toggleGridModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition">
+          Close Navigator
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="scratchpadModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-3xl w-full h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="text-lg">✏️</span>
+          <h2 class="text-sm sm:text-base font-bold text-white">Miles's Scratchpad & Whiteboard</h2>
+          <span class="text-xs text-slate-400 hidden sm:inline">(Draw or write out algebra steps)</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="clearCanvas()" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-500/20 text-rose-300 hover:bg-rose-500/30 transition border border-rose-500/30">
+            Clear
+          </button>
+          <button onclick="toggleScratchpad()" class="text-slate-400 hover:text-white p-1.5 rounded-xl bg-slate-800/80">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Canvas drawing area -->
+      <div class="flex-1 bg-slate-950 relative overflow-hidden">
+        <canvas id="scratchCanvas" class="w-full h-full cursor-crosshair"></canvas>
+      </div>
+
+      <div class="p-3 border-t border-slate-800 bg-slate-900 flex items-center justify-between text-xs text-slate-400">
+        <div class="flex items-center gap-3">
+          <span>Pen Color:</span>
+          <button onclick="setPenColor('#38bdf8')" class="w-5 h-5 rounded-full bg-sky-400 border border-white/20"></button>
+          <button onclick="setPenColor('#fbbf24')" class="w-5 h-5 rounded-full bg-amber-400 border border-white/20"></button>
+          <button onclick="setPenColor('#34d399')" class="w-5 h-5 rounded-full bg-emerald-400 border border-white/20"></button>
+          <button onclick="setPenColor('#ffffff')" class="w-5 h-5 rounded-full bg-white border border-white/20"></button>
+        </div>
+        <span class="text-slate-500">Works with mouse, stylus, or touch</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="cheatSheetModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="p-5 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="text-lg">💡</span>
+          <h2 class="text-base font-bold text-white">Algebra 1A-F Quick Review Key Rules</h2>
+        </div>
+        <button onclick="toggleCheatSheet()" class="text-slate-400 hover:text-white p-2 rounded-xl bg-slate-800/80">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-300">
+        <!-- 1A -->
+        <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
+          <h3 class="font-bold text-indigo-400 mb-1 text-sm">1A. Order of Operations (PEMDAS)</h3>
+          <p class="text-slate-400">1. Parentheses/Brackets & exponents first.</p>
+          <p class="text-slate-400">2. Multiplication & Division left to right (equal precedence).</p>
+          <p class="text-slate-400">3. Addition & Subtraction left to right. When substituting negatives, e.g., y = −5, always write (−5)² = 25.</p>
+        </div>
+
+        <!-- 1B -->
+        <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
+          <h3 class="font-bold text-indigo-400 mb-1 text-sm">1B. Multi-Step Equations</h3>
+          <p class="text-slate-400">• Clear denominators by multiplying the entire equation.</p>
+          <p class="text-slate-400">• Distribute carefully with negative signs (e.g., −(k+1) = −k − 1).</p>
+          <p class="text-slate-400">• If variables cancel out to 0 = 0 → <strong class="text-emerald-400">All Real Numbers</strong>.</p>
+          <p class="text-slate-400">• If variables cancel to a false statement like −10 = 7 → <strong class="text-rose-400">No Solution</strong>.</p>
+        </div>
+
+        <!-- 1D & 1E -->
+        <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
+          <h3 class="font-bold text-indigo-400 mb-1 text-sm">1D & 1E. Inequalities & Graphing</h3>
+          <p class="text-amber-300 font-semibold">• GOLDEN RULE: When multiplying or dividing both sides by a NEGATIVE number, FLIP the inequality sign!</p>
+          <p class="text-slate-400">• &lt;, &gt; use an <span class="underline">open circle</span>. ≤, ≥ use a <span class="underline">solid/closed circle</span>.</p>
+          <p class="text-slate-400">• <strong>AND</strong> compound inequalities: the variable is bounded between both numbers (overlap).</p>
+          <p class="text-slate-400">• <strong>OR</strong> compound inequalities: arrows graph pointing outwards in opposite directions.</p>
+        </div>
+
+        <!-- 1F -->
+        <div class="bg-slate-950/60 p-3.5 rounded-2xl border border-slate-800">
+          <h3 class="font-bold text-indigo-400 mb-1 text-sm">1F. Absolute Value Equations & Inequalities</h3>
+          <p class="text-slate-400">• Always isolate the absolute value |ax+b| first before splitting!</p>
+          <p class="text-slate-400">• Equation: |X| = c ⇒ X = c or X = −c. (If c &lt; 0 → No Solution).</p>
+          <p class="text-slate-400">• "Less than" |X| &lt; c ⇒ −c &lt; X &lt; c ("And" sandwich interval).</p>
+          <p class="text-slate-400">• "Great-OR" |X| &gt; c ⇒ X &gt; c or X &lt; −c ("Or" split interval).</p>
+        </div>
+      </div>
+
+      <div class="p-4 border-t border-slate-800 bg-slate-950/40 text-right">
+        <button onclick="toggleCheatSheet()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs transition">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* Question Database: 50 Questions directly mirroring Miles's 1A-F Quiz Review */
+    const questions = [
+      // 1A: Order of Operations (Numerical) Q1 - Q7
+      {
+        id: 1,
+        unit: "1A",
+        topic: "Evaluate Expression (PEMDAS)",
+        promptType: "Evaluate each expression:",
+        latex: "4 \\cdot 5 + (24 - 6) \\div 3",
+        options: ["26", "24", "32", "22"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Evaluate parentheses first: $(24 - 6) = 18$.",
+          "2. The expression is now $4 \\cdot 5 + 18 \\div 3$.",
+          "3. Perform multiplication and division from left to right: $4 \\cdot 5 = 20$ and $18 \\div 3 = 6$.",
+          "4. Finally add: $20 + 6 = 26$."
+        ]
+      },
+      {
+        id: 2,
+        unit: "1A",
+        topic: "Evaluate Expression (PEMDAS)",
+        promptType: "Evaluate each expression:",
+        latex: "8 \\div 4 + 3 \\cdot 12 \\div 4",
+        options: ["15", "11", "9", "13"],
+        correctIndex: 1,
+        explanationSteps: [
+          "1. Division first: $8 \\div 4 = 2$.",
+          "2. Next, multiply and divide from left to right: $3 \\cdot 12 = 36$, then $36 \\div 4 = 9$.",
+          "3. Now add the terms: $2 + 9 = 11$."
+        ]
+      },
+      {
+        id: 3,
+        unit: "1A",
+        topic: "Order of Operations with Negatives",
+        promptType: "Evaluate each expression:",
+        latex: "-7 - 4 \\cdot 3 + 5",
+        options: ["-14", "-28", "-11", "10"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Multiplication takes precedence: $4 \\cdot 3 = 12$.",
+          "2. Substitute back: $-7 - 12 + 5$.",
+          "3. Work from left to right: $-7 - 12 = -19$.",
+          "4. $-19 + 5 = -14$."
+        ]
+      },
+      {
+        id: 4,
+        unit: "1A",
+        topic: "Multiplication & Division with Negatives",
+        promptType: "Evaluate each expression:",
+        latex: "-5 + 12 \\div (-4) \\cdot (-6)",
+        options: ["13", "-23", "23", "-13"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Evaluate division: $12 \\div (-4) = -3$.",
+          "2. Multiply next: $(-3) \\cdot (-6) = +18$.",
+          "3. Finally add: $-5 + 18 = 13$."
+        ]
+      },
+      {
+        id: 5,
+        unit: "1A",
+        topic: "Expressions with Exponents",
+        promptType: "Evaluate each expression:",
+        latex: "2(5 + 1)^2 - 3(4 - 2)^2",
+        options: ["60", "48", "72", "36"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Parentheses: $(5 + 1) = 6$ and $(4 - 2) = 2$.",
+          "2. Apply exponents: $6^2 = 36$ and $2^2 = 4$.",
+          "3. Multiply: $2(36) = 72$ and $3(4) = 12$.",
+          "4. Subtract: $72 - 12 = 60$."
+        ]
+      },
+      {
+        id: 6,
+        unit: "1A",
+        topic: "Exponents & Multi-Step Operations",
+        promptType: "Evaluate each expression:",
+        latex: "4(4 - 1)^2 - 2(5 - 2) \\cdot 3",
+        options: ["18", "24", "12", "30"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Parentheses: $(4 - 1) = 3$ and $(5 - 2) = 3$.",
+          "2. Apply exponent: $3^2 = 9$.",
+          "3. Multiply first term: $4(9) = 36$.",
+          "4. Multiply second term: $2 \\cdot 3 \\cdot 3 = 18$.",
+          "5. Subtract: $36 - 18 = 18$."
+        ]
+      },
+      {
+        id: 7,
+        unit: "1A",
+        topic: "Order of Operations with Division",
+        promptType: "Evaluate each expression:",
+        latex: "6 + 3(8 - 5)^2 \\div 9",
+        options: ["9", "12", "15", "7"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Inside parentheses: $8 - 5 = 3$.",
+          "2. Exponent: $3^2 = 9$.",
+          "3. Multiply and divide left to right: $3 \\cdot 9 = 27$; then $27 \\div 9 = 3$.",
+          "4. Finally add: $6 + 3 = 9$."
+        ]
+      },
+
+      // 1A: Evaluate using values given Q8 - Q12
+      {
+        id: 8,
+        unit: "1A",
+        topic: "Evaluate with Values Given",
+        promptType: "Evaluate each using the values given:",
+        latex: "3y^2 + z; \\quad \\text{use } y = -4, \\text{ and } z = 3",
+        options: ["51", "-45", "27", "-51"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Replace $y$ with $(-4)$ and $z$ with $3$: $3(-4)^2 + 3$.",
+          "2. Remember $(-4)^2 = +16$ (a negative squared is positive).",
+          "3. Multiply: $3 \\cdot 16 = 48$.",
+          "4. Add $z$: $48 + 3 = 51$."
+        ]
+      },
+      {
+        id: 9,
+        unit: "1A",
+        topic: "Evaluate with Negative Variables",
+        promptType: "Evaluate each using the values given:",
+        latex: "4r - p; \\quad \\text{use } p = -2, \\text{ and } r = -5",
+        options: ["-18", "-22", "18", "-20"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Substitute: $4(-5) - (-2)$.",
+          "2. $4(-5) = -20$.",
+          "3. Subtracting a negative becomes addition: $-20 - (-2) = -20 + 2 = -18$."
+        ]
+      },
+      {
+        id: 10,
+        unit: "1A",
+        topic: "Evaluate Cubes and Variables",
+        promptType: "Evaluate each using the values given:",
+        latex: "3z^3 - x; \\quad \\text{use } x = 6, \\text{ and } z = 2",
+        options: ["18", "12", "24", "30"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Substitute $z = 2$ and $x = 6$: $3(2)^3 - 6$.",
+          "2. Cube 2 first: $2^3 = 8$.",
+          "3. Multiply: $3 \\cdot 8 = 24$.",
+          "4. Subtract: $24 - 6 = 18$."
+        ]
+      },
+      {
+        id: 11,
+        unit: "1A",
+        topic: "Evaluate Expression with Values",
+        promptType: "Evaluate each using the values given:",
+        latex: "z^3 + y; \\quad \\text{use } y = -7, \\text{ and } z = 3",
+        options: ["20", "16", "22", "-20"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Substitute $z = 3$ and $y = -7$: $3^3 + (-7)$.",
+          "2. Calculate exponent: $3^3 = 27$.",
+          "3. Add $(-7)$: $27 - 7 = 20$."
+        ]
+      },
+      {
+        id: 12,
+        unit: "1A",
+        topic: "Multi-Variable Evaluation",
+        promptType: "Evaluate each using the values given:",
+        latex: "2a^2 - 3b; \\quad \\text{use } a = -3, \\text{ and } b = 5",
+        options: ["3", "-33", "21", "-3"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Substitute $a = -3$ and $b = 5$: $2(-3)^2 - 3(5)$.",
+          "2. $(-3)^2 = 9$.",
+          "3. Multiply: $2(9) = 18$ and $3(5) = 15$.",
+          "4. Subtract: $18 - 15 = 3$."
+        ]
+      },
+
+      // 1B: Solve Linear Equations Q13 - Q21
+      {
+        id: 13,
+        unit: "1B",
+        topic: "Solve Linear Equation",
+        promptType: "Solve each equation:",
+        latex: "1 = \\frac{v + 7}{11}",
+        options: ["\\{4\\}", "\\{18\\}", "\\{-4\\}", "\\{7\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Clear the fraction by multiplying both sides by $11$: $11 \\cdot 1 = v + 7$.",
+          "2. $11 = v + 7$.",
+          "3. Subtract $7$ from both sides: $v = 11 - 7 = 4$."
+        ]
+      },
+      {
+        id: 14,
+        unit: "1B",
+        topic: "Two-Step Linear Equation",
+        promptType: "Solve each equation:",
+        latex: "4 + \\frac{r}{3} = 9",
+        options: ["\\{15\\}", "\\{12\\}", "\\{21\\}", "\\{5\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Subtract $4$ from both sides: $\\frac{r}{3} = 9 - 4 = 5$.",
+          "2. Multiply both sides by $3$: $r = 5 \\cdot 3 = 15$."
+        ]
+      },
+      {
+        id: 15,
+        unit: "1B",
+        topic: "Multi-Step Equation with Distributive Property",
+        promptType: "Solve each equation:",
+        latex: "4(4p + 1) - 2p = -52",
+        options: ["\\{-4\\}", "\\{4\\}", "\\{-3\\}", "\\{-5\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute the $4$: $16p + 4 - 2p = -52$.",
+          "2. Combine like terms: $(16p - 2p) + 4 = 14p + 4 = -52$.",
+          "3. Subtract $4$: $14p = -56$.",
+          "4. Divide by $14$: $p = \\frac{-56}{14} = -4$."
+        ]
+      },
+      {
+        id: 16,
+        unit: "1B",
+        topic: "Multi-Step Equation",
+        promptType: "Solve each equation:",
+        latex: "4(1 + 3x) - 5 = 47",
+        options: ["\\{4\\}", "\\{5\\}", "\\{3\\}", "\\{6\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute $4$: $4 + 12x - 5 = 47$.",
+          "2. Combine constants: $12x - 1 = 47$.",
+          "3. Add $1$: $12x = 48$.",
+          "4. Divide by $12$: $x = 4$."
+        ]
+      },
+      {
+        id: 17,
+        unit: "1B",
+        topic: "Variables on Both Sides with Distribution",
+        promptType: "Solve each equation:",
+        latex: "-(k + 2) = -2 - 2(k + 4)",
+        options: ["\\{-8\\}", "\\{8\\}", "\\{-6\\}", "\\{0\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute signs on both sides: $-k - 2 = -2 - 2k - 8$.",
+          "2. Combine like terms on right side: $-k - 2 = -2k - 10$.",
+          "3. Add $2k$ to both sides: $k - 2 = -10$.",
+          "4. Add $2$ to both sides: $k = -8$."
+        ]
+      },
+      {
+        id: 18,
+        unit: "1B",
+        topic: "Equations with Opposite Coefficients",
+        promptType: "Solve each equation:",
+        latex: "-3(2 + k) = 3(2 + k)",
+        options: ["\\{-2\\}", "\\{2\\}", "\\{0\\}", "\\text{All real numbers}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute both sides: $-6 - 3k = 6 + 3k$.",
+          "2. Add $3k$ to both sides: $-6 = 6 + 6k$.",
+          "3. Subtract $6$ from both sides: $-12 = 6k$.",
+          "4. Divide by $6$: $k = -2$."
+        ]
+      },
+      {
+        id: 19,
+        unit: "1B",
+        topic: "Special Cases (Identity)",
+        promptType: "Solve each equation:",
+        latex: "-4(a + 2) + 4(a + 2) = 0",
+        options: ["\\{\\text{All real numbers}\\}", "\\emptyset \\text{ (No solution)}", "\\{0\\}", "\\{-2\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Notice $-4(a+2) + 4(a+2)$ are exact opposites.",
+          "2. Distribute: $-4a - 8 + 4a + 8 = 0$.",
+          "3. Combine like terms: $0 = 0$.",
+          "4. Since $0 = 0$ is always true, the solution is { All real numbers }."
+        ]
+      },
+      {
+        id: 20,
+        unit: "1B",
+        topic: "Special Cases (No Solution)",
+        promptType: "Solve each equation:",
+        latex: "3(2x - 4) = 6x + 5",
+        options: ["\\emptyset \\text{ (No solution)}", "\\{\\text{All real numbers}\\}", "\\{0\\}", "\\{2\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute the $3$: $6x - 12 = 6x + 5$.",
+          "2. Subtract $6x$ from both sides: $-12 = 5$.",
+          "3. Since $-12 = 5$ is a false statement, there is No Solution ($\\emptyset$)."
+        ]
+      },
+      {
+        id: 21,
+        unit: "1B",
+        topic: "Multi-Step Equation with Combining Terms",
+        promptType: "Solve each equation:",
+        latex: "-6 + x = 2(-3 + 2x) - 3",
+        options: ["\\{1\\}", "\\{-1\\}", "\\{3\\}", "\\{0\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Distribute on right side: $-6 + x = -6 + 4x - 3$.",
+          "2. Combine constants on right side: $-6 + x = 4x - 9$.",
+          "3. Subtract $x$: $-6 = 3x - 9$.",
+          "4. Add $9$: $3 = 3x \\implies x = 1$."
+        ]
+      },
+
+      // 1D: Solve Inequalities & Graph Q22 - Q29
+      {
+        id: 22,
+        unit: "1D",
+        topic: "Inequalities with Division by Negative",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "\\frac{m}{-3} - 1 > 1",
+        options: ["m < -6", "m > -6", "m < 6", "m > 6"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -6, dir: "left", closed: false, min: -10, max: 0 },
+        explanationSteps: [
+          "1. Add $1$ to both sides: $\\frac{m}{-3} > 2$.",
+          "2. Multiply both sides by $-3$.",
+          "3. CRITICAL: When multiplying by a negative number, FLIP the inequality sign ($> \\to <$): $m < -6$.",
+          "4. Graph: Open circle at $-6$, shaded with arrow to the left."
+        ]
+      },
+      {
+        id: 23,
+        unit: "1D",
+        topic: "Inequalities with Negative Denominator",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "\\frac{n - 3}{-2} \\le 3",
+        options: ["n \\ge -3", "n \\le -3", "n \\ge 3", "n \\le -9"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -3, dir: "right", closed: true, min: -8, max: 2 },
+        explanationSteps: [
+          "1. Multiply both sides by $-2$ and flip the sign: $n - 3 \\ge -6$.",
+          "2. Add $3$ to both sides: $n \\ge -3$.",
+          "3. Graph: Solid/closed circle at $-3$, shaded with arrow to the right."
+        ]
+      },
+      {
+        id: 24,
+        unit: "1D",
+        topic: "Linear Inequality with Parentheses",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "4(2x + 1) \\le 28",
+        options: ["x \\le 3", "x \\ge 3", "x \\le 4", "x < 3"],
+        correctIndex: 0,
+        graph: { type: "ray", val: 3, dir: "left", closed: true, min: -2, max: 8 },
+        explanationSteps: [
+          "1. Distribute: $8x + 4 \\le 28$.",
+          "2. Subtract $4$: $8x \\le 24$.",
+          "3. Divide by positive $8$ (sign stays same): $x \\le 3$.",
+          "4. Graph: Solid circle at $3$, arrow pointing to the left."
+        ]
+      },
+      {
+        id: 25,
+        unit: "1D",
+        topic: "Inequality with Strict Inequality",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "2(4p - 1) < -26",
+        options: ["p < -3", "p > -3", "p \\le -3", "p < -4"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -3, dir: "left", closed: false, min: -8, max: 2 },
+        explanationSteps: [
+          "1. Distribute: $8p - 2 < -26$.",
+          "2. Add $2$: $8p < -24$.",
+          "3. Divide by $8$: $p < -3$.",
+          "4. Graph: Open circle at $-3$, arrow pointing to the left."
+        ]
+      },
+      {
+        id: 26,
+        unit: "1D",
+        topic: "Inequality with Variables on Both Sides",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "-2(-3v - 2) < -2 + 4v",
+        options: ["v < -3", "v > -3", "v < 3", "v > 3"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -3, dir: "left", closed: false, min: -8, max: 2 },
+        explanationSteps: [
+          "1. Distribute $-2$: $6v + 4 < -2 + 4v$.",
+          "2. Subtract $4v$ from both sides: $2v + 4 < -2$.",
+          "3. Subtract $4$: $2v < -6$.",
+          "4. Divide by $2$: $v < -3$."
+        ]
+      },
+      {
+        id: 27,
+        unit: "1D",
+        topic: "Inequality Requiring Sign Flip",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "-m + 8 > 3(m - 4)",
+        options: ["m < 5", "m > 5", "m < -5", "m \\le 5"],
+        correctIndex: 0,
+        graph: { type: "ray", val: 5, dir: "left", closed: false, min: 0, max: 10 },
+        explanationSteps: [
+          "1. Distribute $3$: $-m + 8 > 3m - 12$.",
+          "2. Subtract $3m$: $-4m + 8 > -12$.",
+          "3. Subtract $8$: $-4m > -20$.",
+          "4. Divide by $-4$ and flip the sign: $m < 5$."
+        ]
+      },
+      {
+        id: 28,
+        unit: "1D",
+        topic: "Two-Step Inequality with Fraction",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "\\frac{x}{4} + 3 \\ge 1",
+        options: ["x \\ge -8", "x \\le -8", "x \\ge 8", "x > -8"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -8, dir: "right", closed: true, min: -12, max: -2 },
+        explanationSteps: [
+          "1. Subtract $3$ from both sides: $\\frac{x}{4} \\ge -2$.",
+          "2. Multiply both sides by $4$: $x \\ge -8$.",
+          "3. Graph: Closed circle at $-8$, arrow to the right."
+        ]
+      },
+      {
+        id: 29,
+        unit: "1D",
+        topic: "Multi-Step Inequality with Negative Distribution",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "3 - 2(x + 4) \\ge 5",
+        options: ["x \\le -5", "x \\ge -5", "x \\le 5", "x \\ge 5"],
+        correctIndex: 0,
+        graph: { type: "ray", val: -5, dir: "left", closed: true, min: -10, max: 0 },
+        explanationSteps: [
+          "1. Distribute the $-2$: $3 - 2x - 8 \\ge 5$.",
+          "2. Combine constants: $-2x - 5 \\ge 5$.",
+          "3. Add $5$: $-2x \\ge 10$.",
+          "4. Divide by $-2$ and flip sign: $x \\le -5$."
+        ]
+      },
+
+      // 1E: Compound Inequalities Q30 - Q37
+      {
+        id: 30,
+        unit: "1E",
+        topic: "Compound Inequality (Double Inequality)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "-19 < 5p + 1 \\le -4",
+        options: ["-4 < p \\le -1", "-4 \\le p < -1", "-3 < p \\le 0", "p > -4 \\text{ or } p \\le -1"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -4, right: -1, leftClosed: false, rightClosed: true, min: -6, max: 2 },
+        explanationSteps: [
+          "1. Subtract $1$ from all three parts: $-19 - 1 < 5p \\le -4 - 1$.",
+          "2. $-20 < 5p \\le -5$.",
+          "3. Divide all three parts by $5$: $-4 < p \\le -1$.",
+          "4. Graph: Open circle at $-4$, closed circle at $-1$, shaded segment between them."
+        ]
+      },
+      {
+        id: 31,
+        unit: "1E",
+        topic: "Compound Inequality (Reversing Order)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "23 > 3k - 1 \\ge -19",
+        options: ["-6 \\le k < 8", "-6 < k \\le 8", "-8 \\le k < 6", "k < 8 \\text{ or } k \\ge -6"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -6, right: 8, leftClosed: true, rightClosed: false, min: -8, max: 10 },
+        explanationSteps: [
+          "1. Add $1$ to all three parts: $24 > 3k \\ge -18$.",
+          "2. Divide all three parts by $3$: $8 > k \\ge -6$.",
+          "3. Rewrite standard left-to-right (least to greatest): $-6 \\le k < 8$.",
+          "4. Graph: Closed circle at $-6$, open circle at $8$, shaded between."
+        ]
+      },
+      {
+        id: 32,
+        unit: "1E",
+        topic: "Compound Inequality (AND)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "3 - 8m \\ge -69 \\quad \\text{and} \\quad 4m + 5 \\ge -7",
+        options: ["-3 \\le m \\le 9", "-3 < m < 9", "m \\le -3 \\text{ or } m \\ge 9", "-9 \\le m \\le 3"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -3, right: 9, leftClosed: true, rightClosed: true, min: -5, max: 11 },
+        explanationSteps: [
+          "1. Solve first inequality: $3 - 8m \\ge -69 \\implies -8m \\ge -72 \\implies m \\le 9$ (flip sign).",
+          "2. Solve second inequality: $4m + 5 \\ge -7 \\implies 4m \\ge -12 \\implies m \\ge -3$.",
+          "3. Combine with 'and': $-3 \\le m \\le 9$.",
+          "4. Graph: Solid circles at both $-3$ and $9$, shaded connecting segment."
+        ]
+      },
+      {
+        id: 33,
+        unit: "1E",
+        topic: "Compound Inequality (AND)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "4 - 4x < 4 + 4x \\quad \\text{and} \\quad 9 - 7x > -5 - 5x",
+        options: ["0 < x < 7", "0 \\le x \\le 7", "x < 0 \\text{ or } x > 7", "-7 < x < 0"],
+        correctIndex: 0,
+        graph: { type: "interval", left: 0, right: 7, leftClosed: false, rightClosed: false, min: -2, max: 9 },
+        explanationSteps: [
+          "1. First part: $4 - 4x < 4 + 4x \\implies -8x < 0 \\implies x > 0$ (divided by $-8$, flipped sign).",
+          "2. Second part: $9 - 7x > -5 - 5x \\implies -2x > -14 \\implies x < 7$ (divided by $-2$, flipped sign).",
+          "3. Combined 'and': $0 < x < 7$.",
+          "4. Graph: Open circle at $0$, open circle at $7$, shaded between."
+        ]
+      },
+      {
+        id: 34,
+        unit: "1E",
+        topic: "Compound Inequality (OR)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "6 + k \\le -3k + 2 \\quad \\text{or} \\quad k + 2 < -2 + 2k",
+        options: ["k \\le -1 \\text{ or } k > 4", "-1 \\le k < 4", "k \\le 4 \\text{ or } k > -1", "\\text{All real numbers}"],
+        correctIndex: 0,
+        graph: { type: "two_rays", leftVal: -1, leftClosed: true, rightVal: 4, rightClosed: false, min: -4, max: 7 },
+        explanationSteps: [
+          "1. Solve first part: $6 + k \\le -3k + 2 \\implies 4k \\le -4 \\implies k \\le -1$.",
+          "2. Solve second part: $k + 2 < 2k - 2 \\implies -k < -4 \\implies k > 4$.",
+          "3. Combined with 'or': $k \\le -1 \\text{ or } k > 4$.",
+          "4. Graph: Solid circle at $-1$ with arrow pointing left; Open circle at $4$ with arrow pointing right."
+        ]
+      },
+      {
+        id: 35,
+        unit: "1E",
+        topic: "Compound Inequality (AND)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "3v + 3 \\le 3 - 6v \\quad \\text{and} \\quad -3v - 4 \\le 6 - 2v",
+        options: ["-10 \\le v \\le 0", "-10 < v < 0", "v \\le -10 \\text{ or } v \\ge 0", "-6 \\le v \\le 0"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -10, right: 0, leftClosed: true, rightClosed: true, min: -12, max: 2 },
+        explanationSteps: [
+          "1. Solve first inequality: $3v + 3 \\le 3 - 6v \\implies 9v \\le 0 \\implies v \\le 0$.",
+          "2. Solve second inequality: $-3v - 4 \\le 6 - 2v \\implies -v \\le 10 \\implies v \\ge -10$.",
+          "3. Combine 'and': $-10 \\le v \\le 0$."
+        ]
+      },
+      {
+        id: 36,
+        unit: "1E",
+        topic: "Compound Inequality (OR)",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "2x + 3 \\le -7 \\quad \\text{or} \\quad 4x - 1 \\ge 11",
+        options: ["x \\le -5 \\text{ or } x \\ge 3", "-5 \\le x \\le 3", "x < -5 \\text{ or } x > 3", "x \\le 3 \\text{ or } x \\ge -5"],
+        correctIndex: 0,
+        graph: { type: "two_rays", leftVal: -5, leftClosed: true, rightVal: 3, rightClosed: true, min: -8, max: 6 },
+        explanationSteps: [
+          "1. First part: $2x + 3 \\le -7 \\implies 2x \\le -10 \\implies x \\le -5$.",
+          "2. Second part: $4x - 1 \\ge 11 \\implies 4x \\ge 12 \\implies x \\ge 3$.",
+          "3. Final solution: $x \\le -5 \\text{ or } x \\ge 3$."
+        ]
+      },
+      {
+        id: 37,
+        unit: "1E",
+        topic: "Bounded Double Inequality",
+        promptType: "Solve each compound inequality and graph its solution:",
+        latex: "-14 \\le 3x - 2 < 10",
+        options: ["-4 \\le x < 4", "-4 < x \\le 4", "-4 \\le x \\le 4", "x \\le -4 \\text{ or } x > 4"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -4, right: 4, leftClosed: true, rightClosed: false, min: -6, max: 6 },
+        explanationSteps: [
+          "1. Add $2$ to all three sides: $-12 \\le 3x < 12$.",
+          "2. Divide all sides by $3$: $-4 \\le x < 4$.",
+          "3. Graph: Solid circle at $-4$, open circle at $4$, shaded between."
+        ]
+      },
+
+      // 1F: Solve Absolute Value Equations Q38 - Q44
+      {
+        id: 38,
+        unit: "1F-Eq",
+        topic: "Basic Absolute Value Equation",
+        promptType: "Solve each equation:",
+        latex: "\\left|\\frac{v}{5}\\right| = 4",
+        options: ["\\{20, -20\\}", "\\{20\\}", "\\{10, -10\\}", "\\{16, -16\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Split into two cases: $\\frac{v}{5} = 4$ or $\\frac{v}{5} = -4$.",
+          "2. Multiply both cases by $5$: $v = 20$ or $v = -20$.",
+          "3. Solution set: $\\{20, -20\\}$."
+        ]
+      },
+      {
+        id: 39,
+        unit: "1F-Eq",
+        topic: "Absolute Value with Denominator",
+        promptType: "Solve each equation:",
+        latex: "\\frac{|a - 4|}{6} = 1",
+        options: ["\\{10, -2\\}", "\\{10, 2\\}", "\\{8, -4\\}", "\\{6, -6\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Multiply both sides by $6$: $|a - 4| = 6$.",
+          "2. Split into two linear equations:",
+          "   Case 1: $a - 4 = 6 \\implies a = 10$.",
+          "   Case 2: $a - 4 = -6 \\implies a = -2$.",
+          "3. Solution set: $\\{10, -2\\}$."
+        ]
+      },
+      {
+        id: 40,
+        unit: "1F-Eq",
+        topic: "Multi-Step Absolute Value Equation",
+        promptType: "Solve each equation:",
+        latex: "3|2x + 8| = 36",
+        options: ["\\{2, -10\\}", "\\{3, -9\\}", "\\{4, -8\\}", "\\{-2, 10\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Isolate the absolute value by dividing by $3$: $|2x + 8| = 12$.",
+          "2. Split into two cases:",
+          "   Case 1: $2x + 8 = 12 \\implies 2x = 4 \\implies x = 2$.",
+          "   Case 2: $2x + 8 = -12 \\implies 2x = -20 \\implies x = -10$.",
+          "3. Solution set: $\\{2, -10\\}$."
+        ]
+      },
+      {
+        id: 41,
+        unit: "1F-Eq",
+        topic: "Isolating Absolute Value",
+        promptType: "Solve each equation:",
+        latex: "|2 + k| + 4 = 11",
+        options: ["\\{5, -9\\}", "\\{9, -5\\}", "\\{7, -7\\}", "\\{5, -5\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Subtract $4$ from both sides to isolate: $|2 + k| = 7$.",
+          "2. Case 1: $2 + k = 7 \\implies k = 5$.",
+          "3. Case 2: $2 + k = -7 \\implies k = -9$.",
+          "4. Solution set: $\\{5, -9\\}$."
+        ]
+      },
+      {
+        id: 42,
+        unit: "1F-Eq",
+        topic: "Absolute Value with Negative Multipliers",
+        promptType: "Solve each equation:",
+        latex: "6 - 2|3x - 3| = -18",
+        options: ["\\{5, -3\\}", "\\{7, -5\\}", "\\{3, -5\\}", "\\{6, -2\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Subtract $6$ from both sides: $-2|3x - 3| = -24$.",
+          "2. Divide by $-2$: $|3x - 3| = 12$.",
+          "3. Case 1: $3x - 3 = 12 \\implies 3x = 15 \\implies x = 5$.",
+          "4. Case 2: $3x - 3 = -12 \\implies 3x = -9 \\implies x = -3$.",
+          "5. Solution set: $\\{5, -3\\}$."
+        ]
+      },
+      {
+        id: 43,
+        unit: "1F-Eq",
+        topic: "Absolute Value with Negative Variable Inside",
+        promptType: "Solve each equation:",
+        latex: "4 + 5|-m - 7| = 49",
+        options: ["\\{2, -16\\}", "\\{-2, 16\\}", "\\{7, -7\\}", "\\{9, -9\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Subtract $4$: $5|-m - 7| = 45$.",
+          "2. Divide by $5$: $|-m - 7| = 9$.",
+          "3. Case 1: $-m - 7 = 9 \\implies -m = 16 \\implies m = -16$.",
+          "4. Case 2: $-m - 7 = -9 \\implies -m = -2 \\implies m = 2$.",
+          "5. Solution set: $\\{2, -16\\}$."
+        ]
+      },
+      {
+        id: 44,
+        unit: "1F-Eq",
+        topic: "Extraneous / No Solution Case",
+        promptType: "Solve each equation:",
+        latex: "|3x + 6| + 12 = 5",
+        options: ["\\emptyset \\text{ (No solution)}", "\\{-1, -3\\}", "\\{1, -5\\}", "\\{\\text{All real numbers}\\}"],
+        correctIndex: 0,
+        explanationSteps: [
+          "1. Subtract $12$ from both sides: $|3x + 6| = -7$.",
+          "2. Key rule: The absolute value of any real expression can NEVER be negative ($|X| \\ge 0$).",
+          "3. Therefore, there is No Solution ($\\emptyset$)."
+        ]
+      },
+
+      // 1F: Absolute Value Inequalities Q45 - Q50
+      {
+        id: 45,
+        unit: "1F-Ineq",
+        topic: "Absolute Value Inequality (< 'And')",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "|m + 6| < 8",
+        options: ["-14 < m < 2", "-14 \\le m \\le 2", "m < 2 \\text{ or } m > -14", "m > 2 \\text{ or } m < -14"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -14, right: 2, leftClosed: false, rightClosed: false, min: -16, max: 4 },
+        explanationSteps: [
+          "1. 'Less than' ($<$) forms an AND compound inequality (sandwich): $-8 < m + 6 < 8$.",
+          "2. Subtract $6$ from all three parts: $-8 - 6 < m < 8 - 6$.",
+          "3. $-14 < m < 2$.",
+          "4. Graph: Open circle at $-14$, open circle at $2$, shaded between them."
+        ]
+      },
+      {
+        id: 46,
+        unit: "1F-Ineq",
+        topic: "Absolute Value Inequality (> 'Or')",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "6 + |n + 2| > 11",
+        options: ["n > 3 \\text{ or } n < -7", "-7 < n < 3", "n \\ge 3 \\text{ or } n \\le -7", "n > 7 \\text{ or } n < -3"],
+        correctIndex: 0,
+        graph: { type: "two_rays", leftVal: -7, leftClosed: false, rightVal: 3, rightClosed: false, min: -9, max: 5 },
+        explanationSteps: [
+          "1. Isolate the absolute value by subtracting $6$: $|n + 2| > 5$.",
+          "2. 'Great-or' ($>$) splits into an OR compound inequality:",
+          "   $n + 2 > 5 \\implies n > 3$",
+          "   or $n + 2 < -5 \\implies n < -7$.",
+          "3. Solution: $n > 3 \\text{ or } n < -7$."
+        ]
+      },
+      {
+        id: 47,
+        unit: "1F-Ineq",
+        topic: "Dividing by Negative with Absolute Value",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "-3\\left|\\frac{a}{2}\\right| > -6",
+        options: ["-4 < a < 4", "a > 4 \\text{ or } a < -4", "-2 < a < 2", "-4 \\le a \\le 4"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -4, right: 4, leftClosed: false, rightClosed: false, min: -6, max: 6 },
+        explanationSteps: [
+          "1. Divide both sides by $-3$. Remember to FLIP $> \\to <$: $\\left|\\frac{a}{2}\\right| < 2$.",
+          "2. Now it is a 'less than' ($<$) condition: $-2 < \\frac{a}{2} < 2$.",
+          "3. Multiply all three parts by $2$: $-4 < a < 4$."
+        ]
+      },
+      {
+        id: 48,
+        unit: "1F-Ineq",
+        topic: "Fraction Absolute Value Inequality",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "\\frac{|4 + x|}{2} \\le 3",
+        options: ["-10 \\le x \\le 2", "-10 < x < 2", "x \\le 2 \\text{ or } x \\ge -10", "-2 \\le x \\le 10"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -10, right: 2, leftClosed: true, rightClosed: true, min: -12, max: 4 },
+        explanationSteps: [
+          "1. Multiply both sides by $2$: $|4 + x| \\le 6$.",
+          "2. Split into bounded interval: $-6 \\le 4 + x \\le 6$.",
+          "3. Subtract $4$: $-10 \\le x \\le 2$.",
+          "4. Graph: Solid circles at $-10$ and $2$, shaded between."
+        ]
+      },
+      {
+        id: 49,
+        unit: "1F-Ineq",
+        topic: "Absolute Value with Negative Coefficient Inside",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "|-2k| + 6 > 12",
+        options: ["k < -3 \\text{ or } k > 3", "-3 < k < 3", "k \\le -3 \\text{ or } k \\ge 3", "k > 3"],
+        correctIndex: 0,
+        graph: { type: "two_rays", leftVal: -3, leftClosed: false, rightVal: 3, rightClosed: false, min: -6, max: 6 },
+        explanationSteps: [
+          "1. Subtract $6$: $|-2k| > 6$.",
+          "2. Note that $|-2k| = 2|k|$, so $2|k| > 6 \\implies |k| > 3$.",
+          "3. Split for 'great-or': $k > 3 \\text{ or } k < -3$."
+        ]
+      },
+      {
+        id: 50,
+        unit: "1F-Ineq",
+        topic: "Multi-Step Absolute Value Inequality",
+        promptType: "Solve each inequality and graph its solution:",
+        latex: "8 + 7|a + 2| \\le 43",
+        options: ["-7 \\le a \\le 3", "-7 < a < 3", "a \\ge 3 \\text{ or } a \\le -7", "-5 \\le a \\le 5"],
+        correctIndex: 0,
+        graph: { type: "interval", left: -7, right: 3, leftClosed: true, rightClosed: true, min: -9, max: 5 },
+        explanationSteps: [
+          "1. Subtract $8$ from both sides: $7|a + 2| \\le 35$.",
+          "2. Divide by $7$: $|a + 2| \\le 5$.",
+          "3. Write as compound inequality: $-5 \\le a + 2 \\le 5$.",
+          "4. Subtract $2$ across all three sides: $-7 \\le a \\le 3$.",
+          "5. Graph: Closed circles at $-7$ and $3$, shaded segment connecting them."
+        ]
+      }
+    ];
+
+    let currentIndex = 0;
+    // userAnswers stores: { selectedIndex, isCorrect, optionsOrder }
+    const userAnswers = {};
+    let soundEnabled = true;
+    let synth = null;
+
+    // Shuffle options once for varied display positions while keeping correct tracking
+    function prepareQuestions() {
+      questions.forEach(q => {
+        // Create an array of option objects
+        const opts = q.options.map((opt, idx) => ({
+          text: opt,
+          isCorrect: idx === q.correctIndex
+        }));
+        
+        // Deterministic pseudo-shuffle based on question ID so it remains consistent
+        for (let i = opts.length - 1; i > 0; i--) {
+          const j = (q.id * 7 + i * 3) % (i + 1);
+          [opts[i], opts[j]] = [opts[j], opts[i]];
+        }
+        q.shuffledOptions = opts;
+      });
+    }
+
+    function renderQuestion(index) {
+      if (index < 0 || index >= questions.length) return;
+      currentIndex = index;
+      const q = questions[currentIndex];
+
+      // Update Header Badges & IDs
+      document.getElementById('currentQNumber').innerText = q.id;
+      document.getElementById('qDisplayId').innerText = q.id;
+      document.getElementById('badgeUnit').innerText = q.unit;
+      document.getElementById('badgeTopic').innerText = q.topic;
+      document.getElementById('qPromptType').innerText = q.promptType;
+
+      // Render Math Formula using KaTeX
+      const mathContainer = document.getElementById('qLatexContent');
+      try {
+        mathContainer.innerHTML = katex.renderToString(q.latex, {
+          displayMode: true,
+          throwOnError: false
+        });
+      } catch (err) {
+        mathContainer.innerText = q.latex;
+      }
+
+      // Check if already answered
+      const state = userAnswers[q.id];
+      const hasAnswered = !!state;
+
+      // Render Options
+      const optionsContainer = document.getElementById('optionsContainer');
+      optionsContainer.innerHTML = '';
+
+      const letters = ['A', 'B', 'C', 'D'];
+
+      q.shuffledOptions.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = `w-full text-left p-4 rounded-2xl border transition-all duration-200 flex items-center justify-between group text-sm sm:text-base font-medium `;
+
+        if (!hasAnswered) {
+          btn.className += `bg-slate-950/70 border-slate-800 hover:bg-slate-800 hover:border-indigo-500/50 text-slate-200 hover:text-white cursor-pointer`;
+          btn.onclick = () => handleSelectOption(idx);
+        } else {
+          // Already answered: style appropriately
+          btn.disabled = true;
+          if (opt.isCorrect) {
+            btn.className += `bg-emerald-950/60 border-emerald-500 text-emerald-200 font-bold shadow-md shadow-emerald-900/30`;
+          } else if (state.selectedIndex === idx && !opt.isCorrect) {
+            btn.className += `bg-rose-950/60 border-rose-500 text-rose-200`;
+          } else {
+            btn.className += `bg-slate-950/40 border-slate-800/60 text-slate-500 opacity-60`;
+          }
+        }
+
+        // Render option label and Math text
+        let renderedMath = opt.text;
+        try {
+          renderedMath = katex.renderToString(opt.text, { throwOnError: false });
+        } catch (e) {}
+
+        btn.innerHTML = `
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold ${hasAnswered && opt.isCorrect ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-300 group-hover:bg-indigo-600 group-hover:text-white'}">
+              ${letters[idx]}
+            </span>
+            <span class="font-mono-math">${renderedMath}</span>
+          </div>
+          <div>
+            ${hasAnswered ? (opt.isCorrect ? '<span class="text-emerald-400 font-bold text-lg">✓</span>' : (state.selectedIndex === idx ? '<span class="text-rose-400 font-bold text-lg">✗</span>' : '')) : ''}
+          </div>
+        `;
+        optionsContainer.appendChild(btn);
+      });
+
+      // Render or Hide Feedback Box
+      const solutionBox = document.getElementById('solutionBox');
+      if (hasAnswered) {
+        showSolutionBox(q, state);
+      } else {
+        solutionBox.classList.add('hidden');
+      }
+
+      // Prev / Next button states
+      document.getElementById('prevBtn').disabled = (currentIndex === 0);
+      document.getElementById('nextBtn').innerText = (currentIndex === questions.length - 1) ? 'Finish Practice 🎉' : 'Next Question →';
+
+      // Update Grid modal buttons styles
+      updateGridButtons();
+      updateStats();
+    }
+
+    function handleSelectOption(chosenIndex) {
+      const q = questions[currentIndex];
+      if (userAnswers[q.id]) return; // prevent re-answering
+
+      const chosen = q.shuffledOptions[chosenIndex];
+      const isCorrect = chosen.isCorrect;
+
+      userAnswers[q.id] = {
+        selectedIndex: chosenIndex,
+        isCorrect: isCorrect
+      };
+
+      // Sound play
+      playChime(isCorrect);
+
+      // Re-render question to apply highlight classes & reveal answer
+      renderQuestion(currentIndex);
+    }
+
+    function showSolutionBox(q, state) {
+      const solutionBox = document.getElementById('solutionBox');
+      const feedbackBanner = document.getElementById('feedbackBanner');
+      const correctAnswerBadge = document.getElementById('correctAnswerBadge');
+      const solutionSteps = document.getElementById('solutionSteps');
+      const graphContainer = document.getElementById('graphContainer');
+
+      solutionBox.classList.remove('hidden');
+
+      // Correct Option Text
+      const correctOpt = q.shuffledOptions.find(o => o.isCorrect);
+      try {
+        correctAnswerBadge.innerHTML = katex.renderToString(correctOpt.text, { throwOnError: false });
+      } catch (e) {
+        correctAnswerBadge.innerText = correctOpt.text;
+      }
+
+      // Feedback Banner Text
+      if (state.isCorrect) {
+        solutionBox.className = "mt-6 p-5 rounded-2xl border transition-all duration-300 bg-emerald-950/20 border-emerald-500/40";
+        feedbackBanner.innerHTML = `<span class="text-2xl">🎉</span> <span class="text-emerald-400">Awesome job, Miles! That's correct.</span>`;
+      } else {
+        solutionBox.className = "mt-6 p-5 rounded-2xl border transition-all duration-300 bg-rose-950/20 border-rose-500/40";
+        feedbackBanner.innerHTML = `<span class="text-2xl">💡</span> <span class="text-rose-400">Not quite! Here is how to work it out:</span>`;
+      }
+
+      // Render Step-by-Step KaTeX items
+      solutionSteps.innerHTML = '';
+      q.explanationSteps.forEach(step => {
+        const div = document.createElement('div');
+        div.className = "text-slate-300 text-sm";
+        // Parse simple inline $...$ with KaTeX
+        div.innerHTML = formatMathInString(step);
+        solutionSteps.appendChild(div);
+      });
+
+      // Inequality Graph Rendering
+      if (q.graph) {
+        graphContainer.classList.remove('hidden');
+        renderSvgNumberLine(q.graph);
+      } else {
+        graphContainer.classList.add('hidden');
+      }
+    }
+
+    /* Helper: Parse inline math in explanation strings */
+    function formatMathInString(str) {
+      return str.replace(/\$(.+?)\$/g, (match, formula) => {
+        try {
+          return katex.renderToString(formula, { throwOnError: false });
+        } catch (e) {
+          return match;
+        }
+      });
+    }
+
+    function renderSvgNumberLine(graph) {
+      const container = document.getElementById('svgNumberLineWrapper');
+      const width = 600;
+      const height = 75;
+      const yAxis = 38;
+      const padding = 45;
+
+      const minVal = graph.min;
+      const maxVal = graph.max;
+      const range = maxVal - minVal;
+
+      function xCoord(val) {
+        return padding + ((val - minVal) / range) * (width - 2 * padding);
+      }
+
+      let svg = `
+        <svg viewBox="0 0 ${width} ${height}" class="w-full h-auto select-none" style="min-width: 480px;">
+          <!-- Left and right arrows on the main axis -->
+          <defs>
+            <marker id="arrowLeft" markerWidth="6" markerHeight="6" refX="2" refY="3" orient="auto">
+              <polygon points="6 0, 0 3, 6 6" fill="#94a3b8"/>
+            </marker>
+            <marker id="arrowRight" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+              <polygon points="0 0, 6 3, 0 6" fill="#94a3b8"/>
+            </marker>
+            <marker id="solutionArrowLeft" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto">
+              <polygon points="8 0, 0 4, 8 8" fill="#ef4444"/>
+            </marker>
+            <marker id="solutionArrowRight" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <polygon points="0 0, 8 4, 0 8" fill="#ef4444"/>
+            </marker>
+          </defs>
+
+          <!-- Main Axis Line -->
+          <line x1="${padding - 10}" y1="${yAxis}" x2="${width - padding + 10}" y2="${yAxis}" 
+                stroke="#64748b" stroke-width="2" marker-start="url(#arrowLeft)" marker-end="url(#arrowRight)" />
+      `;
+
+      // Tick marks and numbers
+      const step = 1;
+      for (let v = minVal; v <= maxVal; v += step) {
+        const x = xCoord(v);
+        svg += `
+          <line x1="${x}" y1="${yAxis - 5}" x2="${x}" y2="${yAxis + 5}" stroke="#94a3b8" stroke-width="1.5" />
+          <text x="${x}" y="${yAxis + 20}" font-size="11" font-family="'JetBrains Mono', monospace" fill="#94a3b8" text-anchor="middle">${v}</text>
+        `;
+      }
+
+      // Highlighted Solution Overlay (Red bold line like the answer key)
+      if (graph.type === "ray") {
+        const xPt = xCoord(graph.val);
+        if (graph.dir === "left") {
+          svg += `
+            <line x1="${xPt}" y1="${yAxis}" x2="${padding - 12}" y2="${yAxis}" stroke="#ef4444" stroke-width="4.5" marker-end="url(#solutionArrowLeft)" />
+          `;
+        } else {
+          svg += `
+            <line x1="${xPt}" y1="${yAxis}" x2="${width - padding + 12}" y2="${yAxis}" stroke="#ef4444" stroke-width="4.5" marker-end="url(#solutionArrowRight)" />
+          `;
+        }
+        // Circle point
+        svg += `
+          <circle cx="${xPt}" cy="${yAxis}" r="5.5" 
+                  fill="${graph.closed ? '#ef4444' : '#0f172a'}" 
+                  stroke="#ef4444" stroke-width="3" />
+        `;
+      } else if (graph.type === "interval") {
+        const x1 = xCoord(graph.left);
+        const x2 = xCoord(graph.right);
+        svg += `
+          <line x1="${x1}" y1="${yAxis}" x2="${x2}" y2="${yAxis}" stroke="#ef4444" stroke-width="4.5" />
+          <circle cx="${x1}" cy="${yAxis}" r="5.5" fill="${graph.leftClosed ? '#ef4444' : '#0f172a'}" stroke="#ef4444" stroke-width="3" />
+          <circle cx="${x2}" cy="${yAxis}" r="5.5" fill="${graph.rightClosed ? '#ef4444' : '#0f172a'}" stroke="#ef4444" stroke-width="3" />
+        `;
+      } else if (graph.type === "two_rays") {
+        const xL = xCoord(graph.leftVal);
+        const xR = xCoord(graph.rightVal);
+        svg += `
+          <line x1="${xL}" y1="${yAxis}" x2="${padding - 12}" y2="${yAxis}" stroke="#ef4444" stroke-width="4.5" marker-end="url(#solutionArrowLeft)" />
+          <line x1="${xR}" y1="${yAxis}" x2="${width - padding + 12}" y2="${yAxis}" stroke="#ef4444" stroke-width="4.5" marker-end="url(#solutionArrowRight)" />
+          <circle cx="${xL}" cy="${yAxis}" r="5.5" fill="${graph.leftClosed ? '#ef4444' : '#0f172a'}" stroke="#ef4444" stroke-width="3" />
+          <circle cx="${xR}" cy="${yAxis}" r="5.5" fill="${graph.rightClosed ? '#ef4444' : '#0f172a'}" stroke="#ef4444" stroke-width="3" />
+        `;
+      }
+
+      svg += `</svg>`;
+      container.innerHTML = svg;
+    }
+
+    function updateStats() {
+      const answeredKeys = Object.keys(userAnswers);
+      const totalAnswered = answeredKeys.length;
+      let correctCount = 0;
+      let currentStreak = 0;
+      let tempStreak = 0;
+
+      // Calculate streak and total correct
+      questions.forEach(q => {
+        if (userAnswers[q.id]) {
+          if (userAnswers[q.id].isCorrect) {
+            correctCount++;
+            tempStreak++;
+            if (tempStreak > currentStreak) currentStreak = tempStreak;
+          } else {
+            tempStreak = 0;
+          }
+        }
+      });
+
+      document.getElementById('correctScore').innerText = correctCount;
+      const accuracy = totalAnswered > 0 ? Math.round((correctCount / totalAnswered) * 100) : 0;
+      document.getElementById('accuracyPercent').innerText = `${accuracy}%`;
+      document.getElementById('streakCount').innerText = currentStreak;
+
+      // Progress bars
+      const pctCorrect = (correctCount / questions.length) * 100;
+      const incorrectCount = totalAnswered - correctCount;
+      const pctIncorrect = (incorrectCount / questions.length) * 100;
+
+      document.getElementById('progressBarCorrect').style.width = `${pctCorrect}%`;
+      document.getElementById('progressBarIncorrect').style.width = `${pctIncorrect}%`;
+      document.getElementById('progressSummary').innerText = `${totalAnswered} of 50 answered (${Math.round((totalAnswered / 50) * 100)}%)`;
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        renderQuestion(currentIndex - 1);
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < questions.length - 1) {
+        renderQuestion(currentIndex + 1);
+      } else {
+        toggleGridModal();
+      }
+    }
+
+    function filterCategory(cat) {
+      // Highlight selected tab
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        if (btn.getAttribute('data-cat') === cat) {
+          btn.className = "cat-pill px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white font-medium whitespace-nowrap transition";
+        } else {
+          btn.className = "cat-pill px-3.5 py-1.5 rounded-xl bg-slate-900 text-slate-300 hover:bg-slate-800 font-medium whitespace-nowrap border border-slate-800 transition";
+        }
+      });
+
+      if (cat === 'ALL') {
+        renderQuestion(0);
+        return;
+      }
+
+      const matchIdx = questions.findIndex(q => q.unit === cat);
+      if (matchIdx !== -1) {
+        renderQuestion(matchIdx);
+      }
+    }
+
+    function toggleAudio() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').innerText = soundEnabled ? '🔊' : '🔇';
+    }
+
+    function playChime(isCorrect) {
+      if (!soundEnabled) return;
+      try {
+        if (!synth) {
+          synth = new Tone.PolySynth(Tone.Synth).toDestination();
+          synth.volume.value = -12;
+        }
+        Tone.start();
+        if (isCorrect) {
+          synth.triggerAttackRelease(["E5", "G#5", "B5"], "16n");
+        } else {
+          synth.triggerAttackRelease(["F3", "C3"], "12n");
+        }
+      } catch (e) {
+        // Fallback gracefully without throwing
+      }
+    }
+
+    function buildGridModalButtons() {
+      const container = document.getElementById('modalButtonsGrid');
+      container.innerHTML = '';
+
+      questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.id = `gridBtn-${q.id}`;
+        btn.innerText = q.id;
+        btn.onclick = () => {
+          renderQuestion(idx);
+          toggleGridModal();
+        };
+        btn.className = getGridButtonClass(q.id, idx);
+        container.appendChild(btn);
+      });
+    }
+
+    function getGridButtonClass(qId, idx) {
+      const isCurrent = (idx === currentIndex);
+      const state = userAnswers[qId];
+
+      let base = "h-9 rounded-xl font-mono text-xs font-semibold flex items-center justify-center transition ";
+
+      if (state) {
+        if (state.isCorrect) {
+          base += "bg-emerald-500 text-slate-950 font-bold ";
+        } else {
+          base += "bg-rose-500 text-white font-bold ";
+        }
+      } else {
+        base += "bg-slate-800 hover:bg-slate-700 text-slate-300 ";
+      }
+
+      if (isCurrent) {
+        base += "ring-2 ring-indigo-400 ring-offset-2 ring-offset-slate-900 ";
+      }
+
+      return base;
+    }
+
+    function updateGridButtons() {
+      questions.forEach((q, idx) => {
+        const btn = document.getElementById(`gridBtn-${q.id}`);
+        if (btn) {
+          btn.className = getGridButtonClass(q.id, idx);
+        }
+      });
+    }
+
+    function toggleGridModal() {
+      const modal = document.getElementById('gridModal');
+      modal.classList.toggle('hidden');
+      updateGridButtons();
+    }
+
+    function toggleCheatSheet() {
+      const modal = document.getElementById('cheatSheetModal');
+      modal.classList.toggle('hidden');
+    }
+
+    function resetAllProgress() {
+      // Clear answers object
+      for (const key in userAnswers) {
+        delete userAnswers[key];
+      }
+      renderQuestion(0);
+      toggleGridModal();
+    }
+
+    let canvas, ctx;
+    let isDrawing = false;
+    let penColor = '#38bdf8';
+
+    function toggleScratchpad() {
+      const modal = document.getElementById('scratchpadModal');
+      const isOpening = modal.classList.contains('hidden');
+      modal.classList.toggle('hidden');
+
+      if (isOpening) {
+        setTimeout(initCanvas, 50);
+      }
+    }
+
+    function setPenColor(color) {
+      penColor = color;
+      if (ctx) ctx.strokeStyle = penColor;
+    }
+
+    function initCanvas() {
+      canvas = document.getElementById('scratchCanvas');
+      if (!canvas) return;
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+
+      ctx = canvas.getContext('2d');
+      ctx.lineWidth = 2.5;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = penColor;
+
+      // Event listeners for Mouse & Touch
+      canvas.onmousedown = startDraw;
+      canvas.onmousemove = draw;
+      canvas.onmouseup = endDraw;
+      canvas.onmouseleave = endDraw;
+
+      canvas.ontouchstart = (e) => {
+        e.preventDefault();
+        const touch = e.touches[0];
+        const mouseEvent = new MouseEvent("mousedown", {
+          clientX: touch.clientX,
+          clientY: touch.clientY
+        });
+        canvas.dispatchEvent(mouseEvent);
+      };
+
+      canvas.ontouchmove = (e) => {
+        e.preventDefault();
+        const touch = e.touches[0];
+        const mouseEvent = new MouseEvent("mousemove", {
+          clientX: touch.clientX,
+          clientY: touch.clientY
+        });
+        canvas.dispatchEvent(mouseEvent);
+      };
+
+      canvas.ontouchend = (e) => {
+        e.preventDefault();
+        const mouseEvent = new MouseEvent("mouseup", {});
+        canvas.dispatchEvent(mouseEvent);
+      };
+    }
+
+    function startDraw(e) {
+      isDrawing = true;
+      const rect = canvas.getBoundingClientRect();
+      ctx.beginPath();
+      ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+    }
+
+    function draw(e) {
+      if (!isDrawing) return;
+      const rect = canvas.getBoundingClientRect();
+      ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+      ctx.stroke();
+    }
+
+    function endDraw() {
+      isDrawing = false;
+    }
+
+    function clearCanvas() {
+      if (ctx && canvas) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    window.onload = function() {
+      prepareQuestions();
+      buildGridModalButtons();
+      renderQuestion(0);
+    };
+  </script>
+</body>
+</html>

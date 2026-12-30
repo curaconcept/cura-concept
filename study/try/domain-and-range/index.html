@@ -1,0 +1,3222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miles's Algebra Lab: Functions, Domain & Range</title>
+  <!-- Tailwind CSS CDN -->
+  <script>window.tailwind={}</script>
+  <!-- Phosphor Icons -->
+  <style>@font-face{font-family:"Phosphor-Bold";src:url("../../lib/icons/ph-bold.woff2") format("woff2");font-display:block}.ph-bold{font-family: "Phosphor-Bold" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-feature-settings: "liga"; -moz-font-feature-settings: "liga=1"; -moz-font-feature-settings: "liga"; -ms-font-feature-settings: "liga" 1; font-feature-settings: "liga"; -webkit-font-variant-ligatures: discretionary-ligatures; font-variant-ligatures: discretionary-ligatures; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;}.ph-bold.ph-arrow-left:before{content:"\e058"}.ph-bold.ph-arrow-right:before{content:"\e06c"}.ph-bold.ph-arrows-counter-clockwise:before{content:"\e096"}.ph-bold.ph-arrows-down-up:before{content:"\e098"}.ph-bold.ph-arrows-left-right:before{content:"\e0a0"}.ph-bold.ph-book-open-text:before{content:"\e8f2"}.ph-bold.ph-check:before{content:"\e182"}.ph-bold.ph-function:before{content:"\ebe4"}.ph-bold.ph-lightbulb:before{content:"\e2dc"}.ph-bold.ph-list-numbers:before{content:"\e2f6"}.ph-bold.ph-number-circle-one:before{content:"\e36a"}.ph-bold.ph-number-circle-three:before{content:"\e37c"}.ph-bold.ph-number-circle-two:before{content:"\e382"}.ph-bold.ph-pencil-line:before{content:"\e3b2"}.ph-bold.ph-pencil-simple-line:before{content:"\ebc6"}.ph-bold.ph-ruler:before{content:"\e6b8"}.ph-bold.ph-sparkle:before{content:"\e6a2"}.ph-bold.ph-speaker-high:before{content:"\e44a"}.ph-bold.ph-speaker-slash:before{content:"\e45a"}.ph-bold.ph-squares-four:before{content:"\e464"}.ph-bold.ph-x:before{content:"\e4f6"}@font-face{font-family:"Phosphor-Fill";src:url("../../lib/icons/ph-fill.woff2") format("woff2");font-display:block}.ph-fill{font-family: "Phosphor-Fill" !important; speak: never; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; line-height: 1; letter-spacing: 0; -webkit-font-feature-settings: "liga"; -moz-font-feature-settings: "liga=1"; -moz-font-feature-settings: "liga"; -ms-font-feature-settings: "liga" 1; font-feature-settings: "liga"; -webkit-font-variant-ligatures: discretionary-ligatures; font-variant-ligatures: discretionary-ligatures; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;}.ph-fill.ph-check-circle:before{content:"\e184"}.ph-fill.ph-check-fat:before{content:"\eba6"}.ph-fill.ph-warning-circle:before{content:"\e4e2"}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: #cbd5e1;
+      border-radius: 9999px;
+    }
+    @keyframes pulseSubtle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.6; }
+    }
+    .pulse-subtle {
+      animation: pulseSubtle 2s infinite ease-in-out;
+    }
+  </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: "Plus Jakarta Sans", sans-serif; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: "JetBrains Mono", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.container {
+  width: 100%;
+}@media (min-width: 640px) {
+
+  .container {
+    max-width: 640px;
+  }
+}@media (min-width: 768px) {
+
+  .container {
+    max-width: 768px;
+  }
+}@media (min-width: 1024px) {
+
+  .container {
+    max-width: 1024px;
+  }
+}@media (min-width: 1280px) {
+
+  .container {
+    max-width: 1280px;
+  }
+}@media (min-width: 1536px) {
+
+  .container {
+    max-width: 1536px;
+  }
+}.pointer-events-none {
+  pointer-events: none;
+}.fixed {
+  position: fixed;
+}.absolute {
+  position: absolute;
+}.relative {
+  position: relative;
+}.sticky {
+  position: sticky;
+}.inset-0 {
+  inset: 0px;
+}.bottom-5 {
+  bottom: 1.25rem;
+}.right-5 {
+  right: 1.25rem;
+}.top-0 {
+  top: 0px;
+}.z-30 {
+  z-index: 30;
+}.z-50 {
+  z-index: 50;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.my-2 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}.mb-1 {
+  margin-bottom: 0.25rem;
+}.mb-1\.5 {
+  margin-bottom: 0.375rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.ml-1\.5 {
+  margin-left: 0.375rem;
+}.mr-1\.5 {
+  margin-right: 0.375rem;
+}.mt-1 {
+  margin-top: 0.25rem;
+}.mt-2 {
+  margin-top: 0.5rem;
+}.block {
+  display: block;
+}.flex {
+  display: flex;
+}.inline-flex {
+  display: inline-flex;
+}.grid {
+  display: grid;
+}.hidden {
+  display: none;
+}.h-10 {
+  height: 2.5rem;
+}.h-2\.5 {
+  height: 0.625rem;
+}.h-6 {
+  height: 1.5rem;
+}.h-8 {
+  height: 2rem;
+}.h-auto {
+  height: auto;
+}.h-full {
+  height: 100%;
+}.max-h-36 {
+  max-height: 9rem;
+}.max-h-\[90vh\] {
+  max-height: 90vh;
+}.min-h-\[140px\] {
+  min-height: 140px;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-0 {
+  width: 0px;
+}.w-10 {
+  width: 2.5rem;
+}.w-32 {
+  width: 8rem;
+}.w-6 {
+  width: 1.5rem;
+}.w-8 {
+  width: 2rem;
+}.w-full {
+  width: 100%;
+}.max-w-2xl {
+  max-width: 42rem;
+}.max-w-6xl {
+  max-width: 72rem;
+}.max-w-full {
+  max-width: 100%;
+}.max-w-xl {
+  max-width: 36rem;
+}.max-w-xs {
+  max-width: 20rem;
+}.flex-1 {
+  flex: 1 1 0%;
+}.translate-y-20 {
+  --tw-translate-y: 5rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.cursor-pointer {
+  cursor: pointer;
+}.list-inside {
+  list-style-position: inside;
+}.list-disc {
+  list-style-type: disc;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-center {
+  align-items: center;
+}.justify-end {
+  justify-content: flex-end;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1 {
+  gap: 0.25rem;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-2\.5 {
+  gap: 0.625rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.75rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.75rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
+}.overflow-hidden {
+  overflow: hidden;
+}.overflow-y-auto {
+  overflow-y: auto;
+}.rounded {
+  border-radius: 0.25rem;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-t {
+  border-top-width: 1px;
+}.border-amber-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 243 199 / var(--tw-border-opacity, 1));
+}.border-emerald-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(209 250 229 / var(--tw-border-opacity, 1));
+}.border-emerald-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(167 243 208 / var(--tw-border-opacity, 1));
+}.border-emerald-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(110 231 183 / var(--tw-border-opacity, 1));
+}.border-indigo-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(224 231 255 / var(--tw-border-opacity, 1));
+}.border-indigo-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(199 210 254 / var(--tw-border-opacity, 1));
+}.border-indigo-200\/80 {
+  border-color: rgb(199 210 254 / 0.8);
+}.border-indigo-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(67 56 202 / var(--tw-border-opacity, 1));
+}.border-purple-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(243 232 255 / var(--tw-border-opacity, 1));
+}.border-purple-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(233 213 255 / var(--tw-border-opacity, 1));
+}.border-rose-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 205 211 / var(--tw-border-opacity, 1));
+}.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1));
+}.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+}.border-slate-200\/80 {
+  border-color: rgb(226 232 240 / 0.8);
+}.border-slate-200\/90 {
+  border-color: rgb(226 232 240 / 0.9);
+}.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1));
+}.bg-amber-50\/50 {
+  background-color: rgb(255 251 235 / 0.5);
+}.bg-amber-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(217 119 6 / var(--tw-bg-opacity, 1));
+}.bg-blue-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(219 234 254 / var(--tw-bg-opacity, 1));
+}.bg-emerald-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 250 229 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(236 253 245 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50\/50 {
+  background-color: rgb(236 253 245 / 0.5);
+}.bg-emerald-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.bg-indigo-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(224 231 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50\/50 {
+  background-color: rgb(238 242 255 / 0.5);
+}.bg-indigo-50\/60 {
+  background-color: rgb(238 242 255 / 0.6);
+}.bg-indigo-50\/70 {
+  background-color: rgb(238 242 255 / 0.7);
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-purple-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(243 232 255 / var(--tw-bg-opacity, 1));
+}.bg-purple-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(250 245 255 / var(--tw-bg-opacity, 1));
+}.bg-rose-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.bg-slate-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}.bg-slate-900\/40 {
+  background-color: rgb(15 23 42 / 0.4);
+}.bg-slate-900\/50 {
+  background-color: rgb(15 23 42 / 0.5);
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.bg-white\/90 {
+  background-color: rgb(255 255 255 / 0.9);
+}.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}.bg-gradient-to-tr {
+  background-image: linear-gradient(to top right, var(--tw-gradient-stops));
+}.from-indigo-500 {
+  --tw-gradient-from: #6366f1 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(99 102 241 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-indigo-600 {
+  --tw-gradient-from: #4f46e5 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(79 70 229 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-slate-50 {
+  --tw-gradient-from: #f8fafc var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(248 250 252 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.to-indigo-50\/40 {
+  --tw-gradient-to: rgb(238 242 255 / 0.4) var(--tw-gradient-to-position);
+}.to-violet-500 {
+  --tw-gradient-to: #8b5cf6 var(--tw-gradient-to-position);
+}.p-1 {
+  padding: 0.25rem;
+}.p-1\.5 {
+  padding: 0.375rem;
+}.p-2 {
+  padding: 0.5rem;
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3 {
+  padding: 0.75rem;
+}.p-3\.5 {
+  padding: 0.875rem;
+}.p-4 {
+  padding: 1rem;
+}.p-5 {
+  padding: 1.25rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}.pb-3 {
+  padding-bottom: 0.75rem;
+}.pl-1 {
+  padding-left: 0.25rem;
+}.pl-4 {
+  padding-left: 1rem;
+}.pt-2 {
+  padding-top: 0.5rem;
+}.pt-3 {
+  padding-top: 0.75rem;
+}.pt-4 {
+  padding-top: 1rem;
+}.text-center {
+  text-align: center;
+}.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}.font-sans {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-black {
+  font-weight: 900;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.leading-snug {
+  line-height: 1.375;
+}.leading-tight {
+  line-height: 1.25;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-amber-500 {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
+}.text-amber-900 {
+  --tw-text-opacity: 1;
+  color: rgb(120 53 15 / var(--tw-text-opacity, 1));
+}.text-blue-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 64 175 / var(--tw-text-opacity, 1));
+}.text-emerald-400 {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1));
+}.text-emerald-700 {
+  --tw-text-opacity: 1;
+  color: rgb(4 120 87 / var(--tw-text-opacity, 1));
+}.text-emerald-800 {
+  --tw-text-opacity: 1;
+  color: rgb(6 95 70 / var(--tw-text-opacity, 1));
+}.text-emerald-900 {
+  --tw-text-opacity: 1;
+  color: rgb(6 78 59 / var(--tw-text-opacity, 1));
+}.text-indigo-500 {
+  --tw-text-opacity: 1;
+  color: rgb(99 102 241 / var(--tw-text-opacity, 1));
+}.text-indigo-600 {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.text-indigo-700 {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.text-indigo-800 {
+  --tw-text-opacity: 1;
+  color: rgb(55 48 163 / var(--tw-text-opacity, 1));
+}.text-indigo-900 {
+  --tw-text-opacity: 1;
+  color: rgb(49 46 129 / var(--tw-text-opacity, 1));
+}.text-indigo-950 {
+  --tw-text-opacity: 1;
+  color: rgb(30 27 75 / var(--tw-text-opacity, 1));
+}.text-purple-600 {
+  --tw-text-opacity: 1;
+  color: rgb(147 51 234 / var(--tw-text-opacity, 1));
+}.text-purple-700 {
+  --tw-text-opacity: 1;
+  color: rgb(126 34 206 / var(--tw-text-opacity, 1));
+}.text-purple-800 {
+  --tw-text-opacity: 1;
+  color: rgb(107 33 168 / var(--tw-text-opacity, 1));
+}.text-purple-900 {
+  --tw-text-opacity: 1;
+  color: rgb(88 28 135 / var(--tw-text-opacity, 1));
+}.text-rose-500 {
+  --tw-text-opacity: 1;
+  color: rgb(244 63 94 / var(--tw-text-opacity, 1));
+}.text-rose-600 {
+  --tw-text-opacity: 1;
+  color: rgb(225 29 72 / var(--tw-text-opacity, 1));
+}.text-rose-700 {
+  --tw-text-opacity: 1;
+  color: rgb(190 18 60 / var(--tw-text-opacity, 1));
+}.text-rose-800 {
+  --tw-text-opacity: 1;
+  color: rgb(159 18 57 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+}.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}.opacity-0 {
+  opacity: 0;
+}.opacity-85 {
+  opacity: 0.85;
+}.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-inner {
+  --tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-indigo-100 {
+  --tw-shadow-color: #e0e7ff;
+  --tw-shadow: var(--tw-shadow-colored);
+}.ring-2 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-indigo-300 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(165 180 252 / var(--tw-ring-opacity, 1));
+}.blur {
+  --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.grayscale {
+  --tw-grayscale: grayscale(100%);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.backdrop-blur {
+  --tw-backdrop-blur: blur(8px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.backdrop-blur-sm {
+  --tw-backdrop-blur: blur(4px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.backdrop-filter {
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.selection\:bg-indigo-500 *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.selection\:bg-indigo-500::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.hover\:bg-indigo-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(67 56 202 / var(--tw-bg-opacity, 1));
+}.hover\:bg-rose-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 228 230 / var(--tw-bg-opacity, 1));
+}.hover\:bg-rose-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-200:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.hover\:text-slate-600:hover {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.hover\:text-slate-700:hover {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}.focus\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.focus\:ring-emerald-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(16 185 129 / var(--tw-ring-opacity, 1));
+}.focus\:ring-indigo-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.focus\:ring-purple-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(168 85 247 / var(--tw-ring-opacity, 1));
+}.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}.disabled\:opacity-40:disabled {
+  opacity: 0.4;
+}@media (min-width: 640px) {
+
+  .sm\:block {
+    display: block;
+  }
+}@media (min-width: 768px) {
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
+  .md\:items-center {
+    align-items: center;
+  }
+
+  .md\:p-5 {
+    padding: 1.25rem;
+  }
+
+  .md\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .md\:p-8 {
+    padding: 2rem;
+  }
+
+  .md\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .md\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white shadow-md shadow-indigo-100">
+          <i class="ph-bold ph-function text-xl"></i>
+        </div>
+        <div>
+          <h1 class="font-extrabold text-lg text-slate-900 leading-tight">Miles's Algebra Session</h1>
+          <p class="text-xs font-semibold text-indigo-600">2A & 2B: Functions, Domain, Range & Notation</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="open-cheatsheet-btn" class="px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg flex items-center gap-1.5 transition">
+          <i class="ph-bold ph-book-open-text text-indigo-600"></i>
+          <span>Rules & Cheat Sheet</span>
+        </button>
+        <button id="open-scratchpad-btn" class="px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg flex items-center gap-1.5 transition">
+          <i class="ph-bold ph-pencil-simple-line text-indigo-600"></i>
+          <span>Scratchpad</span>
+        </button>
+        <button id="sound-toggle-btn" class="p-2 text-slate-600 bg-slate-100 hover:bg-slate-200 rounded-lg transition" title="Toggle audio feedback">
+          <i id="sound-icon" class="ph-bold ph-speaker-high text-base"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto p-4 md:p-6 flex flex-col gap-6">
+
+    <!-- Top Controller: Category filter, progress bar & quick jump -->
+    <div class="glass-card rounded-2xl border border-slate-200/80 p-4 md:p-5 flex flex-col gap-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+        <!-- Topic Pills -->
+        <div class="flex flex-wrap items-center gap-1.5" id="topic-filters">
+          <button data-topic="all" class="topic-btn active px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-indigo-600 text-white shadow-sm">All Questions (<span id="count-all">0</span>)</button>
+          <button data-topic="pairs" class="topic-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-slate-100 text-slate-600 hover:bg-slate-200">2A: Ordered Pairs (<span id="count-pairs">0</span>)</button>
+          <button data-topic="graphs" class="topic-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-slate-100 text-slate-600 hover:bg-slate-200">2A: Graphs (<span id="count-graphs">0</span>)</button>
+          <button data-topic="notation" class="topic-btn px-3.5 py-1.5 rounded-xl text-xs font-bold transition bg-slate-100 text-slate-600 hover:bg-slate-200">2B: Equations & Notation (<span id="count-notation">0</span>)</button>
+        </div>
+
+        <!-- Mode badge & counter -->
+        <div class="flex items-center gap-3">
+          <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Question <span id="current-q-index" class="text-indigo-600 font-extrabold text-sm">1</span> of <span id="total-q-count">0</span></span>
+          <button id="toggle-grid-btn" class="p-1.5 text-xs font-bold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center gap-1">
+            <i class="ph-bold ph-squares-four text-sm"></i>
+            <span>Jump</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Linear Progress Bar -->
+      <div class="flex items-center gap-3">
+        <div class="flex-1 bg-slate-100 rounded-full h-2.5 overflow-hidden border border-slate-200">
+          <div id="progress-bar-fill" class="bg-gradient-to-r from-indigo-500 to-violet-500 h-full w-0 transition-all duration-300"></div>
+        </div>
+        <span id="progress-percentage" class="text-xs font-mono font-bold text-indigo-700">0% Mastered</span>
+      </div>
+
+      <!-- Quick Navigator Drawer (collapsible) -->
+      <div id="quick-jump-container" class="hidden pt-2">
+        <div class="text-xs font-semibold text-slate-500 mb-2">Jump directly to any problem:</div>
+        <div id="quick-jump-grid" class="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto custom-scrollbar p-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+    <div id="question-card" class="glass-card rounded-2xl border border-slate-200/90 shadow-md p-5 md:p-8 flex flex-col gap-6 relative">
+      
+      <!-- Top Card Header: Badge & Status -->
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <div class="flex items-center gap-2">
+          <span id="q-category-tag" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-indigo-100 text-indigo-800 uppercase tracking-wider">2A Ordered Pairs</span>
+          <span id="q-origin-tag" class="px-2 py-0.5 rounded text-[11px] font-semibold bg-slate-100 text-slate-600">Worksheet 1 #1</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="solved-badge" class="hidden text-xs font-bold px-2 py-1 rounded-md bg-emerald-100 text-emerald-700 flex items-center gap-1">
+            <i class="ph-fill ph-check-circle"></i> Completed
+          </span>
+          <button id="reset-q-btn" class="text-xs text-slate-400 hover:text-slate-600 transition flex items-center gap-1" title="Reset this problem">
+            <i class="ph-bold ph-arrows-counter-clockwise"></i> Try Again
+          </button>
+        </div>
+      </div>
+
+      <!-- Question Title & Content Area -->
+      <div class="flex flex-col gap-3">
+        <h2 id="q-instruction" class="text-xl md:text-2xl font-black text-slate-900 tracking-tight leading-snug">
+          Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.
+        </h2>
+        
+        <!-- Dynamic Content Body (Ordered Pairs / SVG Graph / Equation) -->
+        <div id="q-content-display" class="my-2 p-5 bg-gradient-to-br from-slate-50 to-indigo-50/40 rounded-xl border border-indigo-100 flex flex-col items-center justify-center min-h-[140px]">
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+
+      <!-- User Interaction / Practice Form -->
+      <div id="user-interaction-area" class="bg-white rounded-xl p-4 md:p-5 border border-slate-200 flex flex-col gap-4">
+        <!-- Interactive widgets populated by question type -->
+        <div id="interactive-fields" class="flex flex-col gap-4">
+          <!-- Dynamic inputs -->
+        </div>
+
+        <!-- Action Button Row -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100">
+          <div class="flex items-center gap-2">
+            <button id="check-ans-btn" class="px-5 py-2.5 rounded-xl font-bold text-sm bg-indigo-600 text-white shadow-md hover:bg-indigo-700 active:scale-95 transition flex items-center gap-2">
+              <i class="ph-bold ph-check text-base"></i>
+              <span>Check Answer</span>
+            </button>
+            <button id="toggle-steps-btn" class="px-4 py-2.5 rounded-xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 active:scale-95 transition flex items-center gap-1.5">
+              <i class="ph-bold ph-lightbulb text-amber-500 text-base"></i>
+              <span id="steps-btn-text">Show Steps & Solution</span>
+            </button>
+          </div>
+          
+          <div id="feedback-message" class="text-sm font-bold hidden flex items-center gap-1.5">
+            <!-- Feedback populates here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Step-by-Step Solution Drawer (Expanded when clicked or answered) -->
+      <div id="solution-drawer" class="hidden flex-col gap-4 p-5 bg-indigo-50/70 border border-indigo-200 rounded-2xl transition-all">
+        <div class="flex items-center justify-between border-b border-indigo-200/80 pb-3">
+          <div class="flex items-center gap-2 font-black text-indigo-950 text-base">
+            <i class="ph-fill ph-check-fat text-indigo-600"></i>
+            <span>Detailed Walkthrough & Answer Key</span>
+          </div>
+          <span class="text-xs font-mono font-bold text-indigo-600 bg-white px-2 py-1 rounded border border-indigo-200">Key for Miles</span>
+        </div>
+
+        <div id="solution-steps" class="flex flex-col gap-3 text-sm text-slate-800">
+          <!-- Populated dynamically with formatted step 1, 2, 3 -->
+        </div>
+      </div>
+
+      <!-- Bottom Pager Navigation: Previous / Next -->
+      <div class="flex items-center justify-between pt-4 border-t border-slate-100 mt-2">
+        <button id="prev-btn" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center gap-2 transition disabled:opacity-40 disabled:cursor-not-allowed">
+          <i class="ph-bold ph-arrow-left"></i>
+          <span>Previous</span>
+        </button>
+        <div class="text-xs text-slate-400 font-medium hidden sm:block">
+          Use the arrows or click <span class="font-bold text-slate-600">"Next"</span> to step through with Miles!
+        </div>
+        <button id="next-btn" class="px-5 py-2 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white flex items-center gap-2 transition shadow-sm">
+          <span>Next</span>
+          <i class="ph-bold ph-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+
+  </main>
+
+  <div id="cheatsheet-modal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="p-4 border-b border-slate-100 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2">
+          <i class="ph-bold ph-sparkle text-indigo-600 text-lg"></i>
+          <h3 class="font-extrabold text-slate-900">Algebra Cheat Sheet & Core Concepts</h3>
+        </div>
+        <button id="close-cheatsheet-btn" class="p-1.5 text-slate-400 hover:text-slate-700 rounded-lg">
+          <i class="ph-bold ph-x text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-5 text-sm custom-scrollbar text-slate-700">
+        <!-- Topic 1 -->
+        <div class="bg-indigo-50/50 p-4 rounded-xl border border-indigo-100">
+          <h4 class="font-black text-indigo-900 text-base mb-1.5 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-indigo-600 text-white inline-flex items-center justify-center text-xs">1</span>
+            Ordered Pairs: Domain, Range & Function
+          </h4>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700 pl-1 text-xs md:text-sm">
+            <li><strong>Domain (x):</strong> The collection of all the first numbers (inputs). Always list from least to greatest without repeating duplicates! e.g., {−6, −3, 0, 7, 9}.</li>
+            <li><strong>Range (y):</strong> The collection of all the second numbers (outputs). List from least to greatest without repeating duplicates!</li>
+            <li><strong>Is it a function?:</strong> Look only at the <span class="text-indigo-600 font-bold">x-values</span>. If any x-value shows up more than once with a different y-value, it is <strong>NOT</strong> a function. If all x-values are distinct, it <strong>IS</strong> a function!</li>
+          </ul>
+        </div>
+
+        <!-- Topic 2 -->
+        <div class="bg-emerald-50/50 p-4 rounded-xl border border-emerald-100">
+          <h4 class="font-black text-emerald-900 text-base mb-1.5 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-emerald-600 text-white inline-flex items-center justify-center text-xs">2</span>
+            Continuous Graphs: Domain, Range & Vertical Line Test
+          </h4>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700 pl-1 text-xs md:text-sm">
+            <li><strong>Domain:</strong> How far left to how far right: [far left x, far right x].</li>
+            <li><strong>Range:</strong> How far down to how far up: [lowest y, highest y].</li>
+            <li><strong>Brackets vs Parentheses:</strong>
+              <div class="mt-1 pl-4 space-y-1">
+                <div>○ (Open circle) ⇒ use parentheses <span class="font-mono font-bold text-slate-800">()</span> (value is NOT included).</div>
+                <div>■ or ● (Closed dot/square or solid curve) ⇒ use square brackets <span class="font-mono font-bold text-slate-800">[]</span> (value IS included).</div>
+              </div>
+            </li>
+            <li><strong>Vertical Line Test:</strong> If any vertical line passes through more than one point on the graph at the same time, it <strong>FAILS</strong> and is <strong>NOT</strong> a function.</li>
+          </ul>
+        </div>
+
+        <!-- Topic 3 -->
+        <div class="bg-amber-50/50 p-4 rounded-xl border border-amber-100">
+          <h4 class="font-black text-amber-900 text-base mb-1.5 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-600 text-white inline-flex items-center justify-center text-xs">3</span>
+            Function Notation, Operations & Compositions
+          </h4>
+          <ul class="list-disc list-inside space-y-1.5 text-slate-700 pl-1 text-xs md:text-sm">
+            <li>f(n) = 2n − 2 means replace the variable with the number in parentheses: f(−5) = 2(−5) − 2 = −12.</li>
+            <li><strong>Absolute Value |a|:</strong> Turns negative results positive: |−8| = 8. Always evaluate what's inside the bars before multiplying by outside coefficients!</li>
+            <li><strong>Sum of Functions:</strong> g(4) + h(4) means calculate g(4) first, then calculate h(4), then add the two results together!</li>
+            <li><strong>Composition g(h(3)):</strong> Always work from the <em>inside out</em>! First find h(3) = result. Then plug that result into g(result).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="p-3 bg-slate-50 border-t border-slate-100 flex justify-end">
+        <button id="got-it-cheatsheet-btn" class="px-4 py-2 bg-indigo-600 text-white font-bold rounded-xl text-xs hover:bg-indigo-700">Got it!</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="scratchpad-modal" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm hidden items-center justify-center p-3">
+    <div class="bg-white rounded-2xl max-w-xl w-full flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="p-3 border-b border-slate-100 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2 font-bold text-slate-800 text-sm">
+          <i class="ph-bold ph-pencil-line text-indigo-600"></i>
+          <span>Miles's Scratchpad</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="clear-scratch-btn" class="px-2 py-1 text-xs font-semibold text-rose-600 hover:bg-rose-50 rounded">Clear</button>
+          <button id="close-scratchpad-btn" class="p-1 text-slate-400 hover:text-slate-700 rounded">
+            <i class="ph-bold ph-x"></i>
+          </button>
+        </div>
+      </div>
+      <div class="p-4 bg-slate-50">
+        <textarea id="scratchpad-text" rows="8" class="w-full p-3 font-mono text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:outline-none" placeholder="Type quick math steps, list x-values, or notes here..."></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification container -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl flex items-center gap-2 text-sm font-semibold">
+    <i id="toast-icon" class="ph-fill ph-check-circle text-emerald-400 text-lg"></i>
+    <span id="toast-msg">Correct! Well done Miles!</span>
+  </div>
+
+  <script>
+    /* Full dataset containing 60 comprehensive, categorized problems:
+       - 20 Questions for 2A: Ordered Pairs (10 Original + 10 Extra Practice)
+       - 16 Questions for 2A: Graphs (8 Original + 8 Extra Practice)
+       - 24 Questions for 2B: Function Notation & Operations (14 Original + 10 Extra Practice)
+       Total = 60 questions.
+    */
+    const questionsData = [
+      // ================= 2A: ORDERED PAIRS (1-20) =================
+      {
+        id: 1,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#1)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[7, 7], [9, 0], [0, -4], [-3, 0], [-6, 9]],
+        domain: [-6, -3, 0, 7, 9],
+        range: [-4, 0, 7, 9],
+        isFunction: true,
+        explanation: {
+          step1: 'Extract all the first coordinates ($x$-values): 7, 9, 0, -3, -6.',
+          step2: 'Arrange the $x$-values in order from least to greatest: {-6, -3, 0, 7, 9}. This is the Domain.',
+          step3: 'Extract all the second coordinates ($y$-values): 7, 0, -4, 0, 9. Notice that 0 appears twice, but we write unique values once in order: {-4, 0, 7, 9}. This is the Range.',
+          step4: 'Check for function status: Are any $x$-values repeated with different $y$-values? Each $x$-value (-6, -3, 0, 7, 9) appears exactly once. Yes, this IS a function!'
+        }
+      },
+      {
+        id: 2,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#2)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-5, 9], [5, -2], [-1, 7], [-1, -8], [-3, 3]],
+        domain: [-5, -3, -1, 5],
+        range: [-8, -2, 3, 7, 9],
+        isFunction: false,
+        explanation: {
+          step1: 'Extract all $x$-values: -5, 5, -1, -1, -3. Removing duplicates and sorting gives: {-5, -3, -1, 5}. Domain = {-5, -3, -1, 5}.',
+          step2: 'Extract all $y$-values: 9, -2, 7, -8, 3. Sorting gives: {-8, -2, 3, 7, 9}. Range = {-8, -2, 3, 7, 9}.',
+          step3: 'Function test: The input x = -1 is paired with TWO different outputs (7 and -8): (-1, 7) and (-1, -8).',
+          step4: 'Because one input has more than one output, this is NOT a function.'
+        }
+      },
+      {
+        id: 3,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#3)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[7, -9], [-2, 1], [-6, 8], [2, 7], [4, 5]],
+        domain: [-6, -2, 2, 4, 7],
+        range: [-9, 1, 5, 7, 8],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain = {-6, -2, 2, 4, 7} (all unique $x$-coordinates in ascending order).',
+          step2: 'Range = {-9, 1, 5, 7, 8} (all unique $y$-coordinates in ascending order).',
+          step3: 'Check inputs: Every $x$-coordinate is unique (no repeats). Therefore, Yes, this is a function.'
+        }
+      },
+      {
+        id: 4,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#4)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-3, -4], [-4, 8], [6, 1], [3, 8], [6, 9]],
+        domain: [-4, -3, 3, 6],
+        range: [-4, 1, 8, 9],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain = {-4, -3, 3, 6} (6 appears twice in the ordered pairs, written once in the set).',
+          step2: 'Range = {-4, 1, 8, 9} (8 appears twice, written once).',
+          step3: 'Function check: Notice the input x = 6 has pairs (6, 1) and (6, 9).',
+          step4: 'Since input 6 is assigned to both 1 and 9, this is NOT a function.'
+        }
+      },
+      {
+        id: 5,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#5)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-6, 6], [1, -6], [3, 2], [6, -8], [-3, -9]],
+        domain: [-6, -3, 1, 3, 6],
+        range: [-9, -8, -6, 2, 6],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: List $x$-values {-6, -3, 1, 3, 6}.',
+          step2: 'Range: List $y$-values {-9, -8, -6, 2, 6}.',
+          step3: 'Since all $x$-values are distinct, Yes, this is a function.'
+        }
+      },
+      {
+        id: 6,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#6)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-9, -8], [5, 3], [3, 7], [-2, -7], [1, -6]],
+        domain: [-9, -2, 1, 3, 5],
+        range: [-8, -7, -6, 3, 7],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain = {-9, -2, 1, 3, 5}.',
+          step2: 'Range = {-8, -7, -6, 3, 7}.',
+          step3: 'All $x$-values are unique. Yes, this is a function.'
+        }
+      },
+      {
+        id: 7,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#7)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[3, -1], [4, 5], [2, -8], [8, 5], [-2, 6]],
+        domain: [-2, 2, 3, 4, 8],
+        range: [-8, -1, 5, 6],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-2, 2, 3, 4, 8}.',
+          step2: 'Range: {-8, -1, 5, 6}. (Note: 5 appears twice as an output, which is totally allowed for a function!)',
+          step3: 'Check $x$-values: -2, 2, 3, 4, 8 are all single entries. Yes, this is a function.'
+        }
+      },
+      {
+        id: 8,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#8)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-5, 6], [-2, -2], [7, -2], [2, -9], [0, -5]],
+        domain: [-5, -2, 0, 2, 7],
+        range: [-9, -5, -2, 6],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-5, -2, 0, 2, 7}.',
+          step2: 'Range: {-9, -5, -2, 6} (repeating -2 output written once).',
+          step3: 'All $x$-inputs are different. Yes, this is a function.'
+        }
+      },
+      {
+        id: 9,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#9)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-6, -7], [5, -1], [6, -4], [-1, -8], [-7, 0]],
+        domain: [-7, -6, -1, 5, 6],
+        range: [-8, -7, -4, -1, 0],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-7, -6, -1, 5, 6}.',
+          step2: 'Range: {-8, -7, -4, -1, 0}.',
+          step3: 'No repeating inputs. Yes, this is a function.'
+        }
+      },
+      {
+        id: 10,
+        topic: 'pairs',
+        origin: 'Worksheet 1 (#10)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[2, -8], [-7, 4], [8, 8], [-3, 2], [8, -2]],
+        domain: [-7, -3, 2, 8],
+        range: [-8, -2, 2, 4, 8],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {-7, -3, 2, 8}.',
+          step2: 'Range: {-8, -2, 2, 4, 8}.',
+          step3: 'Function check: Notice the ordered pairs (8, 8) and (8, -2). The input 8 is mapped to two different numbers!',
+          step4: 'Therefore, No, this is NOT a function.'
+        }
+      },
+      {
+        id: 11,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#11)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-4, 5], [0, 5], [3, 5], [7, 5]],
+        domain: [-4, 0, 3, 7],
+        range: [5],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-4, 0, 3, 7}.',
+          step2: 'Range: {5} (all pairs produce 5, like a horizontal line!).',
+          step3: 'Is it a function? Each input has only ONE output (5). Yes, this is a valid constant function!'
+        }
+      },
+      {
+        id: 12,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#12)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[1, 2], [1, 3], [1, 4], [1, 5]],
+        domain: [1],
+        range: [2, 3, 4, 5],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {1}.',
+          step2: 'Range: {2, 3, 4, 5}.',
+          step3: 'Notice the input 1 produces 4 different outputs (like a vertical line!).',
+          step4: 'Because the same input leads to multiple outputs, this is definitely NOT a function.'
+        }
+      },
+      {
+        id: 13,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#13)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-8, 2], [-4, 0], [0, -2], [4, -4], [8, -6]],
+        domain: [-8, -4, 0, 4, 8],
+        range: [-6, -4, -2, 0, 2],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain (all $x$-values sorted): {-8, -4, 0, 4, 8}.',
+          step2: 'Range (all $y$-values sorted): {-6, -4, -2, 0, 2}.',
+          step3: 'Every $x$-value is unique. Yes, this is a function.'
+        }
+      },
+      {
+        id: 14,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#14)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[5, -1], [2, 3], [-3, 4], [5, 9], [0, -2]],
+        domain: [-3, 0, 2, 5],
+        range: [-2, -1, 3, 4, 9],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {-3, 0, 2, 5} (5 is listed once).',
+          step2: 'Range: {-2, -1, 3, 4, 9}.',
+          step3: 'Look at $x = 5$: we have (5, -1) and (5, 9). One input gives two different outputs.',
+          step4: 'No, this is NOT a function.'
+        }
+      },
+      {
+        id: 15,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#15)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-2, 4], [-1, 1], [0, 0], [1, 1], [2, 4]],
+        domain: [-2, -1, 0, 1, 2],
+        range: [0, 1, 4],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-2, -1, 0, 1, 2}.',
+          step2: 'Range: {0, 1, 4} (1 and 4 repeat as outputs, so list them once).',
+          step3: 'All $x$-values are distinct (-2, -1, 0, 1, 2). Having the same $y$-value for different $x$-values is fine (like $y = x^2$). Yes, this is a function!'
+        }
+      },
+      {
+        id: 16,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#16)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[4, -2], [1, -1], [0, 0], [1, 1], [4, 2]],
+        domain: [0, 1, 4],
+        range: [-2, -1, 0, 1, 2],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {0, 1, 4}.',
+          step2: 'Range: {-2, -1, 0, 1, 2}.',
+          step3: 'Notice $x = 1$ gives both -1 and 1, and $x = 4$ gives both -2 and 2.',
+          step4: 'Since inputs repeat with different outputs, No, this is NOT a function.'
+        }
+      },
+      {
+        id: 17,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#17)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-9, 3], [-7, 2], [-5, 1], [-3, 0], [-1, -1]],
+        domain: [-9, -7, -5, -3, -1],
+        range: [-1, 0, 1, 2, 3],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-9, -7, -5, -3, -1}.',
+          step2: 'Range: {-1, 0, 1, 2, 3}.',
+          step3: 'Every $x$-value appears only once. Yes, this is a function.'
+        }
+      },
+      {
+        id: 18,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#18)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[0, 5], [-3, 8], [2, -4], [0, -5], [6, 1]],
+        domain: [-3, 0, 2, 6],
+        range: [-5, -4, 1, 5, 8],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {-3, 0, 2, 6}.',
+          step2: 'Range: {-5, -4, 1, 5, 8}.',
+          step3: 'Input $x = 0$ is paired with both 5 and -5: (0, 5) and (0, -5).',
+          step4: 'No, this is NOT a function.'
+        }
+      },
+      {
+        id: 19,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#19)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[-10, 0], [-5, -5], [0, 0], [5, -5], [10, 0]],
+        domain: [-10, -5, 0, 5, 10],
+        range: [-5, 0],
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: {-10, -5, 0, 5, 10}.',
+          step2: 'Range: {-5, 0} (only two unique outputs!).',
+          step3: 'All $x$-inputs are unique. Yes, this is a function.'
+        }
+      },
+      {
+        id: 20,
+        topic: 'pairs',
+        origin: 'Extra Pairs (#20)',
+        instruction: 'Find the Domain and Range. Also, state whether each set of ordered pairs is a function or not.',
+        pairs: [[3, 4], [-2, 4], [7, -1], [-2, -3], [5, 0]],
+        domain: [-2, 3, 5, 7],
+        range: [-3, -1, 0, 4],
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: {-2, 3, 5, 7}.',
+          step2: 'Range: {-3, -1, 0, 4}.',
+          step3: 'The input $x = -2$ repeats with two different outputs: (-2, 4) and (-2, -3).',
+          step4: 'No, this is NOT a function.'
+        }
+      },
+
+      // ================= 2A: DOMAIN & RANGE OF GRAPHS (21-36) =================
+      {
+        id: 21,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#1)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'line',
+          start: { x: -2, y: 4, open: true },
+          end: { x: 2, y: -4, open: false }
+        },
+        domainStr: '(-2, 2]',
+        rangeStr: '[-4, 4)',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain (X-values: Left to Right): The graph starts at x = -2 with an OPEN circle $\\circ$ (use parenthesis "("), and moves down to x = 2 with a SOLID square $\\blacksquare$ (use bracket "]"). Domain = (-2, 2].',
+          step2: 'Range (Y-values: Bottom to Top): The lowest point is at y = -4 (solid square, so "["), and the highest point reaches up to y = 4 (open circle, so ")"). Range = [-4, 4).',
+          step3: 'Function Test: Any vertical line drawn through this graph will touch at most ONE point. Therefore, Yes, it is a function.'
+        }
+      },
+      {
+        id: 22,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#2)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'cubic',
+          start: { x: -1, y: -1, open: false },
+          end: { x: 1, y: 1, open: false }
+        },
+        domainStr: '[-1, 1]',
+        rangeStr: '[-1, 1]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain (Left to Right): Starts at x = -1 (solid) and ends at x = 1 (solid). Domain = [-1, 1].',
+          step2: 'Range (Bottom to Top): Lowest y is -1 (solid), highest y is 1 (solid). Range = [-1, 1].',
+          step3: 'Function: Passes the Vertical Line Test everywhere. Yes, this is a function.'
+        }
+      },
+      {
+        id: 23,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#3)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 's_curve',
+          start: { x: -5, y: -3, open: false },
+          end: { x: 4, y: 4, open: false }
+        },
+        domainStr: '[-5, 4]',
+        rangeStr: '[-3, 4]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: From x = -5 (closed dot) on the left to x = 4 (closed dot) on the right. Domain = [-5, 4].',
+          step2: 'Range: From lowest y = -3 (closed dot) to highest peak y = 4 (closed dot). Range = [-3, 4].',
+          step3: 'Vertical Line Test: Every vertical line hits only 1 point. Yes, this is a function.'
+        }
+      },
+      {
+        id: 24,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#4)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'parabola_right',
+          vertex: { x: 0, y: -1 },
+          top: { x: 4, y: 1, open: true },
+          bottom: { x: 4, y: -3, open: true }
+        },
+        domainStr: '[0, 4)',
+        rangeStr: '(-3, 1)',
+        isFunction: false,
+        explanation: {
+          step1: 'Domain (Left to Right): The curve begins at vertex x = 0 (solid point) and extends right to x = 4 where both ends have OPEN circles $\\circ$. Domain = [0, 4).',
+          step2: 'Range (Bottom to Top): The lowest open circle is at y = -3, and the highest open circle is at y = 1. Both endpoints are open $\\circ$. Range = (-3, 1).',
+          step3: 'Function Test: A vertical line at x = 2 hits BOTH the top branch and bottom branch simultaneously! It FAILS the vertical line test. No, this is NOT a function.'
+        }
+      },
+      {
+        id: 25,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#5)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'loop',
+          start: { x: -5, y: 2, open: true },
+          end: { x: -3, y: 2, open: true },
+          bottom: -5
+        },
+        domainStr: '(-5, -3)',
+        rangeStr: '[-5, 2)',
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: Runs between x = -5 and x = -3. Both top endpoints are open circles. Domain = (-5, -3).',
+          step2: 'Range: Lowest point reaches down to y = -5 (solid turnaround loop), and the highest points reach y = 2 (open circles). Range = [-5, 2).',
+          step3: 'Function Test: The loop crosses over itself; vertical lines between x = -5 and -3 hit multiple points. No, this is NOT a function.'
+        }
+      },
+      {
+        id: 26,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#6)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'sine_wave',
+          start: { x: 0, y: 3, open: true },
+          end: { x: 5, y: 0, open: true },
+          minY: -3,
+          maxY: 3
+        },
+        domainStr: '(0, 5)',
+        rangeStr: '[-3, 3]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Starts at x = 0 (open circle) and stops at x = 5 (open circle). Domain = (0, 5).',
+          step2: 'Range: Look at the physical lowest and highest peaks! The lowest dip hits y = -3 (solid smooth curve = inclusive), and the high peak hits y = 3 (solid smooth curve = inclusive). Range = [-3, 3].',
+          step3: 'Function: Vertical lines cross the wave at only 1 point. Yes, this is a function.'
+        }
+      },
+      {
+        id: 27,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#7)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'parabola_down',
+          start: { x: -4, y: -5, open: false },
+          end: { x: 4, y: -5, open: false },
+          vertex: { x: 0, y: -1 }
+        },
+        domainStr: '[-4, 4]',
+        rangeStr: '[-5, -1]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: From left x = -4 (solid square) to right x = 4 (solid square). Domain = [-4, 4].',
+          step2: 'Range: Lowest y is -5 (solid square), highest y is at the vertex y = -1 (solid curve). Range = [-5, -1].',
+          step3: 'Function: Standard downward parabola. Passes the vertical line test. Yes, this is a function.'
+        }
+      },
+      {
+        id: 28,
+        topic: 'graphs',
+        origin: 'Graphs Sheet (#8)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'parabola_left',
+          startTop: { x: -3, y: 2, open: false },
+          startBottom: { x: -3, y: -2, open: false },
+          vertex: { x: 1, y: 0 }
+        },
+        domainStr: '[-3, 1]',
+        rangeStr: '[-2, 2]',
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: Leftmost x is -3 (closed points), rightmost peak is x = 1 (vertex). Domain = [-3, 1].',
+          step2: 'Range: Lowest point is y = -2, highest point is y = 2. Range = [-2, 2].',
+          step3: 'Vertical Line Test: Vertical lines for x between -3 and 1 cut through both top and bottom branches. No, this is NOT a function.'
+        }
+      },
+      {
+        id: 29,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#9)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'line',
+          start: { x: -4, y: -2, open: false },
+          end: { x: 3, y: 5, open: true }
+        },
+        domainStr: '[-4, 3)',
+        rangeStr: '[-2, 5)',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain (Left to Right): Starts at x = -4 (solid square = "[") and ends at x = 3 (open circle = ")"). Domain = [-4, 3).',
+          step2: 'Range (Bottom to Top): Lowest point is y = -2 (solid square = "[") and highest point is y = 5 (open circle = ")"). Range = [-2, 5).',
+          step3: 'Passes the Vertical Line Test everywhere. Yes, it is a function.'
+        }
+      },
+      {
+        id: 30,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#10)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'v_graph',
+          start: { x: -3, y: 4, open: false },
+          vertex: { x: 0, y: -2 },
+          end: { x: 3, y: 4, open: false }
+        },
+        domainStr: '[-3, 3]',
+        rangeStr: '[-2, 4]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Goes from x = -3 (closed square) to x = 3 (closed square). Domain = [-3, 3].',
+          step2: 'Range: The lowest point is the V-vertex at y = -2 (solid point) and goes up to y = 4 (closed squares). Range = [-2, 4].',
+          step3: 'Any vertical line touches the V-shape at most once. Yes, this is a function.'
+        }
+      },
+      {
+        id: 31,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#11)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'v_graph',
+          start: { x: -4, y: -3, open: true },
+          vertex: { x: -1, y: 3 },
+          end: { x: 2, y: -3, open: true }
+        },
+        domainStr: '(-4, 2)',
+        rangeStr: '(-3, 3]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Left endpoint is x = -4 (open circle) and right endpoint is x = 2 (open circle). Domain = (-4, 2).',
+          step2: 'Range: Lowest points are at y = -3 (open circles, so "("), and the highest peak is the solid vertex at y = 3 (so "]"). Range = (-3, 3].',
+          step3: 'Passes the Vertical Line Test. Yes, this is a function.'
+        }
+      },
+      {
+        id: 32,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#12)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'circle',
+          cx: 0,
+          cy: 0,
+          r: 3
+        },
+        domainStr: '[-3, 3]',
+        rangeStr: '[-3, 3]',
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: The circle extends from x = -3 on the left to x = 3 on the right (solid curve). Domain = [-3, 3].',
+          step2: 'Range: The circle extends from y = -3 on the bottom to y = 3 on the top (solid curve). Range = [-3, 3].',
+          step3: 'Vertical Line Test: A vertical line at x = 0 hits both (0, 3) and (0, -3). It FAILS the vertical line test! No, a circle is NOT a function.'
+        }
+      },
+      {
+        id: 33,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#13)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'line',
+          start: { x: -3, y: 3, open: true },
+          end: { x: 4, y: -1, open: true }
+        },
+        domainStr: '(-3, 4)',
+        rangeStr: '(-1, 3)',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Both endpoints at x = -3 and x = 4 are open circles. Domain = (-3, 4).',
+          step2: 'Range: Lowest point is y = -1 (open) and highest is y = 3 (open). Range = (-1, 3).',
+          step3: 'It is a straight line segment with non-vertical slope, so Yes, it is a function.'
+        }
+      },
+      {
+        id: 34,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#14)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'parabola_up',
+          start: { x: -3, y: 4, open: true },
+          vertex: { x: 0, y: -5 },
+          end: { x: 3, y: 4, open: false }
+        },
+        domainStr: '(-3, 3]',
+        rangeStr: '[-5, 4]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Starts at x = -3 (open circle = "(") and ends at x = 3 (closed square = "]"). Domain = (-3, 3].',
+          step2: 'Range: Lowest point is the vertex at y = -5 (solid curve = "[") and highest point reaches y = 4. Since the right endpoint at (3, 4) is closed, y = 4 IS included! Range = [-5, 4].',
+          step3: 'Passes the Vertical Line Test. Yes, this is a function.'
+        }
+      },
+      {
+        id: 35,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#15)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'v_sideways',
+          vertex: { x: -2, y: 0 },
+          top: { x: 3, y: 4, open: false },
+          bottom: { x: 3, y: -4, open: false }
+        },
+        domainStr: '[-2, 3]',
+        rangeStr: '[-4, 4]',
+        isFunction: false,
+        explanation: {
+          step1: 'Domain: Leftmost point is the vertex at x = -2 (solid) and rightmost points are at x = 3 (solid squares). Domain = [-2, 3].',
+          step2: 'Range: Lowest y is -4 (solid) and highest y is 4 (solid). Range = [-4, 4].',
+          step3: 'Vertical Line Test: Any vertical line between x = -2 and x = 3 crosses the graph twice. No, this is NOT a function.'
+        }
+      },
+      {
+        id: 36,
+        topic: 'graphs',
+        origin: 'Extra Graphs (#16)',
+        instruction: 'Find the Domain and Range in interval notation. Also determine if the graph is a function.',
+        graphConfig: {
+          type: 'piecewise',
+          p1: { x: -4, y: 1, open: false },
+          p2: { x: 0, y: 1 },
+          p3: { x: 4, y: -3, open: true }
+        },
+        domainStr: '[-4, 4)',
+        rangeStr: '(-3, 1]',
+        isFunction: true,
+        explanation: {
+          step1: 'Domain: Starts at x = -4 (solid square) and continues unbroken to x = 4 (open circle). Domain = [-4, 4).',
+          step2: 'Range: Lowest y approaches y = -3 (open circle = "(") and highest y is the flat top at y = 1 (solid = "]"). Range = (-3, 1].',
+          step3: 'Every vertical line hits only one point. Yes, this is a function.'
+        }
+      },
+
+      // ================= 2B: FUNCTION NOTATION (37-60) =================
+      {
+        id: 37,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#1)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'f(n) = 2n - 2; \\text{ Find } f(-5)',
+        type: 'eval_linear',
+        targetAnswer: '-12',
+        explanation: {
+          step1: 'Substitute n = -5 into the expression for f(n):',
+          step2: 'f(-5) = 2(-5) - 2',
+          step3: 'Multiply first: 2 × (-5) = -10',
+          step4: 'Subtract 2: -10 - 2 = -12. Final Answer: -12.'
+        }
+      },
+      {
+        id: 38,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#2)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'w(n) = 3n - 4; \\text{ Find } w(8)',
+        type: 'eval_linear',
+        targetAnswer: '20',
+        explanation: {
+          step1: 'Substitute n = 8 into w(n):',
+          step2: 'w(8) = 3(8) - 4',
+          step3: 'Multiply: 3 × 8 = 24',
+          step4: 'Subtract: 24 - 4 = 20. Final Answer: 20.'
+        }
+      },
+      {
+        id: 39,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#3)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'g(n) = 4n - 5; \\text{ Find } g(-7)',
+        type: 'eval_linear',
+        targetAnswer: '-33',
+        explanation: {
+          step1: 'Substitute n = -7 into g(n):',
+          step2: 'g(-7) = 4(-7) - 5',
+          step3: 'Multiply: 4 × (-7) = -28',
+          step4: 'Combine: -28 - 5 = -33. Final Answer: -33.'
+        }
+      },
+      {
+        id: 40,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#4)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'h(a) = 2a + 5; \\text{ Find } h(-8)',
+        type: 'eval_linear',
+        targetAnswer: '-11',
+        explanation: {
+          step1: 'Substitute a = -8 into h(a):',
+          step2: 'h(-8) = 2(-8) + 5',
+          step3: '2 × (-8) = -16',
+          step4: '-16 + 5 = -11. Final Answer: -11.'
+        }
+      },
+      {
+        id: 41,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#5)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'f(x) = x - 1; \\text{ Find } f(-7)',
+        type: 'eval_linear',
+        targetAnswer: '-8',
+        explanation: {
+          step1: 'Substitute x = -7 into f(x):',
+          step2: 'f(-7) = -7 - 1',
+          step3: '-7 - 1 = -8. Final Answer: -8.'
+        }
+      },
+      {
+        id: 42,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#6)',
+        instruction: 'Evaluate the absolute value function.',
+        expression: 'h(x) = |-2x + 2| + 1; \\text{ Find } h(-7)',
+        type: 'eval_abs',
+        targetAnswer: '17',
+        explanation: {
+          step1: 'Substitute x = -7 into the absolute value:',
+          step2: 'Inside bars: -2(-7) + 2 = 14 + 2 = 16',
+          step3: 'Apply absolute value: |16| = 16',
+          step4: 'Add the outside 1: 16 + 1 = 17. Final Answer: 17.'
+        }
+      },
+      {
+        id: 43,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#7)',
+        instruction: 'Evaluate the absolute value function.',
+        expression: 'g(n) = -2|2n|; \\text{ Find } g(-4)',
+        type: 'eval_abs',
+        targetAnswer: '-16',
+        explanation: {
+          step1: 'Substitute n = -4 inside the absolute value:',
+          step2: 'Inside bars: 2(-4) = -8',
+          step3: 'Take absolute value: |-8| = 8',
+          step4: 'Multiply by the -2 in front: -2 × 8 = -16. Final Answer: -16.'
+        }
+      },
+      {
+        id: 44,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#8)',
+        instruction: 'Evaluate the absolute value function.',
+        expression: 'w(x) = 3|-2x|; \\text{ Find } w(-10)',
+        type: 'eval_abs',
+        targetAnswer: '60',
+        explanation: {
+          step1: 'Substitute x = -10 inside the bars: -2(-10) = 20',
+          step2: 'Take absolute value: |20| = 20',
+          step3: 'Multiply by 3 in front: 3 × 20 = 60. Final Answer: 60.'
+        }
+      },
+      {
+        id: 45,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#9)',
+        instruction: 'Perform the indicated function operation.',
+        expression: 'g(x) = -2x - 3, \\quad h(x) = -x - 1; \\quad \\text{Find } g(4) + h(4)',
+        type: 'op_addition',
+        targetAnswer: '-16',
+        explanation: {
+          step1: 'Calculate g(4): g(4) = -2(4) - 3 = -8 - 3 = -11',
+          step2: 'Calculate h(4): h(4) = -(4) - 1 = -4 - 1 = -5',
+          step3: 'Add both values together: g(4) + h(4) = (-11) + (-5) = -16. Final Answer: -16.'
+        }
+      },
+      {
+        id: 46,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#10)',
+        instruction: 'Evaluate the composite function (inside function first!).',
+        expression: 'g(x) = 4x - 3, \\quad h(x) = 4x - 8; \\quad \\text{Find } g(h(3))',
+        type: 'composite',
+        targetAnswer: '13',
+        explanation: {
+          step1: 'Always start with the INSIDE function: Find h(3).',
+          step2: 'h(3) = 4(3) - 8 = 12 - 8 = 4.',
+          step3: 'Now substitute that output (4) into the OUTSIDE function g(x):',
+          step4: 'g(4) = 4(4) - 3 = 16 - 3 = 13. Final Answer: 13.'
+        }
+      },
+      {
+        id: 47,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#11)',
+        instruction: 'Perform the indicated function operation.',
+        expression: 'g(n) = 2n - 4, \\quad f(n) = 4n + 4; \\quad \\text{Find } g(-3) + f(-3)',
+        type: 'op_addition',
+        targetAnswer: '-18',
+        explanation: {
+          step1: 'Find g(-3): 2(-3) - 4 = -6 - 4 = -10.',
+          step2: 'Find f(-3): 4(-3) + 4 = -12 + 4 = -8.',
+          step3: 'Add them: g(-3) + f(-3) = -10 + (-8) = -18. Final Answer: -18.'
+        }
+      },
+      {
+        id: 48,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#12)',
+        instruction: 'Perform the indicated function operation.',
+        expression: 'g(x) = 2x - 5, \\quad f(x) = 2x - 1; \\quad \\text{Find } g(-7) + f(-7)',
+        type: 'op_addition',
+        targetAnswer: '-34',
+        explanation: {
+          step1: 'Find g(-7): 2(-7) - 5 = -14 - 5 = -19.',
+          step2: 'Find f(-7): 2(-7) - 1 = -14 - 1 = -15.',
+          step3: 'Add them: (-19) + (-15) = -34. Final Answer: -34.'
+        }
+      },
+      {
+        id: 49,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#13)',
+        instruction: 'Evaluate the composite function.',
+        expression: 'f(n) = n^3 - 2, \\quad g(n) = 3n - 4; \\quad \\text{Find } f(g(2))',
+        type: 'composite',
+        targetAnswer: '6',
+        explanation: {
+          step1: 'Work inside first: Find g(2).',
+          step2: 'g(2) = 3(2) - 4 = 6 - 4 = 2.',
+          step3: 'Now plug 2 into f(n): f(2) = 2^3 - 2 = 8 - 2 = 6.',
+          step4: 'Final Answer: 6.'
+        }
+      },
+      {
+        id: 50,
+        topic: 'notation',
+        origin: 'Worksheet 3 (#14)',
+        instruction: 'Evaluate the composite function.',
+        expression: 'f(x) = x^3 - 2x, \\quad g(x) = 2x - 7; \\quad \\text{Find } f(g(5))',
+        type: 'composite',
+        targetAnswer: '21',
+        explanation: {
+          step1: 'Inside first: Evaluate g(5) = 2(5) - 7 = 10 - 7 = 3.',
+          step2: 'Now plug 3 into f(x): f(3) = (3)^3 - 2(3).',
+          step3: '3^3 = 27, and 2(3) = 6.',
+          step4: '27 - 6 = 21. Final Answer: 21.'
+        }
+      },
+      {
+        id: 51,
+        topic: 'notation',
+        origin: 'Extra Notation (#15)',
+        instruction: 'Evaluate the composite function.',
+        expression: 'h(x) = 2x + 1, \\quad k(x) = x^2 - 3; \\quad \\text{Find } h(k(4))',
+        type: 'composite',
+        targetAnswer: '27',
+        explanation: {
+          step1: 'Inside first: k(4) = 4^2 - 3 = 16 - 3 = 13.',
+          step2: 'Outside function: h(13) = 2(13) + 1 = 26 + 1 = 27.',
+          step3: 'Final Answer: 27.'
+        }
+      },
+      {
+        id: 52,
+        topic: 'notation',
+        origin: 'Extra Notation (#16)',
+        instruction: 'Evaluate absolute value notation.',
+        expression: 'f(x) = -|3x - 5|; \\quad \\text{Find } f(1)',
+        type: 'eval_abs',
+        targetAnswer: '-2',
+        explanation: {
+          step1: 'Plug in x = 1 inside the bars: 3(1) - 5 = 3 - 5 = -2.',
+          step2: 'Evaluate absolute value: |-2| = 2.',
+          step3: 'Apply negative sign outside: -(2) = -2. Final Answer: -2.'
+        }
+      },
+      {
+        id: 53,
+        topic: 'notation',
+        origin: 'Extra Notation (#17)',
+        instruction: 'Evaluate the function for the given value.',
+        expression: 'p(x) = -5x + 12; \\quad \\text{Find } p(4)',
+        type: 'eval_linear',
+        targetAnswer: '-8',
+        explanation: {
+          step1: 'Substitute x = 4 into p(x): p(4) = -5(4) + 12.',
+          step2: 'Multiply: -5 × 4 = -20.',
+          step3: 'Add 12: -20 + 12 = -8. Final Answer: -8.'
+        }
+      },
+      {
+        id: 54,
+        topic: 'notation',
+        origin: 'Extra Notation (#18)',
+        instruction: 'Evaluate the quadratic function for the given value.',
+        expression: 'q(n) = n^2 - 4n + 1; \\quad \\text{Find } q(-3)',
+        type: 'eval_linear',
+        targetAnswer: '22',
+        explanation: {
+          step1: 'Substitute n = -3 carefully with parentheses: q(-3) = (-3)^2 - 4(-3) + 1.',
+          step2: 'Exponent first: (-3)^2 = 9. Multiplication next: -4(-3) = +12.',
+          step3: 'Add all terms: 9 + 12 + 1 = 22. Final Answer: 22.'
+        }
+      },
+      {
+        id: 55,
+        topic: 'notation',
+        origin: 'Extra Notation (#19)',
+        instruction: 'Evaluate the absolute value function.',
+        expression: 'f(x) = 4|x - 6| - 5; \\quad \\text{Find } f(2)',
+        type: 'eval_abs',
+        targetAnswer: '11',
+        explanation: {
+          step1: 'Substitute x = 2 inside the absolute value bars: |2 - 6| = |-4| = 4.',
+          step2: 'Multiply by the 4 in front: 4 × 4 = 16.',
+          step3: 'Subtract 5: 16 - 5 = 11. Final Answer: 11.'
+        }
+      },
+      {
+        id: 56,
+        topic: 'notation',
+        origin: 'Extra Notation (#20)',
+        instruction: 'Evaluate the absolute value function.',
+        expression: 'g(a) = -3|-a + 4| + 10; \\quad \\text{Find } g(9)',
+        type: 'eval_abs',
+        targetAnswer: '-5',
+        explanation: {
+          step1: 'Substitute a = 9 inside the bars: |-9 + 4| = |-5| = 5.',
+          step2: 'Multiply by -3 in front: -3 × 5 = -15.',
+          step3: 'Add 10: -15 + 10 = -5. Final Answer: -5.'
+        }
+      },
+      {
+        id: 57,
+        topic: 'notation',
+        origin: 'Extra Notation (#21)',
+        instruction: 'Perform the indicated function operation.',
+        expression: 'f(x) = 3x + 7, \\quad g(x) = x^2 - 2; \\quad \\text{Find } f(-2) + g(-2)',
+        type: 'op_addition',
+        targetAnswer: '3',
+        explanation: {
+          step1: 'Evaluate f(-2): 3(-2) + 7 = -6 + 7 = 1.',
+          step2: 'Evaluate g(-2): (-2)^2 - 2 = 4 - 2 = 2.',
+          step3: 'Add them together: 1 + 2 = 3. Final Answer: 3.'
+        }
+      },
+      {
+        id: 58,
+        topic: 'notation',
+        origin: 'Extra Notation (#22)',
+        instruction: 'Perform the indicated function subtraction.',
+        expression: 'h(n) = 5n - 1, \\quad g(n) = 2n + 6; \\quad \\text{Find } h(3) - g(3)',
+        type: 'op_addition',
+        targetAnswer: '2',
+        explanation: {
+          step1: 'Find h(3): 5(3) - 1 = 15 - 1 = 14.',
+          step2: 'Find g(3): 2(3) + 6 = 6 + 6 = 12.',
+          step3: 'Subtract: h(3) - g(3) = 14 - 12 = 2. Final Answer: 2.'
+        }
+      },
+      {
+        id: 59,
+        topic: 'notation',
+        origin: 'Extra Notation (#23)',
+        instruction: 'Evaluate the composite function.',
+        expression: 'f(x) = -2x + 9, \\quad g(x) = 3x + 1; \\quad \\text{Find } g(f(4))',
+        type: 'composite',
+        targetAnswer: '4',
+        explanation: {
+          step1: 'Start with the inside function f(4): f(4) = -2(4) + 9 = -8 + 9 = 1.',
+          step2: 'Plug 1 into the outside function g(x): g(1) = 3(1) + 1 = 4.',
+          step3: 'Final Answer: 4.'
+        }
+      },
+      {
+        id: 60,
+        topic: 'notation',
+        origin: 'Extra Notation (#24)',
+        instruction: 'Evaluate the composite function.',
+        expression: 'f(n) = 2n^2 - 5, \\quad g(n) = -n + 2; \\quad \\text{Find } f(g(6))',
+        type: 'composite',
+        targetAnswer: '27',
+        explanation: {
+          step1: 'Start with the inside function g(6): g(6) = -(6) + 2 = -4.',
+          step2: 'Now plug -4 into f(n): f(-4) = 2(-4)^2 - 5.',
+          step3: 'Square -4 first: (-4)^2 = 16. Multiply by 2: 2 × 16 = 32.',
+          step4: 'Subtract 5: 32 - 5 = 27. Final Answer: 27.'
+        }
+      }
+    ];
+
+    let currentFilteredList = [...questionsData];
+    let currentIndex = 0;
+    let solvedSet = new Set(JSON.parse(localStorage.getItem('miles_solved_q') || '[]'));
+    let soundEnabled = true;
+
+    // Web Audio synthesizer for tactile sound feedback (no external URLs needed)
+    function playAudioTone(type) {
+      if (!soundEnabled) return;
+      try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === 'success') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(523.25, audioCtx.currentTime); // C5
+          osc.frequency.exponentialRampToValueAtTime(659.25, audioCtx.currentTime + 0.1); // E5
+          osc.frequency.exponentialRampToValueAtTime(783.99, audioCtx.currentTime + 0.2); // G5
+          gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.35);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.35);
+        } else if (type === 'hint') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(440, audioCtx.currentTime);
+          gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.2);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.2);
+        } else if (type === 'wrong') {
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(220, audioCtx.currentTime);
+          osc.frequency.setValueAtTime(196, audioCtx.currentTime + 0.1);
+          gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.25);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.25);
+        }
+      } catch (e) {
+        // audio context not allowed until interaction
+      }
+    }
+
+    function createSvgGraph(config) {
+      const size = 320;
+      const pad = 25;
+      const scale = (size - 2 * pad) / 10; // 10 units (-5 to +5)
+      
+      const toSvgX = (x) => pad + (x + 5) * scale;
+      const toSvgY = (y) => pad + (5 - y) * scale;
+
+      let gridLines = '';
+      for (let i = -5; i <= 5; i++) {
+        const x = toSvgX(i);
+        const y = toSvgY(i);
+        // Grid vertical & horizontal
+        gridLines += `<line x1="${x}" y1="${pad}" x2="${x}" y2="${size - pad}" stroke="#e2e8f0" stroke-width="1.2" />`;
+        gridLines += `<line x1="${pad}" y1="${y}" x2="${size - pad}" y2="${y}" stroke="#e2e8f0" stroke-width="1.2" />`;
+        
+        // Numbers
+        if (i !== 0) {
+          gridLines += `<text x="${x}" y="${toSvgY(0) + 12}" font-size="9" fill="#94a3b8" text-anchor="middle" font-family="JetBrains Mono">${i}</text>`;
+          gridLines += `<text x="${toSvgX(0) - 8}" y="${y + 3}" font-size="9" fill="#94a3b8" text-anchor="end" font-family="JetBrains Mono">${i}</text>`;
+        }
+      }
+
+      // Main Axes
+      const axes = `
+        <line x1="${pad}" y1="${toSvgY(0)}" x2="${size - pad + 15}" y2="${toSvgY(0)}" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" />
+        <line x1="${toSvgX(0)}" y1="${size - pad}" x2="${toSvgX(0)}" y2="${pad - 15}" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)" />
+        <text x="${size - pad + 14}" y="${toSvgY(0) + 15}" font-weight="bold" fill="#0f172a" font-size="12">X</text>
+        <text x="${toSvgX(0) - 15}" y="${pad - 10}" font-weight="bold" fill="#0f172a" font-size="12">Y</text>
+      `;
+
+      let curve = '';
+      let endpoints = '';
+
+      if (config.type === 'line') {
+        curve = `<line x1="${toSvgX(config.start.x)}" y1="${toSvgY(config.start.y)}" x2="${toSvgX(config.end.x)}" y2="${toSvgY(config.end.y)}" stroke="#4f46e5" stroke-width="3.5" stroke-linecap="round" />`;
+        endpoints += config.start.open 
+          ? `<circle cx="${toSvgX(config.start.x)}" cy="${toSvgY(config.start.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.start.x) - 5}" y="${toSvgY(config.start.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+        endpoints += config.end.open
+          ? `<circle cx="${toSvgX(config.end.x)}" cy="${toSvgY(config.end.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.end.x) - 5}" y="${toSvgY(config.end.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+      } 
+      else if (config.type === 'cubic') {
+        const d = `M ${toSvgX(-1)} ${toSvgY(-1)} C ${toSvgX(-0.3)} ${toSvgY(-0.8)}, ${toSvgX(-0.1)} ${toSvgY(0)}, ${toSvgX(0)} ${toSvgY(0)} C ${toSvgX(0.1)} ${toSvgY(0)}, ${toSvgX(0.3)} ${toSvgY(0.8)}, ${toSvgX(1)} ${toSvgY(1)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints = `
+          <rect x="${toSvgX(-1) - 5}" y="${toSvgY(-1) - 5}" width="10" height="10" fill="#4f46e5" />
+          <rect x="${toSvgX(1) - 5}" y="${toSvgY(1) - 5}" width="10" height="10" fill="#4f46e5" />
+        `;
+      }
+      else if (config.type === 's_curve') {
+        const d = `M ${toSvgX(-5)} ${toSvgY(-3)} C ${toSvgX(-3)} ${toSvgY(-1)}, ${toSvgX(-1)} ${toSvgY(-1.4)}, ${toSvgX(0)} ${toSvgY(-1.4)} C ${toSvgX(1.5)} ${toSvgY(-1.4)}, ${toSvgX(2.8)} ${toSvgY(-0.5)}, ${toSvgX(4)} ${toSvgY(4)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" stroke-linecap="round" />`;
+        endpoints = `
+          <rect x="${toSvgX(-5) - 5}" y="${toSvgY(-3) - 5}" width="10" height="10" fill="#4f46e5" />
+          <rect x="${toSvgX(4) - 5}" y="${toSvgY(4) - 5}" width="10" height="10" fill="#4f46e5" />
+        `;
+      }
+      else if (config.type === 'parabola_right') {
+        const d = `M ${toSvgX(4)} ${toSvgY(1)} Q ${toSvgX(0)} ${toSvgY(-1)} ${toSvgX(4)} ${toSvgY(-3)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" stroke-linecap="round" />`;
+        endpoints = `
+          <circle cx="${toSvgX(4)}" cy="${toSvgY(1)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+          <circle cx="${toSvgX(4)}" cy="${toSvgY(-3)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+        `;
+      }
+      else if (config.type === 'loop') {
+        const d = `M ${toSvgX(-5)} ${toSvgY(2)} Q ${toSvgX(-4.2)} ${toSvgY(-1)} ${toSvgX(-4)} ${toSvgY(-2)} C ${toSvgX(-3.8)} ${toSvgY(-3)}, ${toSvgX(-3.8)} ${toSvgY(-5)}, ${toSvgX(-4)} ${toSvgY(-5)} C ${toSvgX(-4.2)} ${toSvgY(-5)}, ${toSvgX(-4.2)} ${toSvgY(-3)}, ${toSvgX(-4)} ${toSvgY(-2)} Q ${toSvgX(-3.8)} ${toSvgY(-1)} ${toSvgX(-3)} ${toSvgY(2)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints = `
+          <circle cx="${toSvgX(-5)}" cy="${toSvgY(2)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+          <circle cx="${toSvgX(-3)}" cy="${toSvgY(2)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+        `;
+      }
+      else if (config.type === 'sine_wave') {
+        const d = `M ${toSvgX(0)} ${toSvgY(3)} C ${toSvgX(1)} ${toSvgY(1)}, ${toSvgX(1.3)} ${toSvgY(-3)}, ${toSvgX(2)} ${toSvgY(-3)} C ${toSvgX(2.8)} ${toSvgY(-3)}, ${toSvgX(3.2)} ${toSvgY(3)}, ${toSvgX(4)} ${toSvgY(3)} C ${toSvgX(4.5)} ${toSvgY(3)}, ${toSvgX(4.8)} ${toSvgY(1)}, ${toSvgX(5)} ${toSvgY(0)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints = `
+          <circle cx="${toSvgX(0)}" cy="${toSvgY(3)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+          <circle cx="${toSvgX(5)}" cy="${toSvgY(0)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+        `;
+      }
+      else if (config.type === 'parabola_down') {
+        const d = `M ${toSvgX(-4)} ${toSvgY(-5)} Q ${toSvgX(0)} ${toSvgY(3)} ${toSvgX(4)} ${toSvgY(-5)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints = `
+          <rect x="${toSvgX(-4) - 5}" y="${toSvgY(-5) - 5}" width="10" height="10" fill="#4f46e5" />
+          <rect x="${toSvgX(4) - 5}" y="${toSvgY(-5) - 5}" width="10" height="10" fill="#4f46e5" />
+        `;
+      }
+      else if (config.type === 'parabola_left') {
+        const d = `M ${toSvgX(-3)} ${toSvgY(2)} Q ${toSvgX(1.2)} ${toSvgY(0.7)} ${toSvgX(1)} ${toSvgY(0)} Q ${toSvgX(1.2)} ${toSvgY(-0.7)} ${toSvgX(-3)} ${toSvgY(-2)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints = `
+          <rect x="${toSvgX(-3) - 5}" y="${toSvgY(2) - 5}" width="10" height="10" fill="#4f46e5" />
+          <rect x="${toSvgX(-3) - 5}" y="${toSvgY(-2) - 5}" width="10" height="10" fill="#4f46e5" />
+        `;
+      }
+      else if (config.type === 'v_graph') {
+        const d = `M ${toSvgX(config.start.x)} ${toSvgY(config.start.y)} L ${toSvgX(config.vertex.x)} ${toSvgY(config.vertex.y)} L ${toSvgX(config.end.x)} ${toSvgY(config.end.y)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" stroke-linejoin="round" />`;
+        endpoints += config.start.open
+          ? `<circle cx="${toSvgX(config.start.x)}" cy="${toSvgY(config.start.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.start.x) - 5}" y="${toSvgY(config.start.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+        endpoints += config.end.open
+          ? `<circle cx="${toSvgX(config.end.x)}" cy="${toSvgY(config.end.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.end.x) - 5}" y="${toSvgY(config.end.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+      }
+      else if (config.type === 'circle') {
+        curve = `<circle cx="${toSvgX(config.cx)}" cy="${toSvgY(config.cy)}" r="${config.r * scale}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+      }
+      else if (config.type === 'parabola_up') {
+        const d = `M ${toSvgX(config.start.x)} ${toSvgY(config.start.y)} Q ${toSvgX(config.vertex.x)} ${toSvgY(-14)} ${toSvgX(config.end.x)} ${toSvgY(config.end.y)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" />`;
+        endpoints += config.start.open
+          ? `<circle cx="${toSvgX(config.start.x)}" cy="${toSvgY(config.start.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.start.x) - 5}" y="${toSvgY(config.start.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+        endpoints += config.end.open
+          ? `<circle cx="${toSvgX(config.end.x)}" cy="${toSvgY(config.end.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />`
+          : `<rect x="${toSvgX(config.end.x) - 5}" y="${toSvgY(config.end.y) - 5}" width="10" height="10" fill="#4f46e5" />`;
+      }
+      else if (config.type === 'v_sideways') {
+        const d = `M ${toSvgX(config.top.x)} ${toSvgY(config.top.y)} L ${toSvgX(config.vertex.x)} ${toSvgY(config.vertex.y)} L ${toSvgX(config.bottom.x)} ${toSvgY(config.bottom.y)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" stroke-linejoin="round" />`;
+        endpoints = `
+          <rect x="${toSvgX(config.top.x) - 5}" y="${toSvgY(config.top.y) - 5}" width="10" height="10" fill="#4f46e5" />
+          <rect x="${toSvgX(config.bottom.x) - 5}" y="${toSvgY(config.bottom.y) - 5}" width="10" height="10" fill="#4f46e5" />
+        `;
+      }
+      else if (config.type === 'piecewise') {
+        const d = `M ${toSvgX(config.p1.x)} ${toSvgY(config.p1.y)} L ${toSvgX(config.p2.x)} ${toSvgY(config.p2.y)} L ${toSvgX(config.p3.x)} ${toSvgY(config.p3.y)}`;
+        curve = `<path d="${d}" fill="none" stroke="#4f46e5" stroke-width="3.5" stroke-linejoin="round" />`;
+        endpoints = `
+          <rect x="${toSvgX(config.p1.x) - 5}" y="${toSvgY(config.p1.y) - 5}" width="10" height="10" fill="#4f46e5" />
+          <circle cx="${toSvgX(config.p3.x)}" cy="${toSvgY(config.p3.y)}" r="6" fill="#ffffff" stroke="#4f46e5" stroke-width="3" />
+        `;
+      }
+
+      return `
+        <div class="flex flex-col items-center">
+          <div class="relative bg-white p-2 rounded-xl shadow-inner border border-slate-200">
+            <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" class="max-w-full h-auto">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 0 L 10 5 L 0 10 z" fill="#1e293b"/>
+                </marker>
+              </defs>
+              ${gridLines}
+              ${axes}
+              ${curve}
+              ${endpoints}
+              <!-- Interactive vertical test bar (draggable/visual) -->
+              <line id="vlt-line" x1="${toSvgX(0)}" y1="${pad}" x2="${toSvgX(0)}" y2="${size - pad}" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="4,4" class="hidden opacity-85" />
+            </svg>
+          </div>
+          <div class="mt-2 flex items-center gap-2">
+            <button onclick="toggleVltLine()" class="text-xs font-semibold px-3 py-1 rounded-md bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 flex items-center gap-1 transition">
+              <i class="ph-bold ph-ruler"></i>
+              <span>Toggle Vertical Line Test</span>
+            </button>
+            <span class="text-[11px] text-slate-400">Legend: ○ Open (not included) | ■ Closed (included)</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCurrentQuestion() {
+      const q = currentFilteredList[currentIndex];
+      if (!q) return;
+
+      // Update counters & headers
+      document.getElementById('current-q-index').innerText = currentIndex + 1;
+      document.getElementById('total-q-count').innerText = currentFilteredList.length;
+      document.getElementById('q-origin-tag').innerText = q.origin;
+      document.getElementById('q-instruction').innerText = q.instruction;
+
+      const categoryTag = document.getElementById('q-category-tag');
+      if (q.topic === 'pairs') {
+        categoryTag.innerText = '2A Ordered Pairs';
+        categoryTag.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-blue-100 text-blue-800 uppercase tracking-wider';
+      } else if (q.topic === 'graphs') {
+        categoryTag.innerText = '2A Continuous Graph';
+        categoryTag.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-emerald-100 text-emerald-800 uppercase tracking-wider';
+      } else {
+        categoryTag.innerText = '2B Function Notation';
+        categoryTag.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-purple-100 text-purple-800 uppercase tracking-wider';
+      }
+
+      // Solved badge
+      const solvedBadge = document.getElementById('solved-badge');
+      if (solvedSet.has(q.id)) {
+        solvedBadge.classList.remove('hidden');
+      } else {
+        solvedBadge.classList.add('hidden');
+      }
+
+      // Hide solution drawer by default when flipping questions
+      document.getElementById('solution-drawer').classList.add('hidden');
+      document.getElementById('steps-btn-text').innerText = 'Show Steps & Solution';
+      document.getElementById('feedback-message').classList.add('hidden');
+
+      // Pager disable checks
+      document.getElementById('prev-btn').disabled = currentIndex === 0;
+      document.getElementById('next-btn').disabled = currentIndex === currentFilteredList.length - 1;
+
+      // Render Display Box
+      const displayArea = document.getElementById('q-content-display');
+      displayArea.innerHTML = '';
+
+      if (q.topic === 'pairs') {
+        const pairsFormatted = q.pairs.map(p => `(${p[0]}, ${p[1]})`).join(', ');
+        displayArea.innerHTML = `
+          <div class="text-center">
+            <span class="text-xs font-bold text-indigo-500 uppercase tracking-wider">Set of Ordered Pairs:</span>
+            <div class="mt-2 font-mono text-lg md:text-2xl font-bold text-slate-900 bg-white px-5 py-3 rounded-xl border border-indigo-200 shadow-sm">
+              { ${pairsFormatted} }
+            </div>
+          </div>
+        `;
+      } 
+      else if (q.topic === 'graphs') {
+        displayArea.innerHTML = createSvgGraph(q.graphConfig);
+      } 
+      else if (q.topic === 'notation') {
+        displayArea.innerHTML = `
+          <div class="text-center py-2">
+            <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">Problem Statement:</span>
+            <div class="mt-2 font-mono text-lg md:text-2xl font-black text-slate-900 bg-white px-6 py-4 rounded-xl border border-purple-200 shadow-sm">
+              ${q.expression.replace(/\\quad/g, ' &nbsp; ').replace(/\\text\{/g, '').replace(/\}/g, '')}
+            </div>
+          </div>
+        `;
+      }
+
+      // Render Interactive User Inputs
+      renderInteractionFields(q);
+
+      // Render Solution Steps inside solution drawer
+      renderSolutionSteps(q);
+
+      // Update quick jump active highlight
+      updateQuickJumpUI();
+      updateProgressBar();
+    }
+
+    function renderInteractionFields(q) {
+      const container = document.getElementById('interactive-fields');
+      container.innerHTML = '';
+
+      if (q.topic === 'pairs') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Domain (Enter numbers separated by commas, least to greatest):</label>
+              <div class="flex items-center">
+                <span class="font-mono text-lg font-bold text-slate-400 mr-1.5">{</span>
+                <input type="text" id="user-domain-input" placeholder="e.g. -6, -3, 0, 7, 9" class="flex-1 font-mono text-sm px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+                <span class="font-mono text-lg font-bold text-slate-400 ml-1.5">}</span>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Range (Enter numbers separated by commas):</label>
+              <div class="flex items-center">
+                <span class="font-mono text-lg font-bold text-slate-400 mr-1.5">{</span>
+                <input type="text" id="user-range-input" placeholder="e.g. -4, 0, 7, 9" class="flex-1 font-mono text-sm px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+                <span class="font-mono text-lg font-bold text-slate-400 ml-1.5">}</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-2">Is this a Function?</label>
+            <div class="flex items-center gap-4">
+              <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200 w-32">
+                <input type="radio" name="user-is-func" value="yes" class="text-indigo-600 focus:ring-indigo-500">
+                <span class="text-sm font-bold text-slate-800">Yes</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200 w-32">
+                <input type="radio" name="user-is-func" value="no" class="text-indigo-600 focus:ring-indigo-500">
+                <span class="text-sm font-bold text-slate-800">No</span>
+              </label>
+            </div>
+          </div>
+        `;
+      } 
+      else if (q.topic === 'graphs') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Domain (Interval Notation, e.g., [-2, 2] or (-2, 2]):</label>
+              <input type="text" id="user-domain-input" placeholder="e.g. (-2, 2]" class="w-full font-mono text-sm px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Range (Interval Notation, e.g., [-4, 4)):</label>
+              <input type="text" id="user-range-input" placeholder="e.g. [-4, 4)" class="w-full font-mono text-sm px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-2">Is this a Function (passes Vertical Line Test)?</label>
+            <div class="flex items-center gap-4">
+              <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200 w-32">
+                <input type="radio" name="user-is-func" value="yes" class="text-emerald-600 focus:ring-emerald-500">
+                <span class="text-sm font-bold text-slate-800">Yes</span>
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg hover:bg-slate-50 border border-slate-200 w-32">
+                <input type="radio" name="user-is-func" value="no" class="text-emerald-600 focus:ring-emerald-500">
+                <span class="text-sm font-bold text-slate-800">No</span>
+              </label>
+            </div>
+          </div>
+        `;
+      } 
+      else if (q.topic === 'notation') {
+        container.innerHTML = `
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1">Miles's Evaluated Answer:</label>
+            <div class="flex items-center gap-2 max-w-xs">
+              <input type="text" id="user-eval-input" placeholder="e.g. -12" class="w-full font-mono text-base font-bold px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none" />
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function renderSolutionSteps(q) {
+      const container = document.getElementById('solution-steps');
+      container.innerHTML = '';
+
+      if (q.topic === 'pairs') {
+        container.innerHTML = `
+          <div class="bg-white p-3.5 rounded-xl border border-indigo-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-slate-900 text-xs uppercase tracking-wider text-indigo-700 flex items-center gap-1">
+              <i class="ph-bold ph-number-circle-one"></i> Step 1: Find Domain (All x-values)
+            </div>
+            <p class="text-slate-700">${q.explanation.step1}</p>
+            <p class="text-slate-700 font-semibold">${q.explanation.step2}</p>
+            <div class="bg-indigo-50/60 p-2 rounded font-mono font-bold text-indigo-900 text-sm">
+              Domain: { ${q.domain.join(', ')} }
+            </div>
+          </div>
+
+          <div class="bg-white p-3.5 rounded-xl border border-indigo-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-slate-900 text-xs uppercase tracking-wider text-indigo-700 flex items-center gap-1">
+              <i class="ph-bold ph-number-circle-two"></i> Step 2: Find Range (All y-values)
+            </div>
+            <p class="text-slate-700">${q.explanation.step3}</p>
+            <div class="bg-indigo-50/60 p-2 rounded font-mono font-bold text-indigo-900 text-sm">
+              Range: { ${q.range.join(', ')} }
+            </div>
+          </div>
+
+          <div class="bg-white p-3.5 rounded-xl border border-indigo-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-slate-900 text-xs uppercase tracking-wider text-indigo-700 flex items-center gap-1">
+              <i class="ph-bold ph-number-circle-three"></i> Step 3: Function Test
+            </div>
+            <p class="text-slate-700">${q.explanation.step4 || 'Check if each x maps to only one y.'}</p>
+            <div class="p-2 rounded font-bold text-sm ${q.isFunction ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-rose-50 text-rose-800 border border-rose-200'}">
+              Function? : ${q.isFunction ? 'YES, this is a function.' : 'NO, this is NOT a function.'}
+            </div>
+          </div>
+        `;
+      } 
+      else if (q.topic === 'graphs') {
+        container.innerHTML = `
+          <div class="bg-white p-3.5 rounded-xl border border-emerald-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-xs uppercase tracking-wider text-emerald-700 flex items-center gap-1">
+              <i class="ph-bold ph-arrows-left-right"></i> Domain: Left-to-Right Bounds
+            </div>
+            <p class="text-slate-700">${q.explanation.step1}</p>
+            <div class="bg-emerald-50 p-2 rounded font-mono font-bold text-emerald-900 text-sm">
+              Domain = ${q.domainStr}
+            </div>
+          </div>
+
+          <div class="bg-white p-3.5 rounded-xl border border-emerald-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-xs uppercase tracking-wider text-emerald-700 flex items-center gap-1">
+              <i class="ph-bold ph-arrows-down-up"></i> Range: Bottom-to-Top Bounds
+            </div>
+            <p class="text-slate-700">${q.explanation.step2}</p>
+            <div class="bg-emerald-50 p-2 rounded font-mono font-bold text-emerald-900 text-sm">
+              Range = ${q.rangeStr}
+            </div>
+          </div>
+
+          <div class="bg-white p-3.5 rounded-xl border border-emerald-100 shadow-sm flex flex-col gap-2">
+            <div class="font-bold text-xs uppercase tracking-wider text-emerald-700 flex items-center gap-1">
+              <i class="ph-bold ph-ruler"></i> Vertical Line Test
+            </div>
+            <p class="text-slate-700">${q.explanation.step3}</p>
+            <div class="p-2 rounded font-bold text-sm ${q.isFunction ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800'}">
+              Function? : ${q.isFunction ? 'YES' : 'NO'}
+            </div>
+          </div>
+        `;
+      } 
+      else if (q.topic === 'notation') {
+        container.innerHTML = `
+          <div class="bg-white p-4 rounded-xl border border-purple-100 shadow-sm flex flex-col gap-2.5">
+            <div class="font-bold text-xs uppercase tracking-wider text-purple-700 flex items-center gap-1">
+              <i class="ph-bold ph-list-numbers"></i> Detailed Step-by-Step Solution
+            </div>
+            <div class="space-y-1.5 text-slate-700">
+              <p><strong>Step 1:</strong> ${q.explanation.step1}</p>
+              <p><strong>Step 2:</strong> ${q.explanation.step2}</p>
+              ${q.explanation.step3 ? `<p><strong>Step 3:</strong> ${q.explanation.step3}</p>` : ''}
+              ${q.explanation.step4 ? `<p><strong>Step 4:</strong> ${q.explanation.step4}</p>` : ''}
+            </div>
+            <div class="mt-2 bg-purple-50 p-2.5 rounded font-mono font-extrabold text-purple-900 text-base">
+              Target Answer = ${q.targetAnswer}
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function checkUserAnswer() {
+      const q = currentFilteredList[currentIndex];
+      const feedbackEl = document.getElementById('feedback-message');
+      let isCorrect = false;
+      let msg = '';
+
+      if (q.topic === 'pairs') {
+        const dInput = (document.getElementById('user-domain-input').value || '').replace(/[\{\}\s]/g, '').split(',').filter(Boolean).map(Number).sort((a,b)=>a-b);
+        const rInput = (document.getElementById('user-range-input').value || '').replace(/[\{\}\s]/g, '').split(',').filter(Boolean).map(Number).sort((a,b)=>a-b);
+        const funcRadios = document.getElementsByName('user-is-func');
+        let selectedFunc = null;
+        for (const r of funcRadios) if (r.checked) selectedFunc = r.value === 'yes';
+
+        const dCorrect = arraysEqual(dInput, q.domain);
+        const rCorrect = arraysEqual(rInput, q.range);
+        const fCorrect = selectedFunc === q.isFunction;
+
+        if (dCorrect && rCorrect && fCorrect) {
+          isCorrect = true;
+          msg = 'Outstanding! Domain, Range, and Function test are 100% correct!';
+        } else {
+          isCorrect = false;
+          let details = [];
+          if (!dCorrect) details.push('Domain');
+          if (!rCorrect) details.push('Range');
+          if (!fCorrect) details.push('Function determination');
+          msg = `Check your: ${details.join(', ')}. Review the steps below!`;
+        }
+      } 
+      else if (q.topic === 'graphs') {
+        const clean = str => (str || '').replace(/\s+/g, '');
+        const dInput = clean(document.getElementById('user-domain-input').value);
+        const rInput = clean(document.getElementById('user-range-input').value);
+        const funcRadios = document.getElementsByName('user-is-func');
+        let selectedFunc = null;
+        for (const r of funcRadios) if (r.checked) selectedFunc = r.value === 'yes';
+
+        const dCorrect = dInput === clean(q.domainStr);
+        const rCorrect = rInput === clean(q.rangeStr);
+        const fCorrect = selectedFunc === q.isFunction;
+
+        if (dCorrect && rCorrect && fCorrect) {
+          isCorrect = true;
+          msg = 'Brilliant! Correct intervals and vertical line test!';
+        } else {
+          isCorrect = false;
+          let hints = [];
+          if (!dCorrect) hints.push('Domain bracket/parenthesis');
+          if (!rCorrect) hints.push('Range interval');
+          if (!fCorrect) hints.push('Function result');
+          msg = `Almost there! Double-check: ${hints.join(', ')}.`;
+        }
+      } 
+      else if (q.topic === 'notation') {
+        const clean = (str) => (str || '').trim().replace(/\s+/g, '');
+        const userVal = clean(document.getElementById('user-eval-input').value);
+        const expected = clean(q.targetAnswer);
+
+        if (userVal === expected) {
+          isCorrect = true;
+          msg = 'Spot on Miles! Exactly correct numerical calculation!';
+        } else {
+          isCorrect = false;
+          msg = `Not quite (${userVal || 'empty'}). Expected ${q.targetAnswer}. Look at the steps!`;
+        }
+      }
+
+      // Display feedback
+      feedbackEl.classList.remove('hidden', 'text-emerald-600', 'text-rose-600');
+      if (isCorrect) {
+        feedbackEl.classList.add('text-emerald-600');
+        feedbackEl.innerHTML = `<i class="ph-fill ph-check-circle text-lg"></i><span>${msg}</span>`;
+        playAudioTone('success');
+        solvedSet.add(q.id);
+        localStorage.setItem('miles_solved_q', JSON.stringify([...solvedSet]));
+        document.getElementById('solved-badge').classList.remove('hidden');
+        showToast('Great job Miles! Problem solved!');
+        updateProgressBar();
+        updateQuickJumpUI();
+      } else {
+        feedbackEl.classList.add('text-rose-600');
+        feedbackEl.innerHTML = `<i class="ph-fill ph-warning-circle text-lg"></i><span>${msg}</span>`;
+        playAudioTone('wrong');
+      }
+
+      // Automatically open steps drawer so Miles can inspect
+      openSolutionDrawer();
+    }
+
+    function arraysEqual(a1, a2) {
+      if (a1.length !== a2.length) return false;
+      for (let i = 0; i < a1.length; i++) {
+        if (a1[i] !== a2[i]) return false;
+      }
+      return true;
+    }
+
+    function openSolutionDrawer() {
+      const drawer = document.getElementById('solution-drawer');
+      drawer.classList.remove('hidden');
+      drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      document.getElementById('steps-btn-text').innerText = 'Hide Solution Steps';
+    }
+
+    function toggleSolutionDrawer() {
+      const drawer = document.getElementById('solution-drawer');
+      if (drawer.classList.contains('hidden')) {
+        drawer.classList.remove('hidden');
+        document.getElementById('steps-btn-text').innerText = 'Hide Solution Steps';
+        playAudioTone('hint');
+      } else {
+        drawer.classList.add('hidden');
+        document.getElementById('steps-btn-text').innerText = 'Show Steps & Solution';
+      }
+    }
+
+    // Toggle visual vertical test line on graph
+    function toggleVltLine() {
+      const line = document.getElementById('vlt-line');
+      if (line) {
+        line.classList.toggle('hidden');
+        playAudioTone('hint');
+      }
+    }
+
+    function updateProgressBar() {
+      const total = questionsData.length;
+      const solved = solvedSet.size;
+      const pct = Math.round((solved / total) * 100);
+      document.getElementById('progress-bar-fill').style.width = `${pct}%`;
+      document.getElementById('progress-percentage').innerText = `${pct}% Mastered (${solved}/${total})`;
+    }
+
+    function updateQuickJumpUI() {
+      const grid = document.getElementById('quick-jump-grid');
+      grid.innerHTML = '';
+
+      currentFilteredList.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        const isCurrent = idx === currentIndex;
+        const isDone = solvedSet.has(q.id);
+
+        btn.className = `w-8 h-8 rounded-lg text-xs font-mono font-bold transition flex items-center justify-center border ${
+          isCurrent 
+            ? 'bg-indigo-600 text-white border-indigo-700 ring-2 ring-indigo-300' 
+            : isDone 
+              ? 'bg-emerald-100 text-emerald-800 border-emerald-300' 
+              : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
+        }`;
+        btn.innerText = idx + 1;
+        btn.title = `${q.origin} (${q.topic})`;
+        btn.onclick = () => {
+          currentIndex = idx;
+          renderCurrentQuestion();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function updateTopicCounts() {
+      document.getElementById('count-all').innerText = questionsData.length;
+      document.getElementById('count-pairs').innerText = questionsData.filter(q => q.topic === 'pairs').length;
+      document.getElementById('count-graphs').innerText = questionsData.filter(q => q.topic === 'graphs').length;
+      document.getElementById('count-notation').innerText = questionsData.filter(q => q.topic === 'notation').length;
+    }
+
+    function filterByTopic(topic) {
+      if (topic === 'all') {
+        currentFilteredList = [...questionsData];
+      } else {
+        currentFilteredList = questionsData.filter(q => q.topic === topic);
+      }
+      currentIndex = 0;
+      renderCurrentQuestion();
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').innerText = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2500);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateTopicCounts();
+      renderCurrentQuestion();
+
+      // Next / Previous Buttons
+      document.getElementById('next-btn').addEventListener('click', () => {
+        if (currentIndex < currentFilteredList.length - 1) {
+          currentIndex++;
+          renderCurrentQuestion();
+          playAudioTone('hint');
+        }
+      });
+
+      document.getElementById('prev-btn').addEventListener('click', () => {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderCurrentQuestion();
+          playAudioTone('hint');
+        }
+      });
+
+      // Check Answer Button
+      document.getElementById('check-ans-btn').addEventListener('click', checkUserAnswer);
+
+      // Toggle Steps Button
+      document.getElementById('toggle-steps-btn').addEventListener('click', toggleSolutionDrawer);
+
+      // Reset question
+      document.getElementById('reset-q-btn').addEventListener('click', () => {
+        const q = currentFilteredList[currentIndex];
+        solvedSet.delete(q.id);
+        localStorage.setItem('miles_solved_q', JSON.stringify([...solvedSet]));
+        renderCurrentQuestion();
+        showToast('Question reset. Give it another try!');
+      });
+
+      // Quick jump toggle
+      document.getElementById('toggle-grid-btn').addEventListener('click', () => {
+        const container = document.getElementById('quick-jump-container');
+        container.classList.toggle('hidden');
+      });
+
+      // Topic filter buttons
+      document.querySelectorAll('.topic-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          document.querySelectorAll('.topic-btn').forEach(b => {
+            b.classList.remove('active', 'bg-indigo-600', 'text-white', 'shadow-sm');
+            b.classList.add('bg-slate-100', 'text-slate-600');
+          });
+          btn.classList.add('active', 'bg-indigo-600', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-slate-100', 'text-slate-600');
+
+          filterByTopic(btn.dataset.topic);
+        });
+      });
+
+      // Audio toggle
+      document.getElementById('sound-toggle-btn').addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        const icon = document.getElementById('sound-icon');
+        icon.className = soundEnabled ? 'ph-bold ph-speaker-high text-base' : 'ph-bold ph-speaker-slash text-base text-rose-500';
+        showToast(soundEnabled ? 'Audio cues enabled' : 'Audio muted');
+      });
+
+      // Cheat sheet modal toggles
+      const csModal = document.getElementById('cheatsheet-modal');
+      document.getElementById('open-cheatsheet-btn').addEventListener('click', () => csModal.classList.remove('hidden'));
+      document.getElementById('close-cheatsheet-btn').addEventListener('click', () => csModal.classList.add('hidden'));
+      document.getElementById('got-it-cheatsheet-btn').addEventListener('click', () => csModal.classList.add('hidden'));
+
+      // Scratchpad modal toggles
+      const spModal = document.getElementById('scratchpad-modal');
+      document.getElementById('open-scratchpad-btn').addEventListener('click', () => spModal.classList.remove('hidden'));
+      document.getElementById('close-scratchpad-btn').addEventListener('click', () => spModal.classList.add('hidden'));
+      document.getElementById('clear-scratch-btn').addEventListener('click', () => {
+        document.getElementById('scratchpad-text').value = '';
+      });
+
+      // Keyboard arrow shortcuts for seamless review
+      window.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        if (e.key === 'ArrowRight' && currentIndex < currentFilteredList.length - 1) {
+          currentIndex++;
+          renderCurrentQuestion();
+        } else if (e.key === 'ArrowLeft' && currentIndex > 0) {
+          currentIndex--;
+          renderCurrentQuestion();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

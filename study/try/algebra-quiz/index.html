@@ -1,0 +1,2074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miles's Algebra Prep Quiz</title>
+    <!-- Tailwind CSS for modern responsive layout -->
+    <script>window.tailwind={}</script>
+    <!-- MathJax for rendering equations cleanly -->
+    <link rel="stylesheet" href="../../lib/katex/katex.min.css"><script src="../../lib/katex/katex.min.js"></script><script src="../../lib/katex/auto-render.min.js"></script><script>window.MathJax={typesetPromise:function(list){(list||[document.body]).forEach(function(e){renderMathInElement(e,{delimiters:[{"left":"$$","right":"$$","display":true},{"left":"\\[","right":"\\]","display":true},{"left":"$","right":"$","display":false},{"left":"\\(","right":"\\)","display":false}],throwOnError:false})});return Promise.resolve()}};document.addEventListener('DOMContentLoaded',function(){MathJax.typesetPromise()})</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .card-shadow { box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05); }
+        .option-btn { transition: all 0.2s ease-in-out; }
+        .option-btn:hover:not(:disabled) { transform: translateY(-2px); }
+    </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.sticky {
+  position: sticky;
+}.top-0 {
+  top: 0px;
+}.isolate {
+  isolation: isolate;
+}.z-50 {
+  z-index: 50;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.mb-1\.5 {
+  margin-bottom: 0.375rem;
+}.mr-1 {
+  margin-right: 0.25rem;
+}.mt-2 {
+  margin-top: 0.5rem;
+}.mt-4 {
+  margin-top: 1rem;
+}.mt-8 {
+  margin-top: 2rem;
+}.flex {
+  display: flex;
+}.inline-flex {
+  display: inline-flex;
+}.grid {
+  display: grid;
+}.hidden {
+  display: none;
+}.h-2\.5 {
+  height: 0.625rem;
+}.h-4 {
+  height: 1rem;
+}.h-5 {
+  height: 1.25rem;
+}.h-7 {
+  height: 1.75rem;
+}.h-full {
+  height: 100%;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-4 {
+  width: 1rem;
+}.w-5 {
+  width: 1.25rem;
+}.w-7 {
+  width: 1.75rem;
+}.w-full {
+  width: 100%;
+}.max-w-4xl {
+  max-width: 56rem;
+}.max-w-5xl {
+  max-width: 64rem;
+}.flex-grow {
+  flex-grow: 1;
+}.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.cursor-pointer {
+  cursor: pointer;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-start {
+  align-items: flex-start;
+}.items-center {
+  align-items: center;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.justify-around {
+  justify-content: space-around;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-3\.5 {
+  gap: 0.875rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.75rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.75rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}.overflow-hidden {
+  overflow: hidden;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-t {
+  border-top-width: 1px;
+}.border-emerald-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(110 231 183 / var(--tw-border-opacity, 1));
+}.border-emerald-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.border-indigo-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(224 231 255 / var(--tw-border-opacity, 1));
+}.border-rose-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(251 113 133 / var(--tw-border-opacity, 1));
+}.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1));
+}.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+}.border-slate-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1));
+}.bg-emerald-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 250 229 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(236 253 245 / var(--tw-bg-opacity, 1));
+}.bg-emerald-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 242 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-rose-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 228 230 / var(--tw-bg-opacity, 1));
+}.bg-rose-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.bg-rose-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 63 94 / var(--tw-bg-opacity, 1));
+}.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.bg-slate-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3\.5 {
+  padding: 0.875rem;
+}.p-4 {
+  padding: 1rem;
+}.p-5 {
+  padding: 1.25rem;
+}.p-6 {
+  padding: 1.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}.pb-2 {
+  padding-bottom: 0.5rem;
+}.pt-2 {
+  padding-top: 0.5rem;
+}.pt-3 {
+  padding-top: 0.75rem;
+}.text-left {
+  text-align: left;
+}.text-center {
+  text-align: center;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.leading-relaxed {
+  line-height: 1.625;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1));
+}.text-emerald-800 {
+  --tw-text-opacity: 1;
+  color: rgb(6 95 70 / var(--tw-text-opacity, 1));
+}.text-emerald-900 {
+  --tw-text-opacity: 1;
+  color: rgb(6 78 59 / var(--tw-text-opacity, 1));
+}.text-indigo-600 {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.text-indigo-700 {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.text-rose-800 {
+  --tw-text-opacity: 1;
+  color: rgb(159 18 57 / var(--tw-text-opacity, 1));
+}.text-rose-900 {
+  --tw-text-opacity: 1;
+  color: rgb(136 19 55 / var(--tw-text-opacity, 1));
+}.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+}.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.opacity-60 {
+  opacity: 0.6;
+}.shadow {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.ring-1 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-emerald-500 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(16 185 129 / var(--tw-ring-opacity, 1));
+}.ring-rose-400 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(251 113 133 / var(--tw-ring-opacity, 1));
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.hover\:border-indigo-400:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(129 140 248 / var(--tw-border-opacity, 1));
+}.hover\:bg-indigo-50\/50:hover {
+  background-color: rgb(238 242 255 / 0.5);
+}.hover\:bg-indigo-500:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}.hover\:text-indigo-800:hover {
+  --tw-text-opacity: 1;
+  color: rgb(55 48 163 / var(--tw-text-opacity, 1));
+}.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}.focus\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.focus\:ring-indigo-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}.disabled\:opacity-40:disabled {
+  opacity: 0.4;
+}@media (min-width: 768px) {
+
+  .md\:w-2\/3 {
+    width: 66.666667%;
+  }
+
+  .md\:w-64 {
+    width: 16rem;
+  }
+
+  .md\:w-auto {
+    width: auto;
+  }
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
+  .md\:items-center {
+    align-items: center;
+  }
+
+  .md\:border-t-0 {
+    border-top-width: 0px;
+  }
+
+  .md\:p-8 {
+    padding: 2rem;
+  }
+
+  .md\:pt-0 {
+    padding-top: 0px;
+  }
+
+  .md\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}</style>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800 flex flex-col justify-between"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+    <!-- Top Navigation Bar -->
+    <header class="gradient-bg text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="bg-indigo-600 p-2.5 rounded-xl text-white font-bold text-xl shadow-md">
+                    $\sum$
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-white">Miles's Algebra Prep Quiz</h1>
+                    <p class="text-xs text-slate-300">Learning Targets 1A & 1B • 50 Practice Questions</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <button onclick="shuffleActiveQuestions()" title="Shuffle Question Order" class="px-3.5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold rounded-lg border border-slate-700 flex items-center gap-1.5 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                    <span>Shuffle</span>
+                </button>
+                <button onclick="toggleMasterView()" id="viewToggleBtn" class="px-3.5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-lg shadow transition">
+                    Master Sheet
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto w-full px-4 py-6 flex-grow">
+        
+        <!-- QUIZ INTERFACE VIEW -->
+        <div id="quizView" class="space-y-6">
+            
+            <!-- Progress & Stats Header -->
+            <div class="bg-white rounded-2xl p-5 card-shadow border border-slate-100 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="w-full md:w-2/3">
+                    <div class="flex justify-between items-center text-xs font-semibold text-slate-500 mb-1.5">
+                        <span id="questionProgressText">Question 1 of 50</span>
+                        <span id="percentText">0% Complete</span>
+                    </div>
+                    <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+                        <div id="progressBar" class="bg-indigo-600 h-full transition-all duration-300 rounded-full" style="width: 2%;"></div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-around w-full md:w-auto gap-6 border-t md:border-t-0 pt-3 md:pt-0 border-slate-100">
+                    <div class="text-center">
+                        <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Score</div>
+                        <div id="scoreDisplay" class="text-xl font-extrabold text-indigo-600">0 / 0</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Accuracy</div>
+                        <div id="accuracyDisplay" class="text-xl font-extrabold text-emerald-600">0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 card-shadow border border-slate-100 space-y-6">
+                
+                <!-- Category Pill -->
+                <div class="flex items-center justify-between">
+                    <span id="categoryPill" class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-bold rounded-full border border-indigo-100">
+                        LT 1A: PEMDAS & Expressions
+                    </span>
+                    <span id="questionIdTag" class="text-xs font-bold text-slate-400">
+                        Q#1
+                    </span>
+                </div>
+
+                <!-- Question Text -->
+                <div class="text-slate-800 text-lg md:text-xl font-medium leading-relaxed" id="questionText">
+                    Loading question...
+                </div>
+
+                <!-- Answer Options Grid -->
+                <div id="optionsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-2">
+                    <!-- Option buttons populated by JS -->
+                </div>
+
+                <!-- Step-by-Step Solution Banner (Hidden initially) -->
+                <div id="solutionBox" class="hidden rounded-xl bg-slate-50 border border-slate-200 p-5 space-y-3 mt-4">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+                        <div class="flex items-center space-x-2 text-indigo-700 font-bold text-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span>Step-by-Step Solution</span>
+                        </div>
+                        <span id="resultBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-md"></span>
+                    </div>
+                    <div id="solutionContent" class="text-sm text-slate-700 space-y-2 leading-relaxed">
+                        <!-- Solution steps injected by JS -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quiz Navigation Controls -->
+            <div class="flex items-center justify-between">
+                <button onclick="prevQuestion()" id="prevBtn" class="px-5 py-2.5 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-semibold text-sm rounded-xl transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+                    ← Previous
+                </button>
+                <button onclick="nextQuestion()" id="nextBtn" class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm rounded-xl transition shadow-md flex items-center gap-2">
+                    <span>Next Question</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MASTER SHEET VIEW (Study Mode) -->
+        <div id="masterView" class="hidden space-y-6">
+            <div class="bg-white rounded-2xl p-6 card-shadow border border-slate-100 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900">Master Practice Sheet</h2>
+                    <p class="text-xs text-slate-500">Review all 50 practice questions with expandable step-by-step solutions.</p>
+                </div>
+                <div class="flex items-center gap-2 w-full md:w-auto">
+                    <input type="text" id="searchBox" onkeyup="filterMasterSheet()" placeholder="Search questions..." class="w-full md:w-64 px-3.5 py-2 text-xs border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                </div>
+            </div>
+
+            <div id="masterList" class="space-y-4">
+                <!-- Master sheet questions rendered dynamically -->
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 mt-8">
+        <div class="max-w-5xl mx-auto px-4 text-center text-xs text-slate-500">
+            Algebra 1 Prep Quiz • Created for Learning Targets 1A (PEMDAS) & 1B (Linear Equations)
+        </div>
+    </footer>
+
+    <script>
+        // QUESTION BANK: 50 Interleaved Practice Questions for LT 1A & LT 1B
+        const questionBank = [
+            // 1. PEMDAS
+            {
+                id: 1,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $(6 - 2)^2 + (3 - 4 \\cdot 3)$",
+                options: ["$-5$", "$25$", "$7$", "$19$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> Calculate inside each set of parentheses first.",
+                    "First parenthesis: $6 - 2 = 4$.",
+                    "Second parenthesis: $3 - 4 \\cdot 3 = 3 - 12 = -9$.",
+                    "<b>Step 2 (Exponents):</b> Evaluate $4^2 = 16$.",
+                    "<b>Step 3 (Addition):</b> Combine $16 + (-9) = 7$."
+                ]
+            },
+            // 2. Multi-Step Rational Equation
+            {
+                id: 2,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve the equation for $x$: $\\frac{x - 8}{4} = 5$",
+                options: ["$x = 28$", "$x = 12$", "$x = 20$", "$x = 32$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Clear Denominator):</b> Multiply both sides by $4$:",
+                    "$4 \\cdot \\left(\\frac{x - 8}{4}\\right) = 4 \\cdot 5 \\implies x - 8 = 20$.",
+                    "<b>Step 2 (Isolate $x$):</b> Add $8$ to both sides:",
+                    "$x = 20 + 8 = 28$."
+                ]
+            },
+            // 3. Variable Substitution Comparison
+            {
+                id: 3,
+                category: "LT 1A: Variable Substitution",
+                question: "Marcus claims that evaluating $2n^2 - 5$ will result in a larger value if $n = 3$ than if $n = -4$. Is Marcus correct? Justify.",
+                options: [
+                    "Yes, because positive numbers always give larger results.",
+                    "No, because $n = 3$ gives $13$ while $n = -4$ gives $27$.",
+                    "Yes, because $n = 3$ gives $31$ and $n = -4$ gives $27$.",
+                    "No, because both inputs yield $27$."
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Test $n = 3$):</b> $2(3)^2 - 5 = 2(9) - 5 = 18 - 5 = 13$.",
+                    "<b>Step 2 (Test $n = -4$):</b> $2(-4)^2 - 5 = 2(16) - 5 = 32 - 5 = 27$.",
+                    "<b>Conclusion:</b> Since $27 > 13$, evaluating at $n = -4$ produces a larger value ($27$) than at $n = 3$ ($13$). Marcus is <b>incorrect</b>!"
+                ]
+            },
+            // 4. Error Analysis - Fraction Grouping
+            {
+                id: 4,
+                category: "LT 1B: Error Analysis",
+                question: "Liam was asked to solve: $\\frac{y}{4} - 3 = 5$. His first step was to multiply by 4 and get $y - 3 = 20$. Was Liam correct? If not, identify his mistake.",
+                options: [
+                    "Correct; The final solution is $y = 23$.",
+                    "Incorrect; Liam forgot to multiply $-3$ by $4$. Correct solution is $y = 32$.",
+                    "Incorrect; Liam should have subtracted $5$ first. Correct solution is $y = 8$.",
+                    "Incorrect; Liam multiplied $5 \\cdot 4$ wrong. Correct solution is $y = 17$."
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Liam's Mistake:</b> When multiplying an equation by $4$, EVERY term must be multiplied by $4$. Liam failed to multiply $-3$ by $4$ (it should have become $-12$).",
+                    "<b>Best Correct Method:</b>",
+                    "Step 1: Add $3$ to both sides first: $\\frac{y}{4} = 8$.",
+                    "Step 2: Multiply by $4$: $y = 32$."
+                ]
+            },
+            // 5. PEMDAS
+            {
+                id: 5,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $(24 + 12) \\div 6 \\cdot 3$",
+                options: ["$2$", "$12$", "$36$", "$18$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $24 + 12 = 36$. Expression becomes $36 \\div 6 \\cdot 3$.",
+                    "<b>Step 2 (Multiplication & Division Left-to-Right):</b> Division comes first from left to right: $36 \\div 6 = 6$.",
+                    "<b>Step 3:</b> Multiply $6 \\cdot 3 = 18$."
+                ]
+            },
+            // 6. Distributive & Both Sides
+            {
+                id: 6,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $w$: $3(w - 4) + 2w = 13$",
+                options: ["$w = 1$", "$w = -1$", "$w = 25/3$", "$w = 5$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Distribute 3):</b> $3w - 12 + 2w = 13$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $5w - 12 = 13$.",
+                    "<b>Step 3 (Add 12):</b> $5w = 25$.",
+                    "<b>Step 4 (Divide by 5):</b> $w = 5$."
+                ]
+            },
+            // 7. Parentheses Analysis
+            {
+                id: 7,
+                category: "LT 1A: Parentheses Analysis",
+                question: "Is the equation $30 - 4 \\cdot 2 + 10 \\cdot 2 = 72$ true? If not, where should parentheses be placed?",
+                options: [
+                    "True as written; no parentheses needed",
+                    "False; $(30 - 4) \\cdot 2 + 10 \\cdot 2 = 72$",
+                    "False; $30 - (4 \\cdot 2 + 10) \\cdot 2 = 72$",
+                    "False; $(30 - 4 \\cdot 2) + 10 \\cdot 2 = 72$"
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Original Expression Check:</b> $30 - 8 + 20 = 42 \\neq 72$. Thus it is False.",
+                    "<b>Testing Option B:</b> $(30 - 4) \\cdot 2 + 10 \\cdot 2 = (26) \\cdot 2 + 20 = 52 + 20 = 72$.",
+                    "Adding parentheses around $(30 - 4)$ makes the equation true!"
+                ]
+            },
+            // 8. Error Analysis - Distributive Error
+            {
+                id: 8,
+                category: "LT 1B: Error Analysis",
+                question: "Maya solved $5(x - 2) = 25$ by writing $5x - 2 = 25 \\implies 5x = 27 \\implies x = 27/5$. What was Maya's error?",
+                options: [
+                    "Failed to distribute $5$ to $-2$; Correct solution is $x = 7$",
+                    "Should have subtracted $5$ first; Correct answer is $x = 4$",
+                    "Added $2$ incorrectly to $25$; Correct solution is $x = 23/5$",
+                    "Made no errors; the work is completely correct."
+                ],
+                correctIndex: 0,
+                solution: [
+                    "<b>Maya's Error:</b> Maya distributed $5$ to $x$ to get $5x$, but failed to multiply $5$ by $-2$ (wrote $-2$ instead of $-10$).",
+                    "<b>Correct Work:</b> $5(x - 2) = 25 \\implies 5x - 10 = 25 \\implies 5x = 35 \\implies x = 7$."
+                ]
+            },
+            // 9. Exponents & Substitution
+            {
+                id: 9,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate the expression $-2x^2 + 5$ when $x = -3$.",
+                options: ["$23$", "$41$", "$-13$", "$-31$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Substitute $x = -3$):</b> $-2(-3)^2 + 5$.",
+                    "<b>Step 2 (Exponents):</b> $(-3)^2 = 9$.",
+                    "<b>Step 3 (Multiplication):</b> $-2(9) = -18$.",
+                    "<b>Step 4 (Combine):</b> $-18 + 5 = -13$."
+                ]
+            },
+            // 10. Multi-Step Rational Equation
+            {
+                id: 10,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve the equation for $z$: $\\frac{2z + 4}{3} = -2$",
+                options: ["$z = -5$", "$z = 1$", "$z = -1$", "$z = -7$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Multiply by 3):</b> $2z + 4 = -2 \\cdot 3 \\implies 2z + 4 = -6$.",
+                    "<b>Step 2 (Subtract 4):</b> $2z = -6 - 4 = -10$.",
+                    "<b>Step 3 (Divide by 2):</b> $z = -5$."
+                ]
+            },
+            // 11. Error Analysis
+            {
+                id: 11,
+                category: "LT 1B: Error Analysis",
+                question: "Alex attempted to solve $4(x - 3) = 16$ and wrote $4x - 3 = 16 \\implies 4x = 19 \\implies x = 19/4$. What was Alex's error?",
+                options: [
+                    "Should have divided by $4$ first; Correct answer is $x = 1$",
+                    "Added $3$ incorrectly to $16$; Correct solution is $x = 13/4$",
+                    "Failed to distribute $4$ to $-3$; Correct solution is $x = 7$",
+                    "Made no errors; the work is completely correct."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Alex's Error:</b> Alex distributed $4$ to $x$ to get $4x$, but failed to multiply $4$ by $-3$ (wrote $-3$ instead of $-12$).",
+                    "<b>Correct Work:</b> $4(x - 3) = 16 \\implies 4x - 12 = 16 \\implies 4x = 28 \\implies x = 7$."
+                ]
+            },
+            // 12. Multi-Step Equation
+            {
+                id: 12,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve the equation for $x$: $\\frac{x - 6}{3} = 3$",
+                options: ["$x = 3$", "$x = 9$", "$x = 15$", "$x = 21$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Clear Denominator):</b> Multiply both sides by $3$:",
+                    "$3 \\cdot \\left(\\frac{x - 6}{3}\\right) = 3 \\cdot 3 \\implies x - 6 = 9$.",
+                    "<b>Step 2 (Isolate $x$):</b> Add $6$ to both sides:",
+                    "$x = 9 + 6 = 15$."
+                ]
+            },
+            // 13. PEMDAS
+            {
+                id: 13,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $12 + 4^2 \\div (8 - 4)$",
+                options: ["$7$", "$28$", "$13$", "$16$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $8 - 4 = 4$. Expression becomes $12 + 4^2 \\div 4$.",
+                    "<b>Step 2 (Exponents):</b> $4^2 = 16$. Expression becomes $12 + 16 \\div 4$.",
+                    "<b>Step 3 (Division):</b> $16 \\div 4 = 4$.",
+                    "<b>Step 4 (Addition):</b> $12 + 4 = 16$."
+                ]
+            },
+            // 14. Variable Substitution
+            {
+                id: 14,
+                category: "LT 1A: Variable Substitution",
+                question: "Diane says that evaluating $3a^2 - 2$ will result in a larger value if $a = 2$ than if $a = -3$. Is she correct? Justify.",
+                options: [
+                    "Yes, because positive numbers always give larger results.",
+                    "No, because $a = 2$ gives $10$ while $a = -3$ gives $25$.",
+                    "Yes, because $a = 2$ gives $22$ and $a = -3$ gives $16$.",
+                    "No, because both values give the exact same result of $10$."
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Test $a = 2$):</b> $3(2)^2 - 2 = 3(4) - 2 = 12 - 2 = 10$.",
+                    "<b>Step 2 (Test $a = -3$):</b> $3(-3)^2 - 2 = 3(9) - 2 = 27 - 2 = 25$.",
+                    "<b>Conclusion:</b> Since $25 > 10$, evaluating at $a = -3$ produces a larger value ($25$) than at $a = 2$ ($10$). Diane is <b>incorrect</b>!"
+                ]
+            },
+            // 15. Distributive & Both Sides
+            {
+                id: 15,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $m$: $2(m - 5) + 4m = 2$",
+                options: ["$m = 2$", "$m = -2$", "$m = 1$", "$m = 0$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Distribute 2):</b> $2m - 10 + 4m = 2$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $6m - 10 = 2$.",
+                    "<b>Step 3 (Add 10):</b> $6m = 12$.",
+                    "<b>Step 4 (Divide by 6):</b> $m = 2$."
+                ]
+            },
+            // 16. Error Analysis
+            {
+                id: 16,
+                category: "LT 1B: Error Analysis",
+                question: "Sam solved $3 - 2(x + 4) = 11$ by first subtracting $3 - 2 = 1$ to get $1(x + 4) = 11$. Identify the error.",
+                options: [
+                    "Added $4$ incorrectly inside parenthesis; Correct answer is $x = 12$",
+                    "Forgot to divide by $2$; Correct answer is $x = 2$",
+                    "Subtracted before multiplying, violating PEMDAS; Correct answer is $x = -8$",
+                    "Sam's first step was correct."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Sam's Error:</b> Multiplication $(-2 \\cdot (x+4))$ takes priority over subtraction ($3 - 2$). Sam violated PEMDAS.",
+                    "<b>Correct Work:</b> $3 - 2x - 8 = 11 \\implies -2x - 5 = 11 \\implies -2x = 16 \\implies x = -8$."
+                ]
+            },
+            // 17. PEMDAS
+            {
+                id: 17,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $(18 + 6) \\div 4 \\cdot 2$",
+                options: ["$3$", "$12$", "$24$", "$2$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $18 + 6 = 24$. Expression becomes $24 \\div 4 \\cdot 2$.",
+                    "<b>Step 2 (Multiplication/Division Left-to-Right):</b> Division comes first from left to right: $24 \\div 4 = 6$.",
+                    "<b>Step 3:</b> Multiply $6 \\cdot 2 = 12$."
+                ]
+            },
+            // 18. Multi-Step Equation
+            {
+                id: 18,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve the equation for $y$: $\\frac{y + 8}{4} = -2$",
+                options: ["$y = 0$", "$y = -32$", "$y = 16$", "$y = -16$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Multiply by 4):</b> $y + 8 = -2 \\cdot 4 \\implies y + 8 = -8$.",
+                    "<b>Step 2 (Subtract 8):</b> $y = -8 - 8 = -16$."
+                ]
+            },
+            // 19. Parentheses Analysis
+            {
+                id: 19,
+                category: "LT 1A: Parentheses Analysis",
+                question: "Is the equation $20 - 3 \\cdot 2 + 6 \\cdot 3 = 52$ true? If not, where should parentheses be placed?",
+                options: [
+                    "False; $(20 - 3) \\cdot 2 + 6 \\cdot 3 = 52$",
+                    "True; no parentheses needed",
+                    "False; $(20 - 3 \\cdot 2 + 6) \\cdot 3 = 52$",
+                    "False; $20 - (3 \\cdot 2 + 6) \\cdot 3 = 52$"
+                ],
+                correctIndex: 0,
+                solution: [
+                    "<b>Original Expression Check:</b> $20 - 6 + 18 = 32 \\neq 52$. Thus it is False.",
+                    "<b>Testing Option A:</b> $(20 - 3) \\cdot 2 + 6 \\cdot 3 = (17) \\cdot 2 + 18 = 34 + 18 = 52$.",
+                    "Adding parentheses around $(20 - 3)$ makes the equation true!"
+                ]
+            },
+            // 20. Variable Substitution
+            {
+                id: 20,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate the expression $2x^2 - 5x + 3$ when $x = -2$.",
+                options: ["$1$", "$5$", "$21$", "$-15$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Substitute $x = -2$):</b> $2(-2)^2 - 5(-2) + 3$.",
+                    "<b>Step 2 (Exponents):</b> $(-2)^2 = 4$. So $2(4) = 8$.",
+                    "<b>Step 3 (Multiplication):</b> $-5(-2) = +10$.",
+                    "<b>Step 4 (Combine):</b> $8 + 10 + 3 = 21$."
+                ]
+            },
+            // 21. Error Analysis
+            {
+                id: 21,
+                category: "LT 1B: Error Analysis",
+                question: "Connie was asked to solve: $\\frac{b}{3} - 5 = 7$. Her first step was to multiply by 3 and get $b - 5 = 21$. Was Connie correct? If not, identify her mistake.",
+                options: [
+                    "Correct; The final solution is $b = 26$.",
+                    "Incorrect; Connie forgot to multiply $-5$ by $3$. Correct answer is $b = 36$.",
+                    "Incorrect; Connie should have subtracted $5$ first. Correct answer is $b = 6$.",
+                    "Incorrect; Connie multiplied $7$ by $3$ wrong. Correct answer is $b = 12$."
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Connie's Mistake:</b> When multiplying an equation by $3$, EVERY term must be multiplied by $3$. Connie failed to multiply $-5$ by $3$ (it should have become $-15$).",
+                    "<b>Best Correct Method:</b>",
+                    "Step 1: Add $5$ to both sides first: $\\frac{b}{3} = 12$.",
+                    "Step 2: Multiply by $3$: $b = 36$."
+                ]
+            },
+            // 22. Distributive & Both Sides
+            {
+                id: 22,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $x$: $3(x + 4) - 2x = 15$",
+                options: ["$x = 3$", "$x = 27$", "$x = -3$", "$x = 9$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Distribute):</b> $3x + 12 - 2x = 15$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $x + 12 = 15$.",
+                    "<b>Step 3 (Subtract 12):</b> $x = 3$."
+                ]
+            },
+            // 23. PEMDAS
+            {
+                id: 23,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $50 - 2 \\cdot (3 + 4)^2$",
+                options: ["$2352$", "$196$", "$2$", "$-48$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $3 + 4 = 7$. Expression becomes $50 - 2 \\cdot 7^2$.",
+                    "<b>Step 2 (Exponents):</b> $7^2 = 49$. Expression becomes $50 - 2 \\cdot 49$.",
+                    "<b>Step 3 (Multiplication):</b> $2 \\cdot 49 = 98$.",
+                    "<b>Step 4 (Subtraction):</b> $50 - 98 = -48$."
+                ]
+            },
+            // 24. Multi-Step Equation
+            {
+                id: 24,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve for $n$: $\\frac{n}{5} - 4 = 3$",
+                options: ["$n = -5$", "$n = 15$", "$n = 35$", "$n = 20$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Add 4 to both sides):</b> $\\frac{n}{5} = 3 + 4 \\implies \\frac{n}{5} = 7$.",
+                    "<b>Step 2 (Multiply by 5):</b> $n = 7 \\cdot 5 = 35$."
+                ]
+            },
+            // 25. Error Analysis
+            {
+                id: 25,
+                category: "LT 1B: Error Analysis",
+                question: "Jordan solved $\\frac{x + 2}{5} = 4$ by subtracting $2$ first to get $\\frac{x}{5} = 2$, then multiplying by $5$ to get $x = 10$. Is this correct?",
+                options: [
+                    "No; Jordan should have divided $2$ by $5$. Correct is $x = 20$.",
+                    "No; The entire numerator $(x+2)$ is grouped, so multiply by $5$ first. Correct is $x = 18$.",
+                    "Yes; Subtracting $2$ first is mathematically valid.",
+                    "No; Jordan multiplied $2 \\cdot 5$ wrong. Correct is $x = 12$."
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Jordan's Error:</b> The fraction bar acts as a grouping symbol around $(x + 2)$. You cannot isolate $x$ by subtracting $2$ while it is in the numerator.",
+                    "<b>Correct Work:</b> Multiply both sides by $5$ first: $x + 2 = 20 \\implies x = 18$."
+                ]
+            },
+            // 26. Variable Substitution
+            {
+                id: 26,
+                category: "LT 1A: Variable Substitution",
+                question: "Compare evaluating $-x^2 + 4$ for $x = 3$ versus $x = -3$. What are the results?",
+                options: [
+                    "Both equal $-5$",
+                    "$x = 3$ gives $13$, $x = -3$ gives $-5$",
+                    "Both equal $13$",
+                    "$x = 3$ gives $-5$, $x = -3$ gives $13$"
+                ],
+                correctIndex: 0,
+                solution: [
+                    "<b>For $x = 3$:</b> $-(3)^2 + 4 = -9 + 4 = -5$.",
+                    "<b>For $x = -3$:</b> $-(-3)^2 + 4 = -(9) + 4 = -9 + 4 = -5$.",
+                    "<i>Note:</i> The negative sign is outside the exponent in $-x^2$, so both yield $-5$."
+                ]
+            },
+            // 27. PEMDAS
+            {
+                id: 27,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $(16 - 4) \\div 2^2 + 5 \\cdot 3$",
+                options: ["$21$", "$12$", "$18$", "$30$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $16 - 4 = 12$. Expression is $12 \\div 2^2 + 5 \\cdot 3$.",
+                    "<b>Step 2 (Exponents):</b> $2^2 = 4$. Expression is $12 \\div 4 + 5 \\cdot 3$.",
+                    "<b>Step 3 (Division & Multiplication):</b> $12 \\div 4 = 3$ and $5 \\cdot 3 = 15$.",
+                    "<b>Step 4 (Addition):</b> $3 + 15 = 18$."
+                ]
+            },
+            // 28. Distributive & Both Sides
+            {
+                id: 28,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $y$: $4(2y - 1) - 3y = 11$",
+                options: ["$y = 2$", "$y = 1.5$", "$y = 5$", "$y = 3$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Distribute):</b> $8y - 4 - 3y = 11$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $5y - 4 = 11$.",
+                    "<b>Step 3 (Add 4):</b> $5y = 15$.",
+                    "<b>Step 4 (Divide by 5):</b> $y = 3$."
+                ]
+            },
+            // 29. Variable Substitution
+            {
+                id: 29,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate the expression $\\frac{4m + 2}{m - 1}$ when $m = 5$.",
+                options: ["$4.5$", "$5.5$", "$6$", "$7$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Numerator):</b> $4(5) + 2 = 20 + 2 = 22$.",
+                    "<b>Step 2 (Denominator):</b> $5 - 1 = 4$.",
+                    "<b>Step 3 (Divide):</b> $\\frac{22}{4} = \\frac{11}{2} = 5.5$."
+                ]
+            },
+            // 30. Error Analysis
+            {
+                id: 30,
+                category: "LT 1B: Error Analysis",
+                question: "Taylor evaluated $-3^2 + 5$ and obtained $14$, claiming that $(-3)^2 = 9$. What error did Taylor make?",
+                options: [
+                    "Taylor added $5$ incorrectly. The correct value is $11$.",
+                    "Taylor should have squared $5$ as well. The correct value is $34$.",
+                    "$-3^2$ means $-(3^2) = -9$, not $+9$. The correct value is $-4$.",
+                    "Taylor made no error; $(-3)^2 + 5 = 14$ is correct."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Taylor's Error:</b> Without parentheses, $-3^2$ means 'the negative of $3^2$', which equals $-9$. Only $(-3)^2$ equals $+9$.",
+                    "<b>Correct Work:</b> $-3^2 + 5 = -9 + 5 = -4$."
+                ]
+            },
+            // 31. PEMDAS
+            {
+                id: 31,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $30 - 4 \\cdot 3 + 12 \\div 2$",
+                options: ["$24$", "$84$", "$12$", "$18$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Multiplication & Division):</b> $4 \\cdot 3 = 12$ and $12 \\div 2 = 6$.",
+                    "<b>Step 2:</b> Substitute back: $30 - 12 + 6$.",
+                    "<b>Step 3 (Left-to-Right):</b> $30 - 12 = 18$, then $18 + 6 = 24$."
+                ]
+            },
+            // 32. Multi-Step Equation
+            {
+                id: 32,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve for $m$: $\\frac{m - 4}{-2} = 7$",
+                options: ["$m = 18$", "$m = -18$", "$m = 10$", "$m = -10$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Multiply by $-2$):</b> $m - 4 = 7 \\cdot (-2) \\implies m - 4 = -14$.",
+                    "<b>Step 2 (Add 4):</b> $m = -14 + 4 = -10$."
+                ]
+            },
+            // 33. Parentheses Analysis
+            {
+                id: 33,
+                category: "LT 1A: Parentheses Analysis",
+                question: "Is $16 \\div 4 + 4 \\cdot 2 = 12$ true as written? How can you add parentheses to make the value equal $16$?",
+                options: [
+                    "False as written; To get 16: $16 \\div (4 + 4 \\cdot 2)$",
+                    "True as written; To get 16: $(16 \\div 4 + 4) \\cdot 2$",
+                    "True as written; To get 16: $16 \\div (4 + 4) \\cdot 2$",
+                    "False as written; To get 16: $(16 \\div 4) + (4 \\cdot 2)$"
+                ],
+                correctIndex: 1,
+                solution: [
+                    "<b>Check Original:</b> $16 \\div 4 + 4 \\cdot 2 = 4 + 8 = 12$. (True as written!)",
+                    "<b>To get 16:</b> Put parentheses around $(16 \\div 4 + 4)$:",
+                    "$(4 + 4) \\cdot 2 = 8 \\cdot 2 = 16$."
+                ]
+            },
+            // 34. Error Analysis
+            {
+                id: 34,
+                category: "LT 1B: Error Analysis",
+                question: "Morgan solved $-5x = 20$ by adding $5$ to both sides, arriving at $x = 25$. What mistake did Morgan make?",
+                options: [
+                    "Subtracted $5$ instead of adding $5$. Correct solution is $x = 15$.",
+                    "Multiplied by $20$. Correct solution is $x = -100$.",
+                    "Added $5$ instead of dividing by $-5$. Correct solution is $x = -4$.",
+                    "Morgan's step was correct."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Morgan's Error:</b> $-5$ is multiplied by $x$, not subtracted. Inverse operation of multiplication is division.",
+                    "<b>Correct Work:</b> Divide both sides by $-5$: $x = \\frac{20}{-5} = -4$."
+                ]
+            },
+            // 35. Distributive & Both Sides
+            {
+                id: 35,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $p$: $-2(p - 3) + 5p = 21$",
+                options: ["$p = 5$", "$p = 9$", "$p = -5$", "$p = 3$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Distribute $-2$):</b> $-2p + 6 + 5p = 21$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $3p + 6 = 21$.",
+                    "<b>Step 3 (Subtract 6):</b> $3p = 15$.",
+                    "<b>Step 4 (Divide by 3):</b> $p = 5$."
+                ]
+            },
+            // 36. Variable Substitution
+            {
+                id: 36,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate $5 - 2(b - 4)^2$ when $b = 1$.",
+                options: ["$23$", "$-22$", "$27$", "$-13$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Parenthesis):</b> $1 - 4 = -3$.",
+                    "<b>Step 2 (Exponent):</b> $(-3)^2 = 9$.",
+                    "<b>Step 3 (Multiply):</b> $2(9) = 18$.",
+                    "<b>Step 4 (Subtract):</b> $5 - 18 = -13$."
+                ]
+            },
+            // 37. PEMDAS
+            {
+                id: 37,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $(8 - 3)^2 - (10 - 4 \\cdot 2)$",
+                options: ["$21$", "$23$", "$27$", "$19$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (First Parenthesis):</b> $(8 - 3)^2 = 5^2 = 25$.",
+                    "<b>Step 2 (Second Parenthesis):</b> $10 - 4 \\cdot 2 = 10 - 8 = 2$.",
+                    "<b>Step 3 (Subtract):</b> $25 - 2 = 23$."
+                ]
+            },
+            // 38. Error Analysis
+            {
+                id: 38,
+                category: "LT 1B: Error Analysis",
+                question: "Riley solved $2(x + 3) + 4 = 18$ and obtained $x = 4$. Verify Riley's answer. Is Riley correct?",
+                options: [
+                    "No, Riley forgot to add 4. Correct is $x = 6$.",
+                    "No, Riley distributed incorrectly. Correct is $x = 2$.",
+                    "Yes, Riley is correct ($x = 4$).",
+                    "No, correct answer is $x = 8$."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Verification:</b> Substitute $x = 4$ into original equation:",
+                    "$2(4 + 3) + 4 = 2(7) + 4 = 14 + 4 = 18$.",
+                    "Riley is <b>100% Correct</b>!"
+                ]
+            },
+            // 39. Multi-Step Equation
+            {
+                id: 39,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve for $k$: $\\frac{2k + 6}{4} = 5$",
+                options: ["$k = 7$", "$k = 13$", "$k = 10$", "$k = 4$"],
+                correctIndex: 0,
+                solution: [
+                    "<b>Step 1 (Multiply by 4):</b> $2k + 6 = 20$.",
+                    "<b>Step 2 (Subtract 6):</b> $2k = 14$.",
+                    "<b>Step 3 (Divide by 2):</b> $k = 7$."
+                ]
+            },
+            // 40. PEMDAS
+            {
+                id: 40,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $24 \\div (2 \\cdot 3) + 5^2$",
+                options: ["$61$", "$21$", "$35$", "$29$"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $2 \\cdot 3 = 6$.",
+                    "<b>Step 2 (Exponents):</b> $5^2 = 25$.",
+                    "<b>Step 3 (Division):</b> $24 \\div 6 = 4$.",
+                    "<b>Step 4 (Addition):</b> $4 + 25 = 29$."
+                ]
+            },
+            // 41. Variable Substitution
+            {
+                id: 41,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate $a^3 - 2b$ when $a = -2$ and $b = 4$.",
+                options: ["$0$", "$-16$", "$16$", "$-12$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Substitute):</b> $(-2)^3 - 2(4)$.",
+                    "<b>Step 2 (Cube $a$):</b> $(-2)^3 = -8$.",
+                    "<b>Step 3 (Multiply $2b$):</b> $2(4) = 8$.",
+                    "<b>Step 4 (Subtract):</b> $-8 - 8 = -16$."
+                ]
+            },
+            // 42. Error Analysis
+            {
+                id: 42,
+                category: "LT 1B: Error Analysis",
+                question: "Casey solved $6x - 2(x - 4) = 20$ and wrote $6x - 2x - 8 = 20 \\implies 4x = 28 \\implies x = 7$. Identify the sign error.",
+                options: [
+                    "Subtracting $2x$ from $6x$ yields $8x$. Correct solution is $x = 2$.",
+                    "Casey divided $28/4$ wrong. Correct solution is $x = 6$.",
+                    "Distributing $-2$ to $-4$ yields $+8$, not $-8$. Correct solution is $x = 3$.",
+                    "No sign errors were made."
+                ],
+                correctIndex: 2,
+                solution: [
+                    "<b>Casey's Error:</b> Multiplying negative two by negative four yields positive eight: $-2 \\cdot (-4) = +8$. Casey wrote $-8$.",
+                    "<b>Correct Work:</b> $6x - 2x + 8 = 20 \\implies 4x + 8 = 20 \\implies 4x = 12 \\implies x = 3$."
+                ]
+            },
+            // 43. Parentheses Analysis
+            {
+                id: 43,
+                category: "LT 1A: Parentheses Analysis",
+                question: "Where should parentheses be placed in $3 + 5 \\cdot 4 - 2$ to make the expression equal $30$?",
+                options: [
+                    "$(3 + 5) \\cdot 4 - 2$",
+                    "$3 + (5 \\cdot 4) - 2$",
+                    "$(3 + 5 \\cdot 4) - 2$",
+                    "$3 + 5 \\cdot (4 - 2)$"
+                ],
+                correctIndex: 0,
+                solution: [
+                    "<b>Test Option A:</b> $(3 + 5) \\cdot 4 - 2 = 8 \\cdot 4 - 2 = 32 - 2 = 30$.",
+                    "This correctly yields $30$!"
+                ]
+            },
+            // 44. Distributive & Both Sides
+            {
+                id: 44,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $g$: $3(g - 2) + 6g = 9(g + 11)$",
+                options: ["$g = 0$", "Infinitely Many Solutions", "$g = 105$", "No Solution"],
+                correctIndex: 3,
+                solution: [
+                    "<b>Step 1 (Distribute both sides):</b> $3g - 6 + 6g = 9g + 99$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $9g - 6 = 9g + 99$.",
+                    "<b>Step 3 (Subtract $9g$):</b> $-6 = 99$.",
+                    "<b>Conclusion:</b> Since $-6 = 99$ is false, there is <b>No Solution</b>."
+                ]
+            },
+            // 45. PEMDAS
+            {
+                id: 45,
+                category: "LT 1A: PEMDAS & Expressions",
+                question: "Evaluate: $4 \\cdot (7 - 2)^2 - 18 \\div 3$",
+                options: ["$26$", "$94$", "$98$", "$116$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Parentheses):</b> $7 - 2 = 5$.",
+                    "<b>Step 2 (Exponents):</b> $5^2 = 25$.",
+                    "<b>Step 3 (Multiplication & Division):</b> $4 \\cdot 25 = 100$ and $18 \\div 3 = 6$.",
+                    "<b>Step 4 (Subtraction):</b> $100 - 6 = 94$."
+                ]
+            },
+            // 46. Multi-Step Equation
+            {
+                id: 46,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve for $p$: $\\frac{p}{3} + 9 = 2$",
+                options: ["$p = 21$", "$p = -7$", "$p = -21$", "$p = 33$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Subtract 9):</b> $\\frac{p}{3} = 2 - 9 \\implies \\frac{p}{3} = -7$.",
+                    "<b>Step 2 (Multiply by 3):</b> $p = -7 \\cdot 3 = -21$."
+                ]
+            },
+            // 47. Variable Substitution
+            {
+                id: 47,
+                category: "LT 1A: Variable Substitution",
+                question: "Evaluate $4y^2 - 1$ for $y = -2$ and $y = 2$. What do you observe?",
+                options: [
+                    "Both values equal $15$",
+                    "$y = -2$ gives $-17$, $y = 2$ gives $15$",
+                    "Both values equal $17$",
+                    "$y = -2$ gives $15$, $y = 2$ gives $-15$"
+                ],
+                correctIndex: 0,
+                solution: [
+                    "<b>For $y = -2$:</b> $4(-2)^2 - 1 = 4(4) - 1 = 15$.",
+                    "<b>For $y = 2$:</b> $4(2)^2 - 1 = 4(4) - 1 = 15$.",
+                    "Squaring either real number yields a non-negative result, so both yield $15$."
+                ]
+            },
+            // 48. Parentheses Analysis
+            {
+                id: 48,
+                category: "LT 1A: Parentheses Analysis",
+                question: "Is $8 + 12 \\div 4 - 2 = 3$ true? If false, how can you insert parentheses to make it true?",
+                options: [
+                    "True as written",
+                    "$(8 + 12) \\div (4 - 2) = 3$",
+                    "$8 + 12 \\div (4 - 2) = 3$",
+                    "$(8 + 12) \\div 4 - 2 = 3$"
+                ],
+                correctIndex: 3,
+                solution: [
+                    "<b>Check Original:</b> $8 + 3 - 2 = 9 \\neq 3$ (False).",
+                    "<b>Test Option D:</b> $(8 + 12) \\div 4 - 2 = 20 \\div 4 - 2 = 5 - 2 = 3$.",
+                    "Parentheses around $(8 + 12)$ make the equation true!"
+                ]
+            },
+            // 49. Distributive & Both Sides
+            {
+                id: 49,
+                category: "LT 1B: Distributive & Both Sides",
+                question: "Solve for $a$: $5(2a - 1) = 3(3a + 4) + a$",
+                options: ["$a = 17$", "No Solution", "Infinitely Many Solutions", "$a = -12$"],
+                correctIndex: 1,
+                solution: [
+                    "<b>Step 1 (Distribute):</b> $10a - 5 = 9a + 12 + a$.",
+                    "<b>Step 2 (Combine Like Terms):</b> $10a - 5 = 10a + 12$.",
+                    "<b>Step 3 (Subtract $10a$):</b> $-5 = 12$.",
+                    "<b>Conclusion:</b> Contradiction! There is <b>No Solution</b>."
+                ]
+            },
+            // 50. Multi-Step Rational Equation
+            {
+                id: 50,
+                category: "LT 1B: Multi-Step Equations",
+                question: "Solve for $w$: $\\frac{3w - 5}{2} = 8$",
+                options: ["$w = 3.66$", "$w = 11$", "$w = 7$", "$w = 5$"],
+                correctIndex: 2,
+                solution: [
+                    "<b>Step 1 (Multiply by 2):</b> $3w - 5 = 16$.",
+                    "<b>Step 2 (Add 5):</b> $3w = 21$.",
+                    "<b>Step 3 (Divide by 3):</b> $w = 7$."
+                ]
+            }
+        ];
+
+        // APP STATE
+        let activeQuestions = [...questionBank];
+        let currentIndex = 0;
+        let userAnswers = {}; // Map question ID -> selected index
+        let totalAnswered = 0;
+        let totalCorrect = 0;
+        let isMasterView = false;
+
+        // INITIALIZATION
+        window.addEventListener('DOMContentLoaded', () => {
+            renderQuestion();
+        });
+
+        // Trigger MathJax re-render safely
+        function triggerMathJax() {
+            if (window.MathJax && window.MathJax.typesetPromise) {
+                window.MathJax.typesetPromise().catch((err) => console.log('MathJax error:', err));
+            }
+        }
+
+        // RENDER CURRENT QUIZ QUESTION
+        function renderQuestion() {
+            const q = activeQuestions[currentIndex];
+            const qNum = currentIndex + 1;
+            const totalQ = activeQuestions.length;
+
+            // Progress text and bar
+            document.getElementById('questionProgressText').innerText = `Question ${qNum} of ${totalQ}`;
+            document.getElementById('percentText').innerText = `${Math.round((qNum / totalQ) * 100)}% Complete`;
+            document.getElementById('progressBar').style.width = `${(qNum / totalQ) * 100}%`;
+
+            // Category & Tag
+            document.getElementById('categoryPill').innerText = q.category;
+            document.getElementById('questionIdTag').innerText = `Q#${q.id}`;
+
+            // Question Text
+            document.getElementById('questionText').innerHTML = `${qNum}. ${q.question}`;
+
+            // Render Option Buttons
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+
+            const isAnswered = userAnswers.hasOwnProperty(q.id);
+            const userSelected = userAnswers[q.id];
+
+            const optionLabels = ['A', 'B', 'C', 'D'];
+
+            q.options.forEach((optText, idx) => {
+                const btn = document.createElement('button');
+                btn.className = `option-btn w-full text-left p-4 rounded-xl border text-sm font-medium flex items-center justify-between transition-all shadow-sm `;
+                
+                if (!isAnswered) {
+                    btn.className += `bg-white border-slate-200 text-slate-700 hover:border-indigo-400 hover:bg-indigo-50/50`;
+                    btn.onclick = () => selectOption(idx);
+                } else {
+                    btn.disabled = true;
+                    if (idx === q.correctIndex) {
+                        btn.className += `bg-emerald-50 border-emerald-500 text-emerald-900 font-semibold ring-1 ring-emerald-500`;
+                    } else if (idx === userSelected) {
+                        btn.className += `bg-rose-50 border-rose-400 text-rose-900 ring-1 ring-rose-400`;
+                    } else {
+                        btn.className += `bg-slate-50 border-slate-200 text-slate-400 opacity-60`;
+                    }
+                }
+
+                btn.innerHTML = `
+                    <div class="flex items-center space-x-3">
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg text-xs font-bold ${
+                            isAnswered && idx === q.correctIndex ? 'bg-emerald-600 text-white' :
+                            isAnswered && idx === userSelected ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-600'
+                        }">${optionLabels[idx]}</span>
+                        <span>${optText}</span>
+                    </div>
+                `;
+                optionsContainer.appendChild(btn);
+            });
+
+            // Handle Solution Box display
+            const solutionBox = document.getElementById('solutionBox');
+            if (isAnswered) {
+                solutionBox.classList.remove('hidden');
+                const isCorrect = userSelected === q.correctIndex;
+                
+                const resultBadge = document.getElementById('resultBadge');
+                if (isCorrect) {
+                    resultBadge.className = 'text-xs font-bold px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800';
+                    resultBadge.innerText = 'Correct ✓';
+                } else {
+                    resultBadge.className = 'text-xs font-bold px-2.5 py-0.5 rounded-md bg-rose-100 text-rose-800';
+                    resultBadge.innerText = 'Incorrect ✗';
+                }
+
+                const solutionContent = document.getElementById('solutionContent');
+                solutionContent.innerHTML = q.solution.map(s => `<p class="leading-relaxed">• ${s}</p>`).join('');
+            } else {
+                solutionBox.classList.add('hidden');
+            }
+
+            // Navigation Buttons
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            const nextBtn = document.getElementById('nextBtn');
+            if (currentIndex === totalQ - 1) {
+                nextBtn.innerHTML = `<span>Finish Review</span>`;
+            } else {
+                nextBtn.innerHTML = `<span>Next Question</span> <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>`;
+            }
+
+            // Render Math
+            triggerMathJax();
+        }
+
+        // OPTION SELECTION LOGIC
+        function selectOption(index) {
+            const q = activeQuestions[currentIndex];
+            if (userAnswers.hasOwnProperty(q.id)) return;
+
+            userAnswers[q.id] = index;
+            totalAnswered = Object.keys(userAnswers).length;
+
+            if (index === q.correctIndex) {
+                totalCorrect++;
+            }
+
+            // Update stats
+            document.getElementById('scoreDisplay').innerText = `${totalCorrect} / ${totalAnswered}`;
+            document.getElementById('accuracyDisplay').innerText = `${Math.round((totalCorrect / totalAnswered) * 100)}%`;
+
+            renderQuestion();
+        }
+
+        // NEXT & PREVIOUS NAVIGATION
+        function nextQuestion() {
+            if (currentIndex < activeQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // SHUFFLE QUESTIONS
+        function shuffleActiveQuestions() {
+            for (let i = activeQuestions.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [activeQuestions[i], activeQuestions[j]] = [activeQuestions[j], activeQuestions[i]];
+            }
+            currentIndex = 0;
+            renderQuestion();
+            if (isMasterView) renderMasterSheet();
+        }
+
+        // TOGGLE MASTER SHEET VIEW
+        function toggleMasterView() {
+            isMasterView = !isMasterView;
+            const quizView = document.getElementById('quizView');
+            const masterView = document.getElementById('masterView');
+            const toggleBtn = document.getElementById('viewToggleBtn');
+
+            if (isMasterView) {
+                quizView.classList.add('hidden');
+                masterView.classList.remove('hidden');
+                toggleBtn.innerText = 'Back to Quiz';
+                renderMasterSheet();
+            } else {
+                masterView.classList.add('hidden');
+                quizView.classList.remove('hidden');
+                toggleBtn.innerText = 'Master Sheet';
+                renderQuestion();
+            }
+        }
+
+        // RENDER MASTER SHEET VIEW
+        function renderMasterSheet() {
+            const masterList = document.getElementById('masterList');
+            masterList.innerHTML = '';
+
+            const searchVal = document.getElementById('searchBox').value.toLowerCase();
+
+            activeQuestions.forEach((q, idx) => {
+                if (searchVal && !q.question.toLowerCase().includes(searchVal) && !q.category.toLowerCase().includes(searchVal)) {
+                    return;
+                }
+
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-xl p-5 card-shadow border border-slate-100 space-y-4';
+
+                const optionLabels = ['A', 'B', 'C', 'D'];
+                const optionsHTML = q.options.map((opt, oIdx) => `
+                    <div class="px-3 py-2 rounded-lg text-xs font-medium border ${
+                        oIdx === q.correctIndex ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-bold' : 'bg-slate-50 border-slate-200 text-slate-600'
+                    }">
+                        <span class="font-bold mr-1">${optionLabels[oIdx]}.</span> ${opt}
+                    </div>
+                `).join('');
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-100">${q.category}</span>
+                        <span class="text-xs font-bold text-slate-400">Question ${idx + 1} of ${activeQuestions.length}</span>
+                    </div>
+                    <div class="text-slate-800 font-medium text-base">${idx + 1}. ${q.question}</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2">${optionsHTML}</div>
+                    <details class="text-xs text-slate-600 bg-slate-50 p-3.5 rounded-lg border border-slate-200">
+                        <summary class="font-bold cursor-pointer text-indigo-600 hover:text-indigo-800">Show Step-by-Step Solution</summary>
+                        <div class="mt-2 space-y-1.5 pt-2 border-t border-slate-200">
+                            ${q.solution.map(s => `<p>• ${s}</p>`).join('')}
+                        </div>
+                    </details>
+                `;
+
+                masterList.appendChild(card);
+            });
+
+            triggerMathJax();
+        }
+
+        // FILTER MASTER SHEET
+        function filterMasterSheet() {
+            renderMasterSheet();
+        }
+    </script>
+</body>
+</html>

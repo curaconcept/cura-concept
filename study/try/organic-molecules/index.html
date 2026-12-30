@@ -1,0 +1,2888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miles's Unit 3 Biology Prep: Organic Molecules</title>
+  <script>window.tailwind={}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e293b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #475569;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+    /* 3-State Worksheet Checkbox Styles */
+    .check-box-btn {
+      width: 28px;
+      height: 28px;
+      border: 2px solid #94a3b8;
+      border-radius: 6px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+      cursor: pointer;
+      background: #1e293b;
+    }
+    .check-box-btn:hover {
+      border-color: #38bdf8;
+      transform: scale(1.06);
+    }
+    /* State 1: Half shaded (Almost can do it) */
+    .check-box-btn[data-state="1"] {
+      border-color: #f59e0b;
+      background: linear-gradient(135deg, #f59e0b 50%, #1e293b 50%);
+    }
+    /* State 2: Fully shaded (Got it without assistance!) */
+    .check-box-btn[data-state="2"] {
+      border-color: #10b981;
+      background: #10b981;
+    }
+    .check-box-btn[data-state="2"]::after {
+      content: "✓";
+      color: #064e3b;
+      font-weight: 900;
+      font-size: 16px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    /* Flashcard flip effect */
+    .perspective {
+      perspective: 1000px;
+    }
+    .flip-card-inner {
+      transition: transform 0.5s;
+      transform-style: preserve-3d;
+    }
+    .flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card-front, .flip-card-back {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+  </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.collapse {
+  visibility: collapse;
+}.absolute {
+  position: absolute;
+}.relative {
+  position: relative;
+}.sticky {
+  position: sticky;
+}.inset-0 {
+  inset: 0px;
+}.left-2\.5 {
+  left: 0.625rem;
+}.right-2 {
+  right: 0.5rem;
+}.top-0 {
+  top: 0px;
+}.top-1\.5 {
+  top: 0.375rem;
+}.z-40 {
+  z-index: 40;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}.mb-1 {
+  margin-bottom: 0.25rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.mb-3 {
+  margin-bottom: 0.75rem;
+}.mb-4 {
+  margin-bottom: 1rem;
+}.mb-5 {
+  margin-bottom: 1.25rem;
+}.ml-1 {
+  margin-left: 0.25rem;
+}.ml-auto {
+  margin-left: auto;
+}.mt-0\.5 {
+  margin-top: 0.125rem;
+}.mt-1 {
+  margin-top: 0.25rem;
+}.mt-10 {
+  margin-top: 2.5rem;
+}.mt-2 {
+  margin-top: 0.5rem;
+}.mt-3 {
+  margin-top: 0.75rem;
+}.block {
+  display: block;
+}.inline-block {
+  display: inline-block;
+}.flex {
+  display: flex;
+}.table {
+  display: table;
+}.grid {
+  display: grid;
+}.hidden {
+  display: none;
+}.h-3 {
+  height: 0.75rem;
+}.h-40 {
+  height: 10rem;
+}.h-auto {
+  height: auto;
+}.h-full {
+  height: 100%;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-3 {
+  width: 0.75rem;
+}.w-full {
+  width: 100%;
+}.min-w-\[160px\] {
+  min-width: 160px;
+}.max-w-7xl {
+  max-width: 80rem;
+}.flex-1 {
+  flex: 1 1 0%;
+}.flex-shrink {
+  flex-shrink: 1;
+}.shrink-0 {
+  flex-shrink: 0;
+}.border-collapse {
+  border-collapse: collapse;
+}.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.cursor-pointer {
+  cursor: pointer;
+}.select-none {
+  user-select: none;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-start {
+  align-items: flex-start;
+}.items-center {
+  align-items: center;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1 {
+  gap: 0.25rem;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-2\.5 {
+  gap: 0.625rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-3\.5 {
+  gap: 0.875rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-5 {
+  gap: 1.25rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.625rem * var(--tw-space-y-reverse));
+}.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
+}.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse));
+}.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}.divide-slate-700\/70 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgb(51 65 85 / 0.7);
+}.self-start {
+  align-self: flex-start;
+}.overflow-x-auto {
+  overflow-x: auto;
+}.whitespace-nowrap {
+  white-space: nowrap;
+}.rounded {
+  border-radius: 0.25rem;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-sm {
+  border-radius: 0.125rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.rounded-tl-lg {
+  border-top-left-radius: 0.5rem;
+}.rounded-tr-lg {
+  border-top-right-radius: 0.5rem;
+}.border {
+  border-width: 1px;
+}.border-2 {
+  border-width: 2px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-t {
+  border-top-width: 1px;
+}.border-amber-500\/30 {
+  border-color: rgb(245 158 11 / 0.3);
+}.border-amber-500\/40 {
+  border-color: rgb(245 158 11 / 0.4);
+}.border-amber-500\/50 {
+  border-color: rgb(245 158 11 / 0.5);
+}.border-emerald-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.border-emerald-500\/30 {
+  border-color: rgb(16 185 129 / 0.3);
+}.border-emerald-500\/40 {
+  border-color: rgb(16 185 129 / 0.4);
+}.border-indigo-500\/30 {
+  border-color: rgb(99 102 241 / 0.3);
+}.border-indigo-500\/40 {
+  border-color: rgb(99 102 241 / 0.4);
+}.border-purple-500\/20 {
+  border-color: rgb(168 85 247 / 0.2);
+}.border-purple-500\/40 {
+  border-color: rgb(168 85 247 / 0.4);
+}.border-purple-500\/60 {
+  border-color: rgb(168 85 247 / 0.6);
+}.border-rose-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(244 63 94 / var(--tw-border-opacity, 1));
+}.border-rose-500\/30 {
+  border-color: rgb(244 63 94 / 0.3);
+}.border-rose-500\/40 {
+  border-color: rgb(244 63 94 / 0.4);
+}.border-sky-500\/20 {
+  border-color: rgb(14 165 233 / 0.2);
+}.border-sky-500\/30 {
+  border-color: rgb(14 165 233 / 0.3);
+}.border-sky-500\/40 {
+  border-color: rgb(14 165 233 / 0.4);
+}.border-slate-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(148 163 184 / var(--tw-border-opacity, 1));
+}.border-slate-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1));
+}.border-slate-700\/80 {
+  border-color: rgb(51 65 85 / 0.8);
+}.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1));
+}.bg-amber-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(245 158 11 / var(--tw-bg-opacity, 1));
+}.bg-amber-500\/10 {
+  background-color: rgb(245 158 11 / 0.1);
+}.bg-amber-500\/15 {
+  background-color: rgb(245 158 11 / 0.15);
+}.bg-amber-500\/20 {
+  background-color: rgb(245 158 11 / 0.2);
+}.bg-emerald-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 185 129 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500\/10 {
+  background-color: rgb(16 185 129 / 0.1);
+}.bg-emerald-500\/15 {
+  background-color: rgb(16 185 129 / 0.15);
+}.bg-emerald-500\/20 {
+  background-color: rgb(16 185 129 / 0.2);
+}.bg-indigo-500\/10 {
+  background-color: rgb(99 102 241 / 0.1);
+}.bg-indigo-500\/15 {
+  background-color: rgb(99 102 241 / 0.15);
+}.bg-indigo-500\/20 {
+  background-color: rgb(99 102 241 / 0.2);
+}.bg-purple-500\/20 {
+  background-color: rgb(168 85 247 / 0.2);
+}.bg-rose-500\/10 {
+  background-color: rgb(244 63 94 / 0.1);
+}.bg-rose-500\/15 {
+  background-color: rgb(244 63 94 / 0.15);
+}.bg-rose-500\/20 {
+  background-color: rgb(244 63 94 / 0.2);
+}.bg-sky-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 165 233 / var(--tw-bg-opacity, 1));
+}.bg-sky-500\/10 {
+  background-color: rgb(14 165 233 / 0.1);
+}.bg-sky-500\/15 {
+  background-color: rgb(14 165 233 / 0.15);
+}.bg-sky-500\/20 {
+  background-color: rgb(14 165 233 / 0.2);
+}.bg-slate-700 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}.bg-slate-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}.bg-slate-800\/40 {
+  background-color: rgb(30 41 59 / 0.4);
+}.bg-slate-800\/70 {
+  background-color: rgb(30 41 59 / 0.7);
+}.bg-slate-800\/80 {
+  background-color: rgb(30 41 59 / 0.8);
+}.bg-slate-800\/90 {
+  background-color: rgb(30 41 59 / 0.9);
+}.bg-slate-800\/95 {
+  background-color: rgb(30 41 59 / 0.95);
+}.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}.bg-slate-900\/80 {
+  background-color: rgb(15 23 42 / 0.8);
+}.bg-slate-900\/90 {
+  background-color: rgb(15 23 42 / 0.9);
+}.bg-slate-900\/95 {
+  background-color: rgb(15 23 42 / 0.95);
+}.bg-slate-950 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 6 23 / var(--tw-bg-opacity, 1));
+}.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}.from-sky-400 {
+  --tw-gradient-from: #38bdf8 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(56 189 248 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-slate-800 {
+  --tw-gradient-from: #1e293b var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(30 41 59 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-slate-800\/90 {
+  --tw-gradient-from: rgb(30 41 59 / 0.9) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(30 41 59 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.via-emerald-400 {
+  --tw-gradient-to: rgb(52 211 153 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #34d399 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}.to-amber-300 {
+  --tw-gradient-to: #fcd34d var(--tw-gradient-to-position);
+}.to-slate-800\/60 {
+  --tw-gradient-to: rgb(30 41 59 / 0.6) var(--tw-gradient-to-position);
+}.to-slate-800\/90 {
+  --tw-gradient-to: rgb(30 41 59 / 0.9) var(--tw-gradient-to-position);
+}.bg-clip-text {
+  background-clip: text;
+}.p-2 {
+  padding: 0.5rem;
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3 {
+  padding: 0.75rem;
+}.p-3\.5 {
+  padding: 0.875rem;
+}.p-4 {
+  padding: 1rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}.pb-1 {
+  padding-bottom: 0.25rem;
+}.pb-3 {
+  padding-bottom: 0.75rem;
+}.pb-4 {
+  padding-bottom: 1rem;
+}.pl-8 {
+  padding-left: 2rem;
+}.pr-7 {
+  padding-right: 1.75rem;
+}.pt-1 {
+  padding-top: 0.25rem;
+}.pt-3 {
+  padding-top: 0.75rem;
+}.text-left {
+  text-align: left;
+}.text-center {
+  text-align: center;
+}.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}.text-\[10px\] {
+  font-size: 10px;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.leading-relaxed {
+  line-height: 1.625;
+}.leading-snug {
+  line-height: 1.375;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-amber-200 {
+  --tw-text-opacity: 1;
+  color: rgb(253 230 138 / var(--tw-text-opacity, 1));
+}.text-amber-300 {
+  --tw-text-opacity: 1;
+  color: rgb(252 211 77 / var(--tw-text-opacity, 1));
+}.text-amber-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 191 36 / var(--tw-text-opacity, 1));
+}.text-emerald-200 {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}.text-emerald-300 {
+  --tw-text-opacity: 1;
+  color: rgb(110 231 183 / var(--tw-text-opacity, 1));
+}.text-emerald-300\/90 {
+  color: rgb(110 231 183 / 0.9);
+}.text-emerald-400 {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}.text-indigo-300 {
+  --tw-text-opacity: 1;
+  color: rgb(165 180 252 / var(--tw-text-opacity, 1));
+}.text-indigo-400 {
+  --tw-text-opacity: 1;
+  color: rgb(129 140 248 / var(--tw-text-opacity, 1));
+}.text-lime-300 {
+  --tw-text-opacity: 1;
+  color: rgb(190 242 100 / var(--tw-text-opacity, 1));
+}.text-orange-300 {
+  --tw-text-opacity: 1;
+  color: rgb(253 186 116 / var(--tw-text-opacity, 1));
+}.text-purple-200 {
+  --tw-text-opacity: 1;
+  color: rgb(233 213 255 / var(--tw-text-opacity, 1));
+}.text-purple-300 {
+  --tw-text-opacity: 1;
+  color: rgb(216 180 254 / var(--tw-text-opacity, 1));
+}.text-purple-300\/80 {
+  color: rgb(216 180 254 / 0.8);
+}.text-purple-400 {
+  --tw-text-opacity: 1;
+  color: rgb(192 132 252 / var(--tw-text-opacity, 1));
+}.text-rose-200 {
+  --tw-text-opacity: 1;
+  color: rgb(254 205 211 / var(--tw-text-opacity, 1));
+}.text-rose-300 {
+  --tw-text-opacity: 1;
+  color: rgb(253 164 175 / var(--tw-text-opacity, 1));
+}.text-rose-300\/90 {
+  color: rgb(253 164 175 / 0.9);
+}.text-rose-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 113 133 / var(--tw-text-opacity, 1));
+}.text-sky-200 {
+  --tw-text-opacity: 1;
+  color: rgb(186 230 253 / var(--tw-text-opacity, 1));
+}.text-sky-300 {
+  --tw-text-opacity: 1;
+  color: rgb(125 211 252 / var(--tw-text-opacity, 1));
+}.text-sky-400 {
+  --tw-text-opacity: 1;
+  color: rgb(56 189 248 / var(--tw-text-opacity, 1));
+}.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1));
+}.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-950 {
+  --tw-text-opacity: 1;
+  color: rgb(2 6 23 / var(--tw-text-opacity, 1));
+}.text-transparent {
+  color: transparent;
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.underline {
+  text-decoration-line: underline;
+}.placeholder-slate-400::placeholder {
+  --tw-placeholder-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-placeholder-opacity, 1));
+}.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.ring {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.backdrop-blur-md {
+  --tw-backdrop-blur: blur(12px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.selection\:bg-sky-500 *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 165 233 / var(--tw-bg-opacity, 1));
+}.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.selection\:bg-sky-500::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 165 233 / var(--tw-bg-opacity, 1));
+}.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.hover\:border-purple-400:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(192 132 252 / var(--tw-border-opacity, 1));
+}.hover\:bg-purple-500\/30:hover {
+  background-color: rgb(168 85 247 / 0.3);
+}.hover\:bg-slate-600:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(71 85 105 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-700\/30:hover {
+  background-color: rgb(51 65 85 / 0.3);
+}.hover\:text-sky-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(125 211 252 / var(--tw-text-opacity, 1));
+}.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.focus\:border-sky-400:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(56 189 248 / var(--tw-border-opacity, 1));
+}.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}@media (min-width: 640px) {
+
+  .sm\:inline {
+    display: inline;
+  }
+
+  .sm\:w-52 {
+    width: 13rem;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .sm\:flex-row {
+    flex-direction: row;
+  }
+
+  .sm\:items-center {
+    align-items: center;
+  }
+
+  .sm\:gap-3 {
+    gap: 0.75rem;
+  }
+
+  .sm\:self-auto {
+    align-self: auto;
+  }
+
+  .sm\:p-5 {
+    padding: 1.25rem;
+  }
+
+  .sm\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}@media (min-width: 768px) {
+
+  .md\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}@media (min-width: 1024px) {
+
+  .lg\:col-span-6 {
+    grid-column: span 6 / span 6;
+  }
+
+  .lg\:w-5\/12 {
+    width: 41.666667%;
+  }
+
+  .lg\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .lg\:flex-row {
+    flex-direction: row;
+  }
+
+  .lg\:items-center {
+    align-items: center;
+  }
+
+  .lg\:justify-between {
+    justify-content: space-between;
+  }
+}</style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-sky-500 selection:text-white"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+  <!-- TOP STICKY HEADER & PROGRESS TRACKER -->
+  <header class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Title & Unit Essential Question -->
+        <div class="flex items-start sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl">🥨🧬🥩🧈</span>
+              <h1 class="text-lg sm:text-xl font-extrabold tracking-tight bg-gradient-to-r from-sky-400 via-emerald-400 to-amber-300 bg-clip-text text-transparent">
+                Miles's Unit 3 Bio Study Guide: Organic Molecules
+              </h1>
+            </div>
+            <p class="text-xs text-slate-400 mt-0.5">
+              Interactive walkthrough of every "I can..." bullet point + worksheet diagrams for tomorrow's test
+            </p>
+          </div>
+          <button id="toggleStandardsBtn" class="text-xs px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 transition shrink-0">
+            🎯 Essential Q & Standards
+          </button>
+        </div>
+
+        <!-- Worksheet Shading Tracker & Search -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <!-- Confidence Legend / Counter -->
+          <div class="flex items-center gap-2 bg-slate-800/90 border border-slate-700/80 px-3 py-1.5 rounded-xl text-xs">
+            <span class="text-slate-400 font-medium hidden sm:inline">Worksheet Box Tracker:</span>
+            <span class="flex items-center gap-1 text-emerald-400 font-semibold" title="Fully Shaded: Can do without assistance">
+              <span class="w-3 h-3 rounded-sm bg-emerald-500 inline-block"></span>
+              Got It: <strong id="countFull">0</strong>
+            </span>
+            <span class="text-slate-600">|</span>
+            <span class="flex items-center gap-1 text-amber-400 font-semibold" title="Half Shaded: Almost can do with some assistance">
+              <span class="w-3 h-3 rounded-sm inline-block" style="background: linear-gradient(135deg, #f59e0b 50%, #1e293b 50%); border: 1px solid #f59e0b;"></span>
+              Almost: <strong id="countHalf">0</strong>
+            </span>
+            <span class="text-slate-600">|</span>
+            <span class="flex items-center gap-1 text-slate-300 font-semibold" title="Empty: Still need to review">
+              <span class="w-3 h-3 rounded-sm border border-slate-400 inline-block"></span>
+              Left: <strong id="countEmpty">0</strong>
+            </span>
+            <button id="markAllBtn" class="ml-1 text-[11px] text-sky-400 hover:text-sky-300 underline" title="Reset all checkboxes">Reset</button>
+          </div>
+
+          <!-- Quick Search Input -->
+          <div class="relative flex-1 sm:w-52 min-w-[160px]">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search any topic (e.g. catalase, -ose)..."
+              class="w-full bg-slate-800 border border-slate-700 focus:border-sky-400 rounded-xl pl-8 pr-7 py-1.5 text-xs text-slate-100 placeholder-slate-400 focus:outline-none"
+            />
+            <span class="absolute left-2.5 top-1.5 text-slate-400 text-xs">🔍</span>
+            <button id="clearSearchBtn" class="hidden absolute right-2 top-1.5 text-slate-400 hover:text-white text-xs">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible Essential Question & NGSS Standards Drawer -->
+      <div id="standardsDrawer" class="mt-3 bg-gradient-to-r from-slate-800/90 to-slate-800/60 border border-sky-500/30 rounded-xl p-3 text-xs sm:text-sm">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="bg-slate-900/80 p-3 rounded-lg border border-amber-500/30">
+            <div class="text-amber-400 font-bold text-xs uppercase tracking-wider mb-1">⭐ Unit Essential Question</div>
+            <div class="font-semibold text-white mb-1">"Why is the element carbon the building block (essential) of life?"</div>
+            <p class="text-slate-300 text-xs leading-relaxed">
+              Carbon has <strong class="text-amber-300">4 valence electrons</strong>, so it can form <strong class="text-amber-300">4 strong covalent bonds</strong> (single, double, or triple) with other carbon atoms or elements like H, O, N, and P—creating long straight chains, branched chains, and rings!
+            </p>
+          </div>
+          <div class="bg-slate-900/80 p-3 rounded-lg border border-sky-500/20">
+            <div class="text-sky-400 font-bold text-xs uppercase tracking-wider mb-1">📜 Standard HS-LS1-6</div>
+            <p class="text-slate-300 text-xs leading-relaxed">
+              <strong>How sugar builds other molecules:</strong> Carbon, Hydrogen, and Oxygen (<span class="text-emerald-300 font-semibold">C, H, O</span>) from sugar molecules rearrange and combine with other elements (like Nitrogen &amp; Phosphorus) to form <strong class="text-white">amino acids, nucleic acids, lipids</strong>, and other large carbon-based molecules.
+            </p>
+          </div>
+          <div class="bg-slate-900/80 p-3 rounded-lg border border-purple-500/20">
+            <div class="text-purple-400 font-bold text-xs uppercase tracking-wider mb-1">🧬 Standard HS-LS1-1</div>
+            <p class="text-slate-300 text-xs leading-relaxed">
+              <strong>DNA → Protein → Function:</strong> The sequence of nucleotides in <strong class="text-white">DNA (genes)</strong> determines the sequence of amino acids in a <strong class="text-white">protein</strong>, which determines the protein's <strong class="text-purple-300">3D shape (structure)</strong> so it can carry out essential life functions!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto pt-3 pb-1 no-scrollbar" id="navTabs">
+        <button data-tab="general" class="tab-btn active-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-sky-500 text-slate-950 shadow-md">
+          <span>🧪</span> 1. General Organic
+        </button>
+        <button data-tab="carbs" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700">
+          <span>🥨</span> 2. Carbohydrates
+        </button>
+        <button data-tab="lipids" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700">
+          <span>🧈</span> 3. Lipids + Diagram
+        </button>
+        <button data-tab="nucleic" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700">
+          <span>🧬</span> 4. Nucleic Acids + Diagram
+        </button>
+        <button data-tab="proteins" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700">
+          <span>🥩</span> 5. Proteins, Enzymes & Liver Lab
+        </button>
+        <button data-tab="vocab" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700">
+          <span>📇</span> 6. Vocab (16) & Practice Quiz
+        </button>
+        <button data-tab="all" class="tab-btn px-3 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition bg-slate-800/70 text-slate-400 hover:bg-slate-700 ml-auto">
+          📑 View All At Once
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-7xl mx-auto w-full px-4 py-6 flex-1 space-y-8">
+
+    <!-- Quick Tip Bar for Checkbox Shading -->
+    <div class="bg-slate-800/70 border border-slate-700/80 rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+      <div class="flex items-center gap-2">
+        <span class="bg-sky-500/20 text-sky-300 border border-sky-500/30 px-2 py-0.5 rounded-md font-semibold">How to use</span>
+        <span>Click the square box next to any <strong>"I can..."</strong> target to shade it just like your worksheet: <strong>1 click = Half Shade (Almost)</strong>, <strong>2 clicks = Full Shade (Got It!)</strong>.</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="filterUncheckedBtn" class="px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-200 font-medium transition">
+          👁️ Show Only Unfinished Targets
+        </button>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         SECTION 1: GENERAL ORGANIC MOLECULES
+         ========================================== -->
+    <section id="sec-general" class="study-section space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Section 1 • Page 1</span>
+          <h2 class="text-2xl font-extrabold text-white">General Organic Molecules</h2>
+        </div>
+        <span class="text-xs bg-sky-500/10 text-sky-300 border border-sky-500/30 px-3 py-1 rounded-full font-semibold">11 "I Can" Targets</span>
+      </div>
+
+      <!-- Big 4 Macromolecules Master Cheat-Sheet Table (Covers 4 "I can" statements at a glance!) -->
+      <div class="bg-slate-800/90 border border-sky-500/30 rounded-2xl p-4 sm:p-5 shadow-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <h3 class="text-base sm:text-lg font-bold text-sky-300 flex items-center gap-2">
+            <span>⚡</span> Master Cheat-Sheet: The 4 Categories of Organic Molecules
+          </h3>
+          <span class="text-xs text-slate-400">Memorize <strong class="text-amber-300">CHO, CHO, CHON, CHONP</strong>!</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-900/90 text-slate-300 border-b border-slate-700">
+                <th class="p-3 rounded-tl-lg">Category</th>
+                <th class="p-3">Elements</th>
+                <th class="p-3">Monomer (Building Block)</th>
+                <th class="p-3">Polymer (Large Molecule)</th>
+                <th class="p-3 rounded-tr-lg">General Shape</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-700/70">
+              <tr class="hover:bg-slate-700/30">
+                <td class="p-3 font-bold text-amber-400">🥨 1. Carbohydrates</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">C, H, O</span> (1:2:1 ratio)</td>
+                <td class="p-3"><strong>Monosaccharide</strong> (e.g., Glucose)</td>
+                <td class="p-3"><strong>Polysaccharide</strong> (Starch, Glycogen, Cellulose, Chitin)</td>
+                <td class="p-3 text-slate-300"><strong>Hexagon / Pentagon Ring</strong> (or chain of rings)</td>
+              </tr>
+              <tr class="hover:bg-slate-700/30">
+                <td class="p-3 font-bold text-emerald-400">🧈 2. Lipids (Fats/Oils)</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">C, H, O</span> (lots of C-H, very little O)</td>
+                <td class="p-3"><strong>1 Glycerol + Fatty Acids</strong> (2 building blocks)</td>
+                <td class="p-3"><strong>Triglyceride, Phospholipid, Cholesterol</strong></td>
+                <td class="p-3 text-slate-300"><strong>"E" Shape</strong> (Glycerol backbone + 3 long hydrocarbon tails)</td>
+              </tr>
+              <tr class="hover:bg-slate-700/30">
+                <td class="p-3 font-bold text-indigo-400">🧬 3. Nucleic Acids</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-bold">C, H, O, N, P</span></td>
+                <td class="p-3"><strong>Nucleotide</strong> (Phosphate + Sugar + Base)</td>
+                <td class="p-3"><strong>DNA &amp; RNA</strong> (Polynucleotide)</td>
+                <td class="p-3 text-slate-300"><strong>Double Helix</strong> (DNA) or Single Strand (RNA)</td>
+              </tr>
+              <tr class="hover:bg-slate-700/30">
+                <td class="p-3 font-bold text-rose-400">🥩 4. Proteins</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 font-bold">C, H, O, N</span> (sometimes S)</td>
+                <td class="p-3"><strong>Amino Acid</strong> (20 different kinds)</td>
+                <td class="p-3"><strong>Polypeptide / Protein</strong> (includes Enzymes)</td>
+                <td class="p-3 text-slate-300"><strong>Complex 3D Folded Globule</strong> / Coiled Chain</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Bullet Cards Grid for General Organic -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Target 1.1 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-1" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain what it means when a molecule is classified as ORGANIC.</h4>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              An <strong class="text-sky-300">organic molecule</strong> must contain <strong class="text-amber-300">Carbon (C) bonded to Hydrogen (H)</strong> (and usually Oxygen, Nitrogen, or Phosphorus).
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1 text-xs">
+              <span class="bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded">✅ Organic: Glucose (C₆H₁₂O₆), Methane (CH₄), DNA</span>
+              <span class="bg-rose-500/15 text-rose-300 border border-rose-500/30 px-2 py-0.5 rounded">❌ Inorganic: Water (H₂O - no C), Carbon Dioxide (CO₂ - no H)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Target 1.2 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-2" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Recall all 4 categories of organic molecules.</h4>
+            <div class="grid grid-cols-2 gap-2 pt-1 text-xs sm:text-sm font-bold">
+              <div class="bg-amber-500/15 border border-amber-500/30 text-amber-300 p-2 rounded-lg">1. Carbohydrates</div>
+              <div class="bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 p-2 rounded-lg">2. Lipids</div>
+              <div class="bg-indigo-500/15 border border-indigo-500/30 text-indigo-300 p-2 rounded-lg">3. Nucleic Acids</div>
+              <div class="bg-rose-500/15 border border-rose-500/30 text-rose-300 p-2 rounded-lg">4. Proteins</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Target 1.3 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-3" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Recall all 4 organic polymers and their corresponding monomers.</h4>
+            <ul class="text-xs sm:text-sm text-slate-300 space-y-1">
+              <li>• <strong class="text-amber-300">Carbs:</strong> Monomer = <strong>Monosaccharide</strong> → Polymer = <strong>Polysaccharide</strong></li>
+              <li>• <strong class="text-emerald-300">Lipids:</strong> Monomers = <strong>Glycerol + Fatty Acids</strong> → Large Lipid = <strong>Triglyceride / Phospholipid</strong></li>
+              <li>• <strong class="text-indigo-300">Nucleic Acids:</strong> Monomer = <strong>Nucleotide</strong> → Polymer = <strong>DNA / RNA</strong></li>
+              <li>• <strong class="text-rose-300">Proteins:</strong> Monomer = <strong>Amino Acid</strong> → Polymer = <strong>Polypeptide / Protein</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Target 1.4 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-4" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Identify/describe the general shapes of all 4 organic molecules.</h4>
+            <ul class="text-xs sm:text-sm text-slate-300 space-y-1">
+              <li>• <strong class="text-amber-300">Carbs:</strong> 6-sided (hexagon) or 5-sided (pentagon) <strong>rings</strong> or chains of rings.</li>
+              <li>• <strong class="text-emerald-300">Lipids:</strong> Letter <strong>"E" shape</strong> (1 vertical glycerol + 3 horizontal fatty acid tails).</li>
+              <li>• <strong class="text-indigo-300">Nucleic Acids:</strong> 3-part monomer (Circle P + Pentagon S + Base); twisted <strong>double helix</strong> (DNA).</li>
+              <li>• <strong class="text-rose-300">Proteins:</strong> Complex, twisted <strong>3D folded globule</strong> (folded chains of amino acids).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Target 1.5 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-5" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Recall what elements make up the 4 different organic molecules.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">Use the memory trick <strong class="text-sky-300">"CHO, CHO, CHON, CHONP"</strong>:</p>
+            <div class="grid grid-cols-2 gap-2 text-xs pt-1">
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-amber-300">Carbs:</strong> C, H, O (1:2:1 ratio)</div>
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-emerald-300">Lipids:</strong> C, H, O (very little O)</div>
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-rose-300">Proteins:</strong> C, H, O, <strong>N</strong> (+ S)</div>
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-indigo-300">Nucleic Acids:</strong> C, H, O, <strong>N, P</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Target 1.6 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-6" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain why carbon is the building block of life (and its unique bonding properties).</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Carbon has <strong class="text-sky-300">4 valence electrons</strong>, allowing it to form up to <strong class="text-amber-300">4 stable covalent bonds</strong> with other carbon atoms or other elements. It can form <strong>single, double, or triple bonds</strong> and build huge <strong>straight chains, branched chains, and rings</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Target 1.7: Carbon Atom Math & Diagram (Full Width on MD) -->
+        <div class="ican-card md:col-span-2 bg-gradient-to-r from-slate-800 to-slate-800/90 border border-sky-500/40 rounded-xl p-4 flex flex-col sm:flex-row gap-4 items-center">
+          <div class="flex gap-3.5 items-start flex-1">
+            <button class="check-box-btn mt-0.5" data-id="gen-7" data-state="0" title="Click to shade box"></button>
+            <div class="space-y-2 flex-1">
+              <h4 class="font-bold text-white text-sm sm:text-base">
+                Carbon has an atomic number of 6 and an atomic mass of 12.
+              </h4>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-700 text-center">
+                  <div class="text-slate-400">Protons (+)</div>
+                  <div class="text-lg font-extrabold text-sky-400">6</div>
+                  <div class="text-[10px] text-slate-400">= Atomic Number</div>
+                </div>
+                <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-700 text-center">
+                  <div class="text-slate-400">Electrons (-)</div>
+                  <div class="text-lg font-extrabold text-emerald-400">6</div>
+                  <div class="text-[10px] text-slate-400">2 inner, 4 outer</div>
+                </div>
+                <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-700 text-center">
+                  <div class="text-slate-400">Neutrons (0)</div>
+                  <div class="text-lg font-extrabold text-purple-400">6</div>
+                  <div class="text-[10px] text-slate-400">Mass (12) - 6 = 6</div>
+                </div>
+                <div class="bg-slate-900 p-2.5 rounded-lg border border-amber-500/50 text-center">
+                  <div class="text-amber-300 font-semibold">Valence Electrons</div>
+                  <div class="text-lg font-extrabold text-amber-400">4</div>
+                  <div class="text-[10px] text-amber-200">In outer ring!</div>
+                </div>
+              </div>
+              <div class="bg-sky-500/15 border border-sky-500/30 rounded-lg p-2.5 text-xs sm:text-sm text-sky-200">
+                <strong>Q: How many times will C bond to become stable?</strong> → <strong class="text-amber-300 underline">4 times!</strong> (Its outer shell holds 8 electrons; since it has 4 valence electrons, it shares 4 more via covalent bonds to reach 8).
+              </div>
+            </div>
+          </div>
+          <!-- Mini Bohr Model SVG -->
+          <div class="bg-slate-900 p-3 rounded-xl border border-slate-700 shrink-0 flex flex-col items-center">
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <!-- Outer shell (4 valence) -->
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <!-- Inner shell (2 electrons) -->
+              <circle cx="60" cy="60" r="28" fill="none" stroke="#475569" stroke-width="1.5"/>
+              <!-- Nucleus -->
+              <circle cx="60" cy="60" r="16" fill="#0284c7"/>
+              <text x="60" y="58" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">6p⁺</text>
+              <text x="60" y="68" text-anchor="middle" fill="#e2e8f0" font-size="9" font-weight="bold">6n⁰</text>
+              <!-- 2 Inner Electrons -->
+              <circle cx="60" cy="32" r="4" fill="#38bdf8"/>
+              <circle cx="60" cy="88" r="4" fill="#38bdf8"/>
+              <!-- 4 Outer Valence Electrons -->
+              <circle cx="60" cy="10" r="5" fill="#fbbf24"/>
+              <circle cx="110" cy="60" r="5" fill="#fbbf24"/>
+              <circle cx="60" cy="110" r="5" fill="#fbbf24"/>
+              <circle cx="10" cy="60" r="5" fill="#fbbf24"/>
+            </svg>
+            <span class="text-[11px] text-amber-300 font-semibold mt-1">4 Yellow Valence e⁻ = 4 Bonds</span>
+          </div>
+        </div>
+
+        <!-- Target 1.8 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-8" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the importance of the bonds in molecules (breaking and forming).</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Chemical bonds (covalent bonds) <strong class="text-amber-300">store chemical energy</strong>!
+            </p>
+            <ul class="text-xs text-slate-300 space-y-1">
+              <li>• <strong class="text-rose-300">Breaking bonds:</strong> Releases stored energy (used to make <strong>ATP</strong> during cellular respiration) and breaks food into monomers.</li>
+              <li>• <strong class="text-emerald-300">Forming bonds:</strong> Stores energy and builds new body molecules for growth and repair.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Target 1.9 & 1.10 & 1.11 Combined Interactive Reaction Visualizer -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-9" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the process &amp; importance of dehydration synthesis.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong class="text-emerald-300">Dehydration Synthesis:</strong> <strong class="text-white">Builds</strong> a larger polymer by bonding smaller monomers together while <strong class="text-sky-300">REMOVING a water (H₂O) molecule</strong> ("dehydrate" = lose water, "synthesis" = put together).
+            </p>
+            <p class="text-xs text-emerald-300/90"><strong>Importance:</strong> How cells build proteins, DNA, complex carbs, and lipids for growth &amp; energy storage.</p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-10" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the process &amp; importance of hydrolysis.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong class="text-rose-300">Hydrolysis:</strong> <strong class="text-white">Breaks down</strong> a large polymer into smaller monomers by <strong class="text-sky-300">ADDING a water (H₂O) molecule</strong> ("hydro" = water, "lysis" = split/break).
+            </p>
+            <p class="text-xs text-rose-300/90"><strong>Importance:</strong> How your digestive system breaks down food into monomers small enough for cells to absorb!</p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="gen-11" data-state="0" title="Click to shade box"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Compare and contrast dehydration synthesis and hydrolysis &amp; explain the importance of WATER.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              They are <strong class="text-amber-300">exact opposite reactions</strong>! Both involve monomers, polymers, and <strong class="text-sky-300">WATER (H₂O)</strong>:
+            </p>
+            <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-700 text-xs space-y-1.5 mt-1">
+              <div class="text-emerald-300">🔨 <strong>Dehydration Synthesis:</strong> Monomer + Monomer → Polymer + <strong>H₂O (Water is REMOVED / produced)</strong></div>
+              <div class="text-rose-300">✂️ <strong>Hydrolysis:</strong> Polymer + <strong>H₂O (Water is ADDED / used)</strong> → Monomer + Monomer</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2: CARBOHYDRATES
+         ========================================== -->
+    <section id="sec-carbs" class="study-section hidden space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Section 2 • Page 1</span>
+          <h2 class="text-2xl font-extrabold text-white">Carbohydrates 🥨</h2>
+        </div>
+        <span class="text-xs bg-amber-500/10 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full font-semibold">9 "I Can" Targets</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Carb 1 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-1" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the importance and functions of carbohydrates.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              1. <strong class="text-amber-300">Quick / Short-Term Energy:</strong> Cells break down glucose first to make rapid <strong>ATP</strong> energy.<br/>
+              2. <strong class="text-amber-300">Structural Support:</strong> Forms tough cell walls in plants (cellulose) and fungi/insect shells (chitin).
+            </p>
+          </div>
+        </div>
+
+        <!-- Carb 2 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-2" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name the monomer and polymer of carbohydrates.</h4>
+            <div class="grid grid-cols-2 gap-2 pt-1 text-xs sm:text-sm">
+              <div class="bg-slate-900 p-2.5 rounded-lg border border-amber-500/30">
+                <div class="text-slate-400 text-xs">Monomer (1 sugar ring)</div>
+                <div class="font-bold text-amber-300">Monosaccharide</div>
+                <div class="text-[11px] text-slate-400">Ex: Glucose, Fructose</div>
+              </div>
+              <div class="bg-slate-900 p-2.5 rounded-lg border border-amber-500/30">
+                <div class="text-slate-400 text-xs">Polymer (Many rings)</div>
+                <div class="font-bold text-amber-300">Polysaccharide</div>
+                <div class="text-[11px] text-slate-400">Ex: Starch, Glycogen, Cellulose</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carb 3 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-3" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Identify sugars as having the suffix <span class="text-amber-400">-ose</span>.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              If a molecule ends in <strong class="text-amber-300">-ose</strong>, it is a <strong class="text-white">sugar (carbohydrate)</strong>!
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1 text-xs">
+              <span class="bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded">Gluc<strong>ose</strong></span>
+              <span class="bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded">Fruct<strong>ose</strong></span>
+              <span class="bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded">Sucr<strong>ose</strong></span>
+              <span class="bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded">Lact<strong>ose</strong></span>
+              <span class="bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded">Cellul<strong>ose</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carb 4 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-4" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">List the elements from which carbohydrates are made (calculate the ratio).</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              Made of <strong class="text-amber-300">Carbon (C), Hydrogen (H), and Oxygen (O)</strong> Always in a <strong class="text-sky-300">1 : 2 : 1 ratio</strong> (twice as many H's as C's and O's).
+            </p>
+            <div class="bg-slate-900 p-2 rounded border border-slate-700 text-xs text-slate-300">
+              Example: Glucose is <strong>C₆H₁₂O₆</strong> → divide by 6 = <strong>1 C : 2 H : 1 O</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- Carb 5: The 4 Polysaccharides (Full Width) -->
+        <div class="ican-card md:col-span-2 bg-slate-800/80 border border-amber-500/40 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-5" data-state="0"></button>
+          <div class="space-y-2.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Describe the purposes and locations of chitin, starch, cellulose, and glycogen.</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+              <div class="bg-slate-900 p-3 rounded-lg border border-amber-500/30">
+                <div class="font-extrabold text-amber-300 text-sm mb-1">🥔 Starch</div>
+                <div class="text-emerald-300 font-semibold">Purpose: Energy Storage</div>
+                <div class="text-slate-300 mt-1"><strong>Location:</strong> <strong>Plants</strong> (potatoes, corn, grains).</div>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-amber-500/30">
+                <div class="font-extrabold text-amber-300 text-sm mb-1">🏃‍♂️ Glycogen</div>
+                <div class="text-emerald-300 font-semibold">Purpose: Energy Storage</div>
+                <div class="text-slate-300 mt-1"><strong>Location:</strong> <strong>Animals</strong> (stored in your <strong>liver &amp; muscles</strong>).</div>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-sky-500/30">
+                <div class="font-extrabold text-sky-300 text-sm mb-1">🌿 Cellulose</div>
+                <div class="text-purple-300 font-semibold">Purpose: Structure / Support</div>
+                <div class="text-slate-300 mt-1"><strong>Location:</strong> <strong>Plant cell walls</strong> (wood, celery, fiber).</div>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-sky-500/30">
+                <div class="font-extrabold text-sky-300 text-sm mb-1">🪲 Chitin</div>
+                <div class="text-purple-300 font-semibold">Purpose: Structure / Support</div>
+                <div class="text-slate-300 mt-1"><strong>Location:</strong> <strong>Fungi cell walls</strong> (mushrooms) &amp; <strong>insect/crab exoskeletons</strong>.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carb 6 & 7: Photosynthesis vs Cellular Respiration -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-6" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and identify the process that creates glucose + O₂.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-emerald-400">☀️ Photosynthesis</strong> (in plant chloroplasts): Uses sunlight, CO₂, and H₂O to <strong>build Glucose (C₆H₁₂O₆) + Oxygen (O₂)</strong>.
+            </p>
+            <div class="bg-slate-900 px-2.5 py-1.5 rounded text-xs font-mono text-emerald-300">
+              6CO₂ + 6H₂O + Light → C₆H₁₂O₆ + 6O₂
+            </div>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-7" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and identify the process that breaks down glucose into CO₂, H₂O, + ATP.</h4>
+            <div class="space-y-1.5">
+              <p class="text-xs sm:text-sm text-slate-300">
+                <strong class="text-rose-400">⚡ Cellular Respiration</strong> (in mitochondria): Breaks down <strong>Glucose + O₂</strong> to release <strong>ATP energy, CO₂, and H₂O</strong>.
+              </p>
+              <div class="bg-slate-900 px-2.5 py-1.5 rounded text-xs font-mono text-rose-300">
+                C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP
+              </div>
+              <div class="bg-sky-500/15 border border-sky-500/30 p-2 rounded text-xs text-sky-200">
+                <strong>Connection between the two:</strong> They are <strong>opposite / complementary cycles</strong>! The products of photosynthesis (Glucose + O₂) are the exact reactants for cellular respiration, and vice versa.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carb 8 & 9 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-8" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that bonds monosaccharides into polysaccharides.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-emerald-300">Dehydration Synthesis:</strong> Removes a water (H₂O) molecule to chemically bond simple sugars (monosaccharides) into a complex carbohydrate (polysaccharide like starch or glycogen).
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="carb-9" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that breaks a polysaccharide into monosaccharides.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-rose-300">Hydrolysis:</strong> Adds a water (H₂O) molecule to split a polysaccharide back into individual monosaccharides (like digesting starch into glucose).
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: LIPIDS + WORKSHEET DIAGRAM
+         ========================================== -->
+    <section id="sec-lipids" class="study-section hidden space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Section 3 • Page 1</span>
+          <h2 class="text-2xl font-extrabold text-white">Lipids &amp; Fatty Acid Diagram Lab 🧈</h2>
+        </div>
+        <span class="text-xs bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full font-semibold">11 "I Can" Targets</span>
+      </div>
+
+      <!-- WORKSHEET PICTURE WALKTHROUGH: Saturated vs Unsaturated Fatty Acids -->
+      <div class="bg-slate-800/95 border-2 border-emerald-500/40 rounded-2xl p-4 sm:p-5 shadow-xl">
+        <div class="flex flex-col lg:flex-row gap-6 items-center">
+          <!-- Recreated Worksheet Diagram (Shows both Horizontal Top/Bottom and Worksheet Vertical Rotated View) -->
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-700 w-full lg:w-5/12 shrink-0">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider">📸 Worksheet Diagram Breakdown</span>
+              <span class="text-[11px] text-slate-400">Look for the C=C double bond kink!</span>
+            </div>
+            <!-- SVG Showing the two fatty acids clearly labeled -->
+            <svg viewBox="0 0 380 230" class="w-full h-auto bg-slate-900 rounded-lg border border-slate-800 p-2">
+              <!-- Straight Chain (Saturated - Right on rotated page / Top in standard view) -->
+              <g transform="translate(15, 20)">
+                <rect x="0" y="0" width="350" height="85" rx="8" fill="#064e3b" fill-opacity="0.3" stroke="#10b981" stroke-width="1.5"/>
+                <text x="10" y="18" fill="#34d399" font-size="11" font-weight="bold">STRAIGHT CHAIN (Right side on worksheet / Saturated)</text>
+                <text x="10" y="34" fill="#a7f3d0" font-size="10">All SINGLE C–C bonds • Packed full of H • SOLID at room temp (Animal fat/Butter)</text>
+                <!-- Chemical formula representation -->
+                <text x="12" y="62" fill="#ffffff" font-family="monospace" font-size="12" font-weight="bold">
+                  HO–C(=O)–C–C–C–C–C–C–C–C–C–H
+                </text>
+                <text x="85" y="76" fill="#6ee7b7" font-size="10">↑ Every Carbon has single bonds (Straight line)</text>
+              </g>
+
+              <!-- Bent/Kinked Chain (Unsaturated - Left on rotated page / Bottom) -->
+              <g transform="translate(15, 120)">
+                <rect x="0" y="0" width="350" height="92" rx="8" fill="#78350f" fill-opacity="0.3" stroke="#f59e0b" stroke-width="1.5"/>
+                <text x="10" y="18" fill="#fbbf24" font-size="11" font-weight="bold">BENT / KINKED CHAIN (Left side on worksheet / Unsaturated)</text>
+                <text x="10" y="34" fill="#fde68a" font-size="10">Has a C=C DOUBLE BOND • Causes a bend • LIQUID at room temp (Plant oil)</text>
+                <!-- Chemical formula with kink -->
+                <text x="12" y="60" fill="#ffffff" font-family="monospace" font-size="12" font-weight="bold">
+                  HO–C(=O)–C–C–C–C–C=C
+                </text>
+                <!-- Kinked tail going down-right -->
+                <text x="172" y="73" fill="#fbbf24" font-family="monospace" font-size="12" font-weight="bold" transform="rotate(18, 172, 70)">
+                  –C–C–C–H
+                </text>
+                <circle cx="158" cy="56" r="14" fill="none" stroke="#f43f5e" stroke-width="2"/>
+                <text x="235" y="62" fill="#fda4af" font-size="10" font-weight="bold">← C=C Double Bond Kink!</text>
+              </g>
+            </svg>
+            <p class="text-[11px] text-slate-400 mt-2 leading-snug">
+              *Note on your worksheet picture: The image on your page was rotated 90° sideways! Always look at the <strong>shape of the chain</strong>: <strong>Straight (all C-C) = Saturated</strong>; <strong>Bent with C=C = Unsaturated</strong>.
+            </p>
+          </div>
+
+          <!-- Direct Answers to the 4 Worksheet Arrow Prompts -->
+          <div class="flex-1 space-y-3 w-full">
+            <div class="ican-card bg-slate-900/90 border border-slate-700 rounded-xl p-3.5 flex gap-3 items-start">
+              <button class="check-box-btn mt-0.5" data-id="lip-pic-1" data-state="0"></button>
+              <div class="text-xs sm:text-sm space-y-1">
+                <h4 class="font-bold text-white">Compare and contrast saturated fatty acids vs. unsaturated fatty acids.</h4>
+                <p class="text-slate-300">
+                  • <strong class="text-emerald-300">Saturated:</strong> Only <strong>single C–C bonds</strong>, straight chain, maximum Hydrogens, <strong>solid at room temp</strong>, comes from <strong>animals</strong> (butter, lard, bacon grease).<br/>
+                  • <strong class="text-amber-300">Unsaturated:</strong> At least one <strong>C=C double bond</strong> creating a <strong>bend/kink</strong>, fewer Hydrogens, <strong>liquid at room temp</strong>, comes from <strong>plants</strong> (olive oil, peanut oil, avocados).
+                </p>
+              </div>
+            </div>
+
+            <!-- The 3 Arrow Questions from the Worksheet -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="ican-card bg-slate-900 border border-emerald-500/40 rounded-xl p-3 flex flex-col justify-between">
+                <div class="flex items-start gap-2">
+                  <button class="check-box-btn" data-id="lip-pic-2" data-state="0"></button>
+                  <h5 class="text-xs font-bold text-white">← Which picture is a saturated fatty acid?</h5>
+                </div>
+                <div class="mt-2 bg-emerald-500/15 text-emerald-300 p-2 rounded-lg text-xs font-semibold">
+                  ✅ The STRAIGHT chain with all single C–C bonds (Right chain / Top if rotated clockwise).
+                </div>
+              </div>
+
+              <div class="ican-card bg-slate-900 border border-amber-500/40 rounded-xl p-3 flex flex-col justify-between">
+                <div class="flex items-start gap-2">
+                  <button class="check-box-btn" data-id="lip-pic-3" data-state="0"></button>
+                  <h5 class="text-xs font-bold text-white">← Which picture is probably from a plant?</h5>
+                </div>
+                <div class="mt-2 bg-amber-500/15 text-amber-300 p-2 rounded-lg text-xs font-semibold">
+                  ✅ The BENT/KINKED chain with the C=C double bond (Unsaturated = Plant Oils).
+                </div>
+              </div>
+
+              <div class="ican-card bg-slate-900 border border-amber-500/40 rounded-xl p-3 flex flex-col justify-between">
+                <div class="flex items-start gap-2">
+                  <button class="check-box-btn" data-id="lip-pic-4" data-state="0"></button>
+                  <h5 class="text-xs font-bold text-white">← Which picture is liquid at room temperature?</h5>
+                </div>
+                <div class="mt-2 bg-amber-500/15 text-amber-300 p-2 rounded-lg text-xs font-semibold">
+                  ✅ The BENT/KINKED chain (Unsaturated — the kink stops them from packing tightly, so it stays liquid oil!).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Remaining Lipid Targets -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Lipid 1 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-1" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name the type of molecule that lipids are.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              Lipids are <strong class="text-emerald-300">nonpolar, hydrophobic organic molecules</strong> (fats, oils, waxes, phospholipids, and steroids/cholesterol) that <strong class="text-white">do not dissolve in water</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Lipid 2 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-2" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and identify the two monomers that make up a lipid.</h4>
+            <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
+              <div class="bg-slate-900 p-2.5 rounded-lg border border-emerald-500/30">
+                <div class="font-bold text-emerald-300">1. Glycerol</div>
+                <div class="text-slate-400">Forms the 3-carbon "backbone"</div>
+              </div>
+              <div class="bg-slate-900 p-2.5 rounded-lg border border-emerald-500/30">
+                <div class="font-bold text-emerald-300">2. Fatty Acids</div>
+                <div class="text-slate-400">Long hydrocarbon (C-H) tails (usually 3 tails)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lipid 3: Triglycerides, Phospholipids, Cholesterol (Full Width) -->
+        <div class="ican-card md:col-span-2 bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-3" data-state="0"></button>
+          <div class="space-y-2 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Describe the function of triglycerides, phospholipids, and cholesterol &amp; compare and contrast their details/characteristics.</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div class="bg-slate-900 p-3 rounded-lg border border-emerald-500/30">
+                <div class="font-bold text-emerald-300 text-sm mb-1">🧈 Triglycerides</div>
+                <p class="text-slate-300"><strong>Structure:</strong> 1 Glycerol + <strong>3 fatty acid tails</strong> ("E" shape).<br/><strong>Function:</strong> <strong>Long-term energy storage</strong>, body insulation (warmth), and cushioning organs.</p>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-sky-500/30">
+                <div class="font-bold text-sky-300 text-sm mb-1">🫧 Phospholipids</div>
+                <p class="text-slate-300"><strong>Structure:</strong> 1 Polar <strong>Phosphate Head</strong> (hydrophilic) + <strong>2 nonpolar fatty acid tails</strong> (hydrophobic).<br/><strong>Function:</strong> Forms the <strong>Cell Membrane</strong> (lipid bilayer).</p>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-amber-500/30">
+                <div class="font-bold text-amber-300 text-sm mb-1">🛡️ Cholesterol</div>
+                <p class="text-slate-300"><strong>Structure:</strong> 4 fused carbon rings (steroid lipid).<br/><strong>Function:</strong> Keeps the <strong>cell membrane fluid/stable</strong> and is used to make <strong>steroid hormones</strong> (testosterone, estrogen).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lipid 4: Polar vs Nonpolar / Hydrophilic vs Hydrophobic -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-4" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the terms polar and nonpolar, and hydrophilic and hydrophobic as they relate to lipids.</h4>
+            <ul class="text-xs sm:text-sm text-slate-300 space-y-1.5">
+              <li>• <strong class="text-sky-300">Polar &amp; Hydrophilic ("Water-Loving"):</strong> Has charged ends and mixes with water. Water is polar, and the <em>phosphate head</em> of a phospholipid is hydrophilic.</li>
+              <li>• <strong class="text-amber-300">Nonpolar &amp; Hydrophobic ("Water-Fearing"):</strong> No charge (equal electron sharing in C–H bonds), so it repels water. <strong>Lipids/fats and fatty acid tails are nonpolar &amp; hydrophobic</strong> (why oil and water don't mix!).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Lipid 5: Atherosclerosis / Arteriosclerosis -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-5" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">What is atherosclerosis (arteriosclerosis) and how does it relate to lipids?</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong class="text-rose-400">Atherosclerosis / Arteriosclerosis:</strong> A heart/blood vessel disease where excess <strong class="text-amber-300">saturated fats and cholesterol (lipids)</strong> build up as hard plaque inside artery walls. This <strong>narrows/clogs the arteries</strong>, restricts blood &amp; oxygen flow, and can cause a <strong>heart attack or stroke</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Lipid 6 & 7: Dehydration Synthesis & Hydrolysis in Lipids -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-6" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that bonds fatty acids with glycerol.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-emerald-300">Dehydration Synthesis:</strong> Removes water (H₂O) molecules to bond fatty acid tails onto a glycerol molecule to build a lipid.
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="lip-7" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that breaks a lipid into fatty acids and glycerol.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-rose-300">Hydrolysis:</strong> Adds water (H₂O) molecules to break the bonds between glycerol and fatty acids during lipid digestion.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: NUCLEIC ACIDS + DIAGRAM
+         ========================================== -->
+    <section id="sec-nucleic" class="study-section hidden space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Section 4 • Page 2</span>
+          <h2 class="text-2xl font-extrabold text-white">Nucleic Acids &amp; Nucleotide Diagram 🧬</h2>
+        </div>
+        <span class="text-xs bg-indigo-500/10 text-indigo-300 border border-indigo-500/30 px-3 py-1 rounded-full font-semibold">8 "I Can" Targets</span>
+      </div>
+
+      <!-- WORKSHEET NUCLEOTIDE DIAGRAM WALKTHROUGH -->
+      <div class="bg-slate-800/95 border-2 border-indigo-500/40 rounded-2xl p-4 sm:p-5 shadow-xl">
+        <div class="flex flex-col lg:flex-row gap-6 items-center">
+          <!-- Recreated 4 Nucleotides SVG from Page 2 -->
+          <div class="bg-slate-950 p-4 rounded-xl border border-slate-700 w-full lg:w-5/12 shrink-0">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider">📸 Page 2 Nucleotide Diagram</span>
+              <span class="text-[11px] text-slate-400">P = Phosphate | S = Sugar | Base</span>
+            </div>
+            <svg viewBox="0 0 320 220" class="w-full h-auto bg-slate-900 rounded-lg border border-slate-800 p-2">
+              <!-- Nucleotide 1: Adenine -->
+              <g transform="translate(20, 10)">
+                <circle cx="15" cy="15" r="11" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+                <text x="15" y="19" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">P</text>
+                <line x1="25" y1="20" x2="40" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="55,15 73,28 66,46 44,46 37,28" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                <text x="55" y="38" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="bold">S</text>
+                <line x1="73" y1="28" x2="95" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="95,16 145,16 158,28 145,40 95,40" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+                <text x="122" y="32" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">A</text>
+                <text x="175" y="32" fill="#86efac" font-size="11" font-weight="bold">adenine (bonds w/ T)</text>
+              </g>
+              <!-- Nucleotide 2: Thymine -->
+              <g transform="translate(20, 60)">
+                <circle cx="15" cy="15" r="11" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+                <text x="15" y="19" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">P</text>
+                <line x1="25" y1="20" x2="40" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="55,15 73,28 66,46 44,46 37,28" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                <text x="55" y="38" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="bold">S</text>
+                <line x1="73" y1="28" x2="95" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="95,16 155,16 142,28 155,40 95,40" fill="#ec4899" stroke="#be185d" stroke-width="1.5"/>
+                <text x="120" y="32" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">T</text>
+                <text x="175" y="32" fill="#f9a8d4" font-size="11" font-weight="bold">thymine (bonds w/ A)</text>
+              </g>
+              <!-- Nucleotide 3: Cytosine -->
+              <g transform="translate(20, 110)">
+                <circle cx="15" cy="15" r="11" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+                <text x="15" y="19" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">P</text>
+                <line x1="25" y1="20" x2="40" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="55,15 73,28 66,46 44,46 37,28" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                <text x="55" y="38" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="bold">S</text>
+                <line x1="73" y1="28" x2="95" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="95,16 155,16 145,28 155,40 95,40" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
+                <text x="120" y="32" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">C</text>
+                <text x="175" y="32" fill="#93c5fd" font-size="11" font-weight="bold">cytosine (bonds w/ G)</text>
+              </g>
+              <!-- Nucleotide 4: Guanine -->
+              <g transform="translate(20, 160)">
+                <circle cx="15" cy="15" r="11" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+                <text x="15" y="19" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">P</text>
+                <line x1="25" y1="20" x2="40" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="55,15 73,28 66,46 44,46 37,28" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+                <text x="55" y="38" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="bold">S</text>
+                <line x1="73" y1="28" x2="95" y2="28" stroke="#94a3b8" stroke-width="2"/>
+                <polygon points="95,16 145,16 155,28 145,40 95,40" fill="#ef4444" stroke="#b91c1c" stroke-width="1.5"/>
+                <text x="122" y="32" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">G</text>
+                <text x="175" y="32" fill="#fca5a5" font-size="11" font-weight="bold">guanine (bonds w/ C)</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Picture Questions & Chargaff's Rules -->
+          <div class="flex-1 space-y-3 w-full">
+            <div class="ican-card bg-slate-900/90 border border-slate-700 rounded-xl p-3.5 flex gap-3 items-start">
+              <button class="check-box-btn mt-0.5" data-id="nuc-pic-1" data-state="0"></button>
+              <div class="text-xs sm:text-sm space-y-1">
+                <h4 class="font-bold text-white">← There are four different nucleotides in the picture to the left. How are all four similar? How do all four differ?</h4>
+                <p class="text-slate-300">
+                  • <strong class="text-emerald-300">How they are SIMILAR:</strong> All four have the exact same <strong>Phosphate group (P)</strong> and 5-carbon <strong>Sugar (S)</strong> backbone.<br/>
+                  • <strong class="text-amber-300">How they DIFFER:</strong> Each one has a <strong>different Nitrogen Base</strong> (<strong>A</strong>denine, <strong>T</strong>hymine, <strong>C</strong>ytosine, or <strong>G</strong>uanine) with its own matching shape!
+                </p>
+              </div>
+            </div>
+
+            <div class="ican-card bg-slate-900/90 border border-indigo-500/40 rounded-xl p-3.5 flex gap-3 items-start">
+              <button class="check-box-btn mt-0.5" data-id="nuc-chargaff" data-state="0"></button>
+              <div class="text-xs sm:text-sm space-y-2 flex-1">
+                <h4 class="font-bold text-white">Explain Chargaff's Rules and their significance:</h4>
+                <p class="text-slate-300">
+                  In DNA, the percentage of <strong>Adenine always equals Thymine (%A = %T)</strong> and <strong>Cytosine always equals Guanine (%C = %G)</strong> because their shapes fit together as complementary base pairs across the DNA double helix!
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div class="bg-emerald-500/15 border border-emerald-500/30 p-2 rounded-lg text-emerald-200">
+                    <strong>Which nitrogen base always bonds with A?</strong><br/>
+                    👉 <strong class="text-white text-sm">Thymine (T)</strong> <em>("Apples in the Tree")</em>
+                  </div>
+                  <div class="bg-sky-500/15 border border-sky-500/30 p-2 rounded-lg text-sky-200">
+                    <strong>Which nitrogen base always bonds with C?</strong><br/>
+                    👉 <strong class="text-white text-sm">Guanine (G)</strong> <em>("Cars in the Garage")</em>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Remaining Nucleic Acid Targets -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-1" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the function of nucleic acids (DNA and RNA).</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              Store and transmit <strong class="text-indigo-300">genetic / hereditary information</strong> (the master blueprint/instructions for building <strong class="text-white">proteins</strong>).
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-2" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and identify the monomer and polymer of a nucleic acid.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              • <strong>Monomer:</strong> <strong class="text-indigo-300">Nucleotide</strong><br/>
+              • <strong>Polymer:</strong> <strong class="text-indigo-300">Nucleic Acid / Polynucleotide</strong> (<strong>DNA</strong> and <strong>RNA</strong>)
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-3" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name the three parts of a nucleotide.</h4>
+            <div class="grid grid-cols-3 gap-2 pt-1 text-xs text-center">
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-sky-300">1. Phosphate Group (P)</strong> (Circle)</div>
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-amber-300">2. 5-Carbon Sugar (S)</strong> (Pentagon)</div>
+              <div class="bg-slate-900 p-2 rounded border border-slate-700"><strong class="text-emerald-300">3. Nitrogen Base</strong> (A, T, C, G)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-4" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain how a gene is related to DNA.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              A <strong class="text-indigo-300">gene</strong> is a specific <strong class="text-white">segment / section of a DNA molecule</strong> that contains the code to build <strong class="text-amber-300">one specific protein</strong> (which determines a trait).
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-5" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that bonds nucleotides to build a nucleic acid.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-emerald-300">Dehydration Synthesis:</strong> Removes water (H₂O) to covalently bond nucleotides together into a DNA or RNA strand.
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="nuc-6" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that breaks a nucleic acid into many nucleotides.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-rose-300">Hydrolysis:</strong> Adds water (H₂O) to split a nucleic acid back into individual nucleotides.
+            </p>
+            <div class="text-[11px] text-indigo-300 pt-1">💡 <em>Worksheet Note: You do not need to know replication of DNA, yet ;)</em></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: PROTEINS, ENZYMES & LIVER LAB
+         ========================================== -->
+    <section id="sec-proteins" class="study-section hidden space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Section 5 • Page 2</span>
+          <h2 class="text-2xl font-extrabold text-white">Proteins, Enzymes &amp; The Liver Lab 🥩🧪</h2>
+        </div>
+        <span class="text-xs bg-rose-500/10 text-rose-300 border border-rose-500/30 px-3 py-1 rounded-full font-semibold">12 "I Can" Targets</span>
+      </div>
+
+      <!-- WORKSHEET ENZYME DIAGRAM + LIVER LAB MASTER BOX -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Left 6 cols: Recreated Enzyme-Substrate Diagram from Page 2 -->
+        <div class="lg:col-span-6 bg-slate-800/95 border-2 border-rose-500/40 rounded-2xl p-4 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-rose-400 uppercase tracking-wider">📸 Page 2 Enzyme Action Diagram</span>
+              <span class="text-xs bg-rose-500/20 text-rose-200 px-2 py-0.5 rounded font-semibold">Lock &amp; Key Model</span>
+            </div>
+            <svg viewBox="0 0 440 165" class="w-full h-auto bg-slate-900 rounded-xl border border-slate-800 p-2">
+              <!-- Step 1: Substrate entering active site -->
+              <g transform="translate(10, 25)">
+                <path d="M15,45 A35,35 0 1,0 85,45 L70,45 L58,65 L42,65 L30,45 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>
+                <polygon points="32,12 68,12 58,34 42,34" fill="#84cc16" stroke="#ecfccb" stroke-width="1.5"/>
+                <text x="50" y="95" text-anchor="middle" fill="#cbd5e1" font-size="9" font-weight="bold">1. Substrate enters</text>
+                <text x="50" y="106" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="bold">Active Site</text>
+              </g>
+              <text x="112" y="75" fill="#94a3b8" font-size="16" font-weight="bold">→</text>
+              <!-- Step 2: Enzyme/Substrate Complex -->
+              <g transform="translate(122, 25)">
+                <path d="M15,45 A35,35 0 1,0 85,45 L68,45 L58,65 L42,65 L32,45 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>
+                <polygon points="32,45 68,45 58,65 42,65" fill="#84cc16" stroke="#ecfccb" stroke-width="1.5"/>
+                <text x="50" y="95" text-anchor="middle" fill="#fde047" font-size="9" font-weight="bold">2. Enzyme-Substrate</text>
+                <text x="50" y="106" text-anchor="middle" fill="#fde047" font-size="9" font-weight="bold">Complex (hugs tight)</text>
+              </g>
+              <text x="224" y="75" fill="#94a3b8" font-size="16" font-weight="bold">→</text>
+              <!-- Step 3: Enzyme/Products Complex -->
+              <g transform="translate(234, 25)">
+                <path d="M15,45 A35,35 0 1,0 85,45 L68,45 L58,65 L42,65 L32,45 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>
+                <polygon points="32,45 49,45 49,65 42,65" fill="#14b8a6" stroke="#fff" stroke-width="1"/>
+                <polygon points="51,45 68,45 58,65 51,65" fill="#f97316" stroke="#fff" stroke-width="1"/>
+                <text x="50" y="95" text-anchor="middle" fill="#cbd5e1" font-size="9" font-weight="bold">3. Enzyme-Products</text>
+                <text x="50" y="106" text-anchor="middle" fill="#cbd5e1" font-size="9" font-weight="bold">Complex (bond split)</text>
+              </g>
+              <text x="336" y="75" fill="#94a3b8" font-size="16" font-weight="bold">→</text>
+              <!-- Step 4: Products leaving -->
+              <g transform="translate(345, 25)">
+                <path d="M15,45 A35,35 0 1,0 85,45 L70,45 L58,65 L42,65 L30,45 Z" fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>
+                <polygon points="25,10 44,10 44,28 32,28" fill="#14b8a6" stroke="#fff" stroke-width="1"/>
+                <polygon points="55,8 75,8 65,28 55,28" fill="#f97316" stroke="#fff" stroke-width="1"/>
+                <text x="50" y="95" text-anchor="middle" fill="#4ade80" font-size="9" font-weight="bold">4. Products leave!</text>
+                <text x="50" y="106" text-anchor="middle" fill="#4ade80" font-size="8">(Enzyme unchanged &amp; reused)</text>
+              </g>
+            </svg>
+          </div>
+          <div class="mt-3 bg-slate-900 p-3 rounded-xl border border-slate-700 text-xs text-slate-300 space-y-1">
+            <div>🔑 <strong>Key Takeaway:</strong> The <strong class="text-lime-300">Substrate</strong> fits into the enzyme's <strong class="text-sky-300">Active Site</strong> like a <strong>Key in a Lock</strong>.</div>
+            <div>♻️ After releasing the <strong class="text-orange-300">Products</strong>, the <strong>Enzyme is UNCHANGED</strong> and ready to work again!</div>
+          </div>
+        </div>
+
+        <!-- Right 6 cols: Liver Lab Complete Breakdown Card -->
+        <div class="lg:col-span-6 ican-card bg-slate-800/95 border-2 border-amber-500/40 rounded-2xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-liver-lab" data-state="0"></button>
+          <div class="space-y-2.5 flex-1">
+            <div class="flex items-center justify-between">
+              <h4 class="font-extrabold text-amber-300 text-base">🧪 Explain the Liver Lab as it relates to all of the above!</h4>
+              <span class="text-[11px] bg-amber-500/20 text-amber-200 px-2 py-0.5 rounded font-bold">High-Probability Test Q!</span>
+            </div>
+            <div class="bg-slate-900 p-3 rounded-xl border border-slate-700 text-xs space-y-1.5">
+              <div>• <strong class="text-rose-300">The Enzyme:</strong> <strong>Catalase</strong> (found inside liver cells — ends in <em>-ase</em>!).</div>
+              <div>• <strong class="text-lime-300">The Substrate:</strong> <strong>Hydrogen Peroxide (H₂O₂)</strong> (toxic waste made by cells).</div>
+              <div>• <strong class="text-sky-300">The Products:</strong> <strong>Water (H₂O) + Oxygen Gas (O₂)</strong> → <strong>O₂ makes the bubbles/fizzing!</strong></div>
+              <div class="font-mono text-amber-200 bg-slate-950 px-2 py-1 rounded text-center">2 H₂O₂  ──(Catalase Enzyme)──►  2 H₂O (liquid) + O₂ (gas bubbles!)</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="bg-emerald-500/15 border border-emerald-500/30 p-2.5 rounded-lg">
+                <strong class="text-emerald-300">1. Fresh Liver + H₂O₂:</strong><br/>
+                <strong>Lots of bubbles (O₂)!</strong> Catalase is in its normal shape and rapidly breaks down H₂O₂. Also, catalase is <strong>reusable</strong> (adding more H₂O₂ to used liver still fizzes!).
+              </div>
+              <div class="bg-rose-500/15 border border-rose-500/30 p-2.5 rounded-lg">
+                <strong class="text-rose-300">2. Boiled / Acidic Liver + H₂O₂:</strong><br/>
+                <strong>NO bubbles!</strong> High heat or extreme pH <strong>DENATURED</strong> the catalase enzyme (melted/warped its active site shape so H₂O₂ could no longer fit!).
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Remaining Protein & Enzyme Targets -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Prot 1 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-1" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the importance/significance of proteins for organisms.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              Proteins do the heavy lifting in cells: they <strong class="text-rose-300">speed up chemical reactions (enzymes)</strong>, build muscle/bone/hair/nails, transport oxygen (<strong>hemoglobin</strong>), fight infection (<strong>antibodies</strong>), and carry cell signals.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prot 2 & 3 -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-2" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and identify the monomer and polymer of a protein + Know how many different types of amino acids there are.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              • <strong>Monomer:</strong> <strong class="text-rose-300">Amino Acid</strong><br/>
+              • <strong>Polymer:</strong> <strong class="text-rose-300">Polypeptide / Protein</strong><br/>
+              • <strong>How many types of amino acids exist?</strong> There are <strong class="text-amber-300 underline">20 different amino acids</strong> (arranged in different orders like a 20-letter alphabet!).
+            </p>
+          </div>
+        </div>
+
+        <!-- Prot 4: Amino Acid vs Polypeptide vs Protein -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-4" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the difference between an amino acid, a polypeptide, and a protein.</h4>
+            <div class="space-y-1 text-xs sm:text-sm text-slate-300">
+              <div>1. <strong class="text-sky-300">Amino Acid:</strong> A single monomer (1 bead on a necklace).</div>
+              <div>2. <strong class="text-amber-300">Polypeptide:</strong> A long chain of amino acids bonded together (not folded yet).</div>
+              <div>3. <strong class="text-rose-300">Protein:</strong> One or more polypeptide chains <strong>folded into a specific 3D shape</strong> so it can do its job!</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prot 5 & 6: Sickle Cell + Structure = Function -->
+        <div class="ican-card bg-slate-800/80 border border-rose-500/40 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-5" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain what causes a person to have sickle cell disease &amp; the importance of a protein's structure in relation to its function.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              • <strong class="text-amber-300">Rule: Structure determines Function!</strong> If a protein's 3D shape changes, it cannot work properly.<br/>
+              • <strong class="text-rose-300">Sickle Cell Disease:</strong> A DNA mutation changes just <strong>ONE amino acid</strong> in the protein <strong>hemoglobin</strong>. That changes hemoglobin's 3D shape, making red blood cells collapse into stiff crescent ("sickle") shapes that get stuck in blood vessels and can't carry oxygen well.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prot 7 & 8: Dehydration synthesis / Hydrolysis & High protein foods -->
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-7" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name and explain the process that bonds amino acids to build a polypeptide &amp; breaks a protein into amino acids.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              • <strong class="text-emerald-300">Building a polypeptide:</strong> <strong>Dehydration Synthesis</strong> (removes water to link amino acids with peptide bonds).<br/>
+              • <strong class="text-rose-300">Breaking a protein down:</strong> <strong>Hydrolysis</strong> (adds water to break a protein into individual amino acids).
+            </p>
+          </div>
+        </div>
+
+        <div class="ican-card bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-8" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Name which foods are high in protein.</h4>
+            <div class="flex flex-wrap gap-1.5 pt-1 text-xs">
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🥩 Meat / Beef</span>
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🍗 Chicken / Turkey</span>
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🐟 Fish</span>
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🥚 Eggs</span>
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🥜 Beans, Nuts &amp; Tofu</span>
+              <span class="bg-rose-500/20 text-rose-200 px-2.5 py-1 rounded-lg">🥛 Dairy / Greek Yogurt</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prot 9: Enzyme Master Target (Catalase, Amylase, Lock & Key, -ase) -->
+        <div class="ican-card md:col-span-2 bg-slate-800/90 border border-sky-500/40 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-9" data-state="0"></button>
+          <div class="space-y-2.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain the general function of enzymes (How do they work?) + Catalase, Amylase, Lock &amp; Key, and <span class="text-sky-400">-ase</span>.</h4>
+            <p class="text-xs sm:text-sm text-slate-300">
+              <strong class="text-sky-300">General Function:</strong> Enzymes are <strong>biological catalysts (special proteins)</strong> that <strong>speed up chemical reactions</strong> by <strong>lowering the activation energy</strong> needed to start the reaction.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+              <div class="bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <div class="font-bold text-amber-300 mb-1">🧪 Catalase Function</div>
+                <p class="text-slate-300">Enzyme in liver/cells that breaks down toxic <strong>hydrogen peroxide (H₂O₂)</strong> into safe <strong>water (H₂O) + oxygen gas (O₂)</strong>.</p>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <div class="font-bold text-emerald-300 mb-1">🤤 Amylase Function</div>
+                <p class="text-slate-300">Digestive enzyme in <strong>human saliva</strong> that breaks down <strong>starch</strong> (polysaccharide) into simple sugars (maltose/glucose).</p>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <div class="font-bold text-sky-300 mb-1">🔐 Lock &amp; Key Analogy</div>
+                <p class="text-slate-300">Each enzyme's <strong>active site</strong> has a specific 3D shape that only fits <strong>one specific substrate</strong>, just like 1 key fits 1 lock!</p>
+              </div>
+              <div class="bg-slate-900 p-3 rounded-lg border border-slate-700">
+                <div class="font-bold text-rose-300 mb-1">🏷️ Suffix is -ase</div>
+                <p class="text-slate-300">Enzymes end in <strong>-ase</strong> (Catal<strong>ase</strong>, Amyl<strong>ase</strong>, Lact<strong>ase</strong>). <br/><em>Don't mix up with <strong>-ose</strong> (sugars)!</em></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prot 10: Denaturation -->
+        <div class="ican-card md:col-span-2 bg-slate-800/80 border border-rose-500/40 rounded-xl p-4 flex gap-3.5 items-start">
+          <button class="check-box-btn mt-0.5" data-id="prot-10" data-state="0"></button>
+          <div class="space-y-1.5 flex-1">
+            <h4 class="font-bold text-white text-sm sm:text-base">Explain what happens when proteins and enzymes are outside their normal conditions.</h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              When exposed to <strong class="text-rose-400">extreme high temperature (boiling/fever)</strong> or <strong class="text-rose-400">extreme pH (strong acid or base)</strong>, the protein or enzyme <strong class="text-amber-300 underline">DENATURES</strong>!
+              <strong>Denature</strong> means the protein <strong>unfolds and loses its 3D shape</strong> (the active site warps), so the substrate can no longer bind and the enzyme <strong>stops working permanently</strong>.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: ESSENTIAL VOCAB (16) & PRACTICE QUIZ
+         ========================================== -->
+    <section id="sec-vocab" class="study-section hidden space-y-6">
+      <!-- Part A: 16 Essential Vocabulary Cards -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-800 pb-3 mb-4 gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Section 6 • Page 2 Bottom</span>
+            <h2 class="text-2xl font-extrabold text-white">16 Essential Vocabulary Flashcards 📇</h2>
+            <p class="text-xs text-slate-400">Click any card to flip it, or click "Reveal All Definitions" for fast scanning.</p>
+          </div>
+          <button id="flipAllVocabBtn" class="px-3 py-1.5 rounded-xl bg-purple-500/20 hover:bg-purple-500/30 text-purple-200 border border-purple-500/40 text-xs font-bold transition self-start sm:self-auto">
+            🔄 Flip All Cards At Once
+          </button>
+        </div>
+
+        <div id="vocabGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Part B: Interactive 10-Question Night-Before-The-Test Quiz -->
+      <div class="bg-slate-800/95 border-2 border-sky-500/40 rounded-2xl p-4 sm:p-6 shadow-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-700 pb-4 mb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Night-Before Test Check</span>
+            <h3 class="text-xl font-extrabold text-white">🎯 10-Question Practice Test for Miles</h3>
+            <p class="text-xs text-slate-300">Covers the exact trick questions teachers love to ask from this study guide.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-sm font-bold text-emerald-400 bg-slate-900 px-3 py-1.5 rounded-xl border border-slate-700">
+              Score: <span id="quizScore">0</span> / 10
+            </span>
+            <button id="resetQuizBtn" class="text-xs px-3 py-1.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-semibold transition">
+              Reset Quiz
+            </button>
+          </div>
+        </div>
+
+        <div id="quizContainer" class="space-y-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800 bg-slate-900/80 py-4 px-4 text-center text-xs text-slate-400 mt-10">
+    Good luck on your Biology test tomorrow, Miles! Remember: <strong>-ose = Sugar</strong>, <strong>-ase = Enzyme</strong>, <strong>Dehydration Synthesis = Builds (-H₂O)</strong>, <strong>Hydrolysis = Breaks (+H₂O)</strong>!
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // 1. Essential Vocabulary Data (Exact 16 terms from Page 2 of Miles's Study Guide)
+    const vocabList = [
+      { num: 1, term: "Organic molecule", def: "A carbon-based molecule containing Carbon (C) bonded to Hydrogen (H), such as carbs, lipids, proteins, and nucleic acids." },
+      { num: 2, term: "Monomer", def: "A single, small 'building block' molecule that can bond with other monomers to form a polymer (e.g., monosaccharide, amino acid, nucleotide)." },
+      { num: 3, term: "Polymer", def: "A large molecule (macromolecule) made of many repeating monomers bonded together (e.g., polysaccharide, polypeptide, DNA)." },
+      { num: 4, term: "Covalent bond", def: "A strong chemical bond formed when atoms SHARE electrons (Carbon forms 4 covalent bonds to become stable). Stores energy!" },
+      { num: 5, term: "Carbohydrate", def: "Organic molecule made of C, H, O in a 1:2:1 ratio. Used for quick energy (glucose, starch, glycogen) and structure (cellulose, chitin)." },
+      { num: 6, term: "Lipid", def: "Nonpolar, hydrophobic organic molecule (fats, oils, phospholipids, cholesterol) made of glycerol + fatty acids. Stores long-term energy & forms cell membranes." },
+      { num: 7, term: "Protein", def: "Organic molecule made of C, H, O, N (monomer = amino acids) folded into a specific 3D shape to build tissue, transport molecules, or act as enzymes." },
+      { num: 8, term: "Nucleic acid", def: "Organic molecule made of C, H, O, N, P (monomer = nucleotide). DNA and RNA store genetic instructions for making proteins." },
+      { num: 9, term: "Enzyme", def: "A biological catalyst (protein ending in -ase, like catalase or amylase) that speeds up chemical reactions by lowering activation energy without being used up." },
+      { num: 10, term: "Denature", def: "When extreme high heat or pH causes a protein/enzyme to unfold and lose its 3D active site shape, so it can no longer function." },
+      { num: 11, term: "Dehydration synthesis", def: "Chemical reaction that BUILDS a polymer by bonding monomers together while REMOVING a water (H₂O) molecule." },
+      { num: 12, term: "Hydrolysis", def: "Chemical reaction that BREAKS DOWN a polymer into monomers by ADDING a water (H₂O) molecule (how we digest food)." },
+      { num: 13, term: "Gene", def: "A specific segment/section of DNA that codes for one specific protein." },
+      { num: 14, term: "Arteriosclerosis (Atherosclerosis)", def: "Cardiovascular disease where saturated fats and cholesterol build up as plaque inside arteries, narrowing them and blocking blood flow." },
+      { num: 15, term: "Polypeptide", def: "A long chain of amino acids bonded together by dehydration synthesis (folds into a 3D shape to become a functional protein)." },
+      { num: 16, term: "Substrate", def: "The specific reactant molecule that an enzyme binds to at its active site (e.g., hydrogen peroxide is the substrate for catalase)." }
+    ];
+
+    // 2. 10-Question Practice Quiz Data
+    const quizQuestions = [
+      {
+        q: "1. Carbon has an atomic number of 6 and an atomic mass of 12. How many valence electrons does Carbon have, and how many covalent bonds will it form to become stable?",
+        options: [
+          "6 valence electrons; forms 2 bonds",
+          "4 valence electrons; forms 4 bonds",
+          "12 valence electrons; forms 6 bonds",
+          "2 valence electrons; forms 4 bonds"
+        ],
+        correct: 1,
+        explanation: "Carbon has 6 total electrons (2 in the inner shell, 4 in the outer valence shell). To fill its outer octet of 8, it forms 4 covalent bonds!"
+      },
+      {
+        q: "2. Which chemical process BONDS monomers together to build a polymer (like bonding amino acids into a polypeptide) and what happens to water?",
+        options: [
+          "Hydrolysis — water is ADDED",
+          "Dehydration synthesis — water is REMOVED",
+          "Photosynthesis — water is frozen",
+          "Denaturation — water is boiled"
+        ],
+        correct: 1,
+        explanation: "Dehydration synthesis builds polymers by REMOVING a water molecule (H₂O). Hydrolysis does the opposite: it adds water to break polymers apart."
+      },
+      {
+        q: "3. You discover a mystery molecule made only of C, H, and O in a 1:2:1 ratio (like C₆H₁₂O₆), and its name ends in '-ose'. What is it?",
+        options: [
+          "An enzyme (Protein)",
+          "A nucleotide (Nucleic Acid)",
+          "A sugar / carbohydrate",
+          "A saturated fatty acid (Lipid)"
+        ],
+        correct: 2,
+        explanation: "Carbohydrates have a 1:2:1 ratio of C:H:O and sugars end in the suffix '-ose' (glucose, fructose, cellulose). Enzymes end in '-ase'."
+      },
+      {
+        q: "4. How do plants and animals store excess carbohydrate energy differently?",
+        options: [
+          "Plants store Starch; Animals store Glycogen (in liver & muscles)",
+          "Plants store Chitin; Animals store Cellulose",
+          "Plants store Glycogen; Animals store Starch",
+          "Plants store Polypeptides; Animals store Cholesterol"
+        ],
+        correct: 0,
+        explanation: "Starch is energy storage in plants; Glycogen is energy storage in animals. (Cellulose is plant cell wall structure; Chitin is fungi/insect structure)."
+      },
+      {
+        q: "5. On the lipid diagram on your worksheet, one fatty acid chain has a C=C double bond that makes it bend/kink. Which statement is TRUE about that bent fatty acid?",
+        options: [
+          "It is a saturated fat from animals and is solid at room temperature.",
+          "It is an unsaturated fat, likely from a plant, and is liquid (oil) at room temperature.",
+          "It is a polypeptide that causes sickle cell disease.",
+          "It is hydrophilic and dissolves easily in water."
+        ],
+        correct: 1,
+        explanation: "A C=C double bond creates a kink in an UNSATURATED fatty acid, preventing the chains from packing tightly—so it comes from plants and stays liquid at room temp!"
+      },
+      {
+        q: "6. According to Chargaff's Rules for DNA nucleotides, if a DNA strand has 30% Adenine (A), what base does A always bond with, and what is Cytosine (C) bonded with?",
+        options: [
+          "A bonds with G; C bonds with T",
+          "A bonds with C; T bonds with G",
+          "A always bonds with Thymine (T); C always bonds with Guanine (G)",
+          "A bonds with Phosphate; C bonds with Deoxyribose Sugar"
+        ],
+        correct: 2,
+        explanation: "Remember: 'Apples in the Tree' (A bonds with T) and 'Cars in the Garage' (C bonds with G)!"
+      },
+      {
+        q: "7. Which of the following correctly lists the 4 organic molecules and their elements (CHO, CHO, CHON, CHONP)?",
+        options: [
+          "Carbs (CHO), Lipids (CHO), Proteins (CHON), Nucleic Acids (CHONP)",
+          "Carbs (CHONP), Lipids (CHON), Proteins (CHO), Nucleic Acids (CHO)",
+          "Carbs (CHN), Lipids (CHP), Proteins (CHO), Nucleic Acids (CHON)",
+          "All four contain only Carbon and Hydrogen"
+        ],
+        correct: 0,
+        explanation: "Carbs = C,H,O (1:2:1); Lipids = C,H,O (lots of C-H); Proteins = C,H,O,N; Nucleic Acids = C,H,O,N,P!"
+      },
+      {
+        q: "8. What causes Sickle Cell Disease, and what major rule about proteins does it prove?",
+        options: [
+          "Eating too much saturated fat clogs arteries.",
+          "A mutation changes 1 amino acid in hemoglobin, changing the protein's 3D STRUCTURE (shape), which ruins its FUNCTION.",
+          "Amylase breaks down starch in saliva.",
+          "Adding water hydrolyzes DNA into nucleotides."
+        ],
+        correct: 1,
+        explanation: "In proteins, 3D Structure determines Function! Swapping just one amino acid changes hemoglobin's shape into a sickle shape that can't carry oxygen properly."
+      },
+      {
+        q: "9. In the Liver Lab, when hydrogen peroxide (H₂O₂) was poured onto fresh liver, it bubbled vigorously. Why did BOILED liver produce NO bubbles?",
+        options: [
+          "Boiling turned the liver into a carbohydrate.",
+          "High heat DENATURED the catalase enzyme, changing the shape of its active site so the H₂O₂ substrate could no longer fit.",
+          "Catalase evaporated into oxygen gas before the lab started.",
+          "Cold temperatures are required for dehydration synthesis."
+        ],
+        correct: 1,
+        explanation: "Extreme heat or pH denatures enzymes (melts/unfolds their 3D active site), so the substrate (H₂O₂) can no longer bind like a key in a lock!"
+      },
+      {
+        q: "10. How are Photosynthesis and Cellular Respiration connected?",
+        options: [
+          "They are unrelated processes that only happen in bacteria.",
+          "Photosynthesis makes glucose + O₂, which are the exact reactants Cellular Respiration breaks down to make CO₂ + H₂O + ATP.",
+          "Both processes break down proteins into amino acids.",
+          "Photosynthesis happens in the liver; Cellular Respiration only happens in rocks."
+        ],
+        correct: 1,
+        explanation: "They are opposite equations! Photosynthesis (6CO₂ + 6H₂O + Light → C₆H₁₂O₆ + 6O₂) creates the glucose and oxygen that Cellular Respiration breaks down for ATP energy."
+      }
+    ];
+
+    // 3. Render Vocab Cards
+    const vocabGrid = document.getElementById('vocabGrid');
+    let allFlipped = false;
+
+    function renderVocab() {
+      vocabGrid.innerHTML = vocabList.map(item => `
+        <div class="vocab-card perspective h-40 cursor-pointer select-none" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner relative w-full h-full rounded-xl shadow-md">
+            <!-- Front -->
+            <div class="flip-card-front absolute inset-0 bg-slate-800 border border-slate-700 hover:border-purple-400 rounded-xl p-4 flex flex-col justify-between transition">
+              <div class="flex items-center justify-between text-xs text-slate-400">
+                <span class="bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded font-bold">Term #${item.num}</span>
+                <span>Click to flip ↻</span>
+              </div>
+              <div class="text-base sm:text-lg font-extrabold text-white text-center my-auto">${item.term}</div>
+              <div class="text-[11px] text-purple-300/80 text-center">Can you define it without help?</div>
+            </div>
+            <!-- Back -->
+            <div class="flip-card-back absolute inset-0 bg-slate-900 border-2 border-purple-500/60 rounded-xl p-3.5 flex flex-col justify-center">
+              <div class="text-xs font-bold text-purple-300 mb-1">${item.num}. ${item.term}</div>
+              <p class="text-xs text-slate-200 leading-relaxed">${item.def}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderVocab();
+
+    document.getElementById('flipAllVocabBtn').addEventListener('click', () => {
+      allFlipped = !allFlipped;
+      document.querySelectorAll('.vocab-card').forEach(card => {
+        if (allFlipped) card.classList.add('flipped');
+        else card.classList.remove('flipped');
+      });
+    });
+
+    // 4. Render Practice Quiz
+    const quizContainer = document.getElementById('quizContainer');
+    const quizScoreEl = document.getElementById('quizScore');
+    let userAnswers = {};
+
+    function renderQuiz() {
+      quizContainer.innerHTML = quizQuestions.map((item, qIdx) => `
+        <div class="bg-slate-900/90 border border-slate-700 rounded-xl p-4 space-y-3" id="q-block-${qIdx}">
+          <div class="font-bold text-sm sm:text-base text-white">${item.q}</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${item.options.map((opt, oIdx) => `
+              <button
+                onclick="selectQuizOption(${qIdx}, ${oIdx})"
+                id="q-${qIdx}-opt-${oIdx}"
+                class="quiz-opt-${qIdx} text-left text-xs sm:text-sm p-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 transition"
+              >
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+          <div id="q-exp-${qIdx}" class="hidden text-xs p-3 rounded-lg"></div>
+        </div>
+      `).join('');
+    }
+    renderQuiz();
+
+    window.selectQuizOption = function(qIdx, oIdx) {
+      if (userAnswers[qIdx] !== undefined) return; // Lock once answered
+      userAnswers[qIdx] = oIdx;
+      const item = quizQuestions[qIdx];
+      const isCorrect = oIdx === item.correct;
+
+      // Style buttons
+      document.querySelectorAll(`.quiz-opt-${qIdx}`).forEach((btn, idx) => {
+        if (idx === item.correct) {
+          btn.className = "text-left text-xs sm:text-sm p-2.5 rounded-lg bg-emerald-500/20 border-2 border-emerald-500 text-emerald-200 font-bold";
+        } else if (idx === oIdx && !isCorrect) {
+          btn.className = "text-left text-xs sm:text-sm p-2.5 rounded-lg bg-rose-500/20 border-2 border-rose-500 text-rose-200";
+        } else {
+          btn.className = "text-left text-xs sm:text-sm p-2.5 rounded-lg bg-slate-800/40 border border-slate-800 text-slate-500";
+        }
+      });
+
+      const expEl = document.getElementById(`q-exp-${qIdx}`);
+      expEl.classList.remove('hidden');
+      if (isCorrect) {
+        expEl.className = "text-xs p-3 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-200";
+        expEl.innerHTML = `<strong>✅ Spot on!</strong> ${item.explanation}`;
+      } else {
+        expEl.className = "text-xs p-3 rounded-lg bg-rose-500/15 border border-rose-500/30 text-rose-200";
+        expEl.innerHTML = `<strong>❌ Watch out tomorrow:</strong> ${item.explanation}`;
+      }
+
+      // Update score
+      const score = Object.keys(userAnswers).filter(k => userAnswers[k] === quizQuestions[k].correct).length;
+      quizScoreEl.textContent = score;
+    };
+
+    document.getElementById('resetQuizBtn').addEventListener('click', () => {
+      userAnswers = {};
+      quizScoreEl.textContent = '0';
+      renderQuiz();
+    });
+
+    // 5. 3-State Worksheet Checkbox Logic (Saved in localStorage)
+    const STORAGE_KEY = 'miles_bio_unit3_progress_v1';
+    let savedStates = {};
+    try {
+      savedStates = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {
+      savedStates = {};
+    }
+
+    const checkButtons = document.querySelectorAll('.check-box-btn');
+
+    function updateProgressCounts() {
+      let full = 0, half = 0, empty = 0;
+      checkButtons.forEach(btn => {
+        const st = parseInt(btn.getAttribute('data-state') || '0', 10);
+        if (st === 2) full++;
+        else if (st === 1) half++;
+        else empty++;
+      });
+      document.getElementById('countFull').textContent = full;
+      document.getElementById('countHalf').textContent = half;
+      document.getElementById('countEmpty').textContent = empty;
+    }
+
+    checkButtons.forEach(btn => {
+      const id = btn.getAttribute('data-id');
+      if (savedStates[id] !== undefined) {
+        btn.setAttribute('data-state', savedStates[id]);
+      }
+      btn.addEventListener('click', () => {
+        let current = parseInt(btn.getAttribute('data-state') || '0', 10);
+        let next = (current + 1) % 3; // Cycles 0 (Empty) -> 1 (Half Shade) -> 2 (Full Shade)
+        btn.setAttribute('data-state', next);
+        savedStates[id] = next;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedStates));
+        } catch (e) {}
+        updateProgressCounts();
+      });
+    });
+    updateProgressCounts();
+
+    document.getElementById('markAllBtn').addEventListener('click', () => {
+      checkButtons.forEach(btn => btn.setAttribute('data-state', '0'));
+      savedStates = {};
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      updateProgressCounts();
+    });
+
+    // 6. Tab Navigation Logic
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const sections = {
+      general: document.getElementById('sec-general'),
+      carbs: document.getElementById('sec-carbs'),
+      lipids: document.getElementById('sec-lipids'),
+      nucleic: document.getElementById('sec-nucleic'),
+      proteins: document.getElementById('sec-proteins'),
+      vocab: document.getElementById('sec-vocab')
+    };
+
+    function switchTab(tabKey) {
+      tabBtns.forEach(btn => {
+        if (btn.getAttribute('data-tab') === tabKey) {
+          btn.className = "tab-btn active-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-sky-500 text-slate-950 shadow-md";
+        } else {
+          btn.className = "tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition flex items-center gap-1.5 bg-slate-800 text-slate-300 hover:bg-slate-700";
+        }
+      });
+
+      Object.keys(sections).forEach(k => {
+        if (tabKey === 'all' || k === tabKey) {
+          sections[k].classList.remove('hidden');
+        } else {
+          sections[k].classList.add('hidden');
+        }
+      });
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        switchTab(btn.getAttribute('data-tab'));
+      });
+    });
+
+    // 7. Toggle Standards Banner
+    const standardsDrawer = document.getElementById('standardsDrawer');
+    document.getElementById('toggleStandardsBtn').addEventListener('click', () => {
+      standardsDrawer.classList.toggle('hidden');
+    });
+
+    // 8. Filter Unfinished Targets & Search Bar
+    let onlyUnfinished = false;
+    const filterUncheckedBtn = document.getElementById('filterUncheckedBtn');
+
+    filterUncheckedBtn.addEventListener('click', () => {
+      onlyUnfinished = !onlyUnfinished;
+      if (onlyUnfinished) {
+        filterUncheckedBtn.className = "px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950 font-bold transition";
+        filterUncheckedBtn.textContent = "👁️ Showing Only Unfinished (Click to Show All)";
+      } else {
+        filterUncheckedBtn.className = "px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-200 font-medium transition";
+        filterUncheckedBtn.textContent = "👁️ Show Only Unfinished Targets";
+      }
+      applyFilters();
+    });
+
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      if (q.length > 0) {
+        clearSearchBtn.classList.remove('hidden');
+        // Show all sections when searching so nothing is hidden behind tabs
+        Object.values(sections).forEach(sec => sec.classList.remove('hidden'));
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+
+      document.querySelectorAll('.ican-card').forEach(card => {
+        const text = card.textContent.toLowerCase();
+        const btn = card.querySelector('.check-box-btn');
+        const state = btn ? parseInt(btn.getAttribute('data-state') || '0', 10) : 0;
+
+        const matchesSearch = q === '' || text.includes(q);
+        const matchesUnfinished = !onlyUnfinished || state < 2;
+
+        if (matchesSearch && matchesUnfinished) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    searchInput.addEventListener('input', applyFilters);
+    clearSearchBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      applyFilters();
+    });
+  </script>
+</body>
+</html>

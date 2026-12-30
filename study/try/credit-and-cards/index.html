@@ -1,0 +1,3349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theo's Finance Unit Study Suite: Credit & Cards</title>
+  <script>window.tailwind={}</script>
+  <style>
+    /* 3D Card Flip Styling */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.container {
+  width: 100%;
+}@media (min-width: 640px) {
+
+  .container {
+    max-width: 640px;
+  }
+}@media (min-width: 768px) {
+
+  .container {
+    max-width: 768px;
+  }
+}@media (min-width: 1024px) {
+
+  .container {
+    max-width: 1024px;
+  }
+}@media (min-width: 1280px) {
+
+  .container {
+    max-width: 1280px;
+  }
+}@media (min-width: 1536px) {
+
+  .container {
+    max-width: 1536px;
+  }
+}.fixed {
+  position: fixed;
+}.absolute {
+  position: absolute;
+}.relative {
+  position: relative;
+}.sticky {
+  position: sticky;
+}.inset-0 {
+  inset: 0px;
+}.right-1 {
+  right: 0.25rem;
+}.top-0 {
+  top: 0px;
+}.top-1 {
+  top: 0.25rem;
+}.z-40 {
+  z-index: 40;
+}.z-50 {
+  z-index: 50;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}.mb-1 {
+  margin-bottom: 0.25rem;
+}.mb-1\.5 {
+  margin-bottom: 0.375rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.mb-3 {
+  margin-bottom: 0.75rem;
+}.mb-4 {
+  margin-bottom: 1rem;
+}.mb-5 {
+  margin-bottom: 1.25rem;
+}.mb-6 {
+  margin-bottom: 1.5rem;
+}.ml-2 {
+  margin-left: 0.5rem;
+}.mt-1 {
+  margin-top: 0.25rem;
+}.mt-3 {
+  margin-top: 0.75rem;
+}.mt-4 {
+  margin-top: 1rem;
+}.mt-8 {
+  margin-top: 2rem;
+}.block {
+  display: block;
+}.inline-block {
+  display: inline-block;
+}.flex {
+  display: flex;
+}.inline-flex {
+  display: inline-flex;
+}.table {
+  display: table;
+}.grid {
+  display: grid;
+}.contents {
+  display: contents;
+}.hidden {
+  display: none;
+}.h-1\.5 {
+  height: 0.375rem;
+}.h-2 {
+  height: 0.5rem;
+}.h-2\.5 {
+  height: 0.625rem;
+}.h-20 {
+  height: 5rem;
+}.h-3\.5 {
+  height: 0.875rem;
+}.h-4 {
+  height: 1rem;
+}.h-5 {
+  height: 1.25rem;
+}.h-6 {
+  height: 1.5rem;
+}.h-full {
+  height: 100%;
+}.max-h-60 {
+  max-height: 15rem;
+}.max-h-\[360px\] {
+  max-height: 360px;
+}.max-h-\[90vh\] {
+  max-height: 90vh;
+}.min-h-\[320px\] {
+  min-height: 320px;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-1\.5 {
+  width: 0.375rem;
+}.w-2\.5 {
+  width: 0.625rem;
+}.w-20 {
+  width: 5rem;
+}.w-3\.5 {
+  width: 0.875rem;
+}.w-4 {
+  width: 1rem;
+}.w-5 {
+  width: 1.25rem;
+}.w-6 {
+  width: 1.5rem;
+}.w-full {
+  width: 100%;
+}.max-w-2xl {
+  max-width: 42rem;
+}.max-w-3xl {
+  max-width: 48rem;
+}.max-w-7xl {
+  max-width: 80rem;
+}.flex-1 {
+  flex: 1 1 0%;
+}.shrink-0 {
+  flex-shrink: 0;
+}.flex-grow {
+  flex-grow: 1;
+}.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.cursor-pointer {
+  cursor: pointer;
+}.list-inside {
+  list-style-position: inside;
+}.list-decimal {
+  list-style-type: decimal;
+}.list-disc {
+  list-style-type: disc;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}.grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-start {
+  align-items: flex-start;
+}.items-center {
+  align-items: center;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1 {
+  gap: 0.25rem;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.space-x-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.25rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.25rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-x-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.375rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.375rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(0.75rem * var(--tw-space-x-reverse));
+  margin-left: calc(0.75rem * calc(1 - var(--tw-space-x-reverse)));
+}.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse));
+}.overflow-hidden {
+  overflow: hidden;
+}.overflow-y-auto {
+  overflow-y: auto;
+}.rounded {
+  border-radius: 0.25rem;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-3xl {
+  border-radius: 1.5rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-2 {
+  border-width: 2px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-t {
+  border-top-width: 1px;
+}.border-amber-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 243 199 / var(--tw-border-opacity, 1));
+}.border-amber-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(253 230 138 / var(--tw-border-opacity, 1));
+}.border-emerald-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(209 250 229 / var(--tw-border-opacity, 1));
+}.border-emerald-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(167 243 208 / var(--tw-border-opacity, 1));
+}.border-emerald-400\/30 {
+  border-color: rgb(52 211 153 / 0.3);
+}.border-emerald-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.border-indigo-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(224 231 255 / var(--tw-border-opacity, 1));
+}.border-indigo-600 {
+  --tw-border-opacity: 1;
+  border-color: rgb(79 70 229 / var(--tw-border-opacity, 1));
+}.border-indigo-700\/50 {
+  border-color: rgb(67 56 202 / 0.5);
+}.border-rose-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 205 211 / var(--tw-border-opacity, 1));
+}.border-rose-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(251 113 133 / var(--tw-border-opacity, 1));
+}.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1));
+}.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+}.border-slate-200\/80 {
+  border-color: rgb(226 232 240 / 0.8);
+}.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1));
+}.border-white\/10 {
+  border-color: rgb(255 255 255 / 0.1);
+}.bg-amber-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(251 191 36 / var(--tw-bg-opacity, 1));
+}.bg-amber-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
+}.bg-amber-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(217 119 6 / var(--tw-bg-opacity, 1));
+}.bg-emerald-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 250 229 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(236 253 245 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 185 129 / var(--tw-bg-opacity, 1));
+}.bg-emerald-500\/20 {
+  background-color: rgb(16 185 129 / 0.2);
+}.bg-emerald-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.bg-indigo-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(224 231 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 242 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-indigo-800\/60 {
+  background-color: rgb(55 48 163 / 0.6);
+}.bg-rose-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.bg-rose-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 63 94 / var(--tw-bg-opacity, 1));
+}.bg-rose-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(225 29 72 / var(--tw-bg-opacity, 1));
+}.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.bg-slate-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.bg-slate-50\/50 {
+  background-color: rgb(248 250 252 / 0.5);
+}.bg-slate-700 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}.bg-slate-900\/40 {
+  background-color: rgb(15 23 42 / 0.4);
+}.bg-slate-900\/60 {
+  background-color: rgb(15 23 42 / 0.6);
+}.bg-teal-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(204 251 241 / var(--tw-bg-opacity, 1));
+}.bg-teal-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(20 184 166 / var(--tw-bg-opacity, 1));
+}.bg-teal-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(13 148 136 / var(--tw-bg-opacity, 1));
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.bg-white\/10 {
+  background-color: rgb(255 255 255 / 0.1);
+}.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}.from-emerald-500 {
+  --tw-gradient-from: #10b981 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(16 185 129 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-emerald-700 {
+  --tw-gradient-from: #047857 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(4 120 87 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-slate-900 {
+  --tw-gradient-from: #0f172a var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(15 23 42 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-white {
+  --tw-gradient-from: #fff var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(255 255 255 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.via-teal-800 {
+  --tw-gradient-to: rgb(17 94 89 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #115e59 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}.to-indigo-600 {
+  --tw-gradient-to: #4f46e5 var(--tw-gradient-to-position);
+}.to-indigo-900 {
+  --tw-gradient-to: #312e81 var(--tw-gradient-to-position);
+}.to-indigo-950 {
+  --tw-gradient-to: #1e1b4b var(--tw-gradient-to-position);
+}.to-slate-50 {
+  --tw-gradient-to: #f8fafc var(--tw-gradient-to-position);
+}.fill-amber-400 {
+  fill: #fbbf24;
+}.p-0\.5 {
+  padding: 0.125rem;
+}.p-1 {
+  padding: 0.25rem;
+}.p-1\.5 {
+  padding: 0.375rem;
+}.p-2 {
+  padding: 0.5rem;
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3 {
+  padding: 0.75rem;
+}.p-4 {
+  padding: 1rem;
+}.p-5 {
+  padding: 1.25rem;
+}.p-6 {
+  padding: 1.5rem;
+}.p-8 {
+  padding: 2rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}.py-3\.5 {
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+}.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}.pb-3 {
+  padding-bottom: 0.75rem;
+}.pr-1 {
+  padding-right: 0.25rem;
+}.pt-0\.5 {
+  padding-top: 0.125rem;
+}.pt-2 {
+  padding-top: 0.5rem;
+}.pt-3 {
+  padding-top: 0.75rem;
+}.pt-4 {
+  padding-top: 1rem;
+}.text-left {
+  text-align: left;
+}.text-center {
+  text-align: center;
+}.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}.font-sans {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}.text-\[10px\] {
+  font-size: 10px;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-black {
+  font-weight: 900;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.leading-relaxed {
+  line-height: 1.625;
+}.leading-snug {
+  line-height: 1.375;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-amber-500 {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
+}.text-amber-600 {
+  --tw-text-opacity: 1;
+  color: rgb(217 119 6 / var(--tw-text-opacity, 1));
+}.text-amber-700 {
+  --tw-text-opacity: 1;
+  color: rgb(180 83 9 / var(--tw-text-opacity, 1));
+}.text-emerald-200 {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}.text-emerald-300 {
+  --tw-text-opacity: 1;
+  color: rgb(110 231 183 / var(--tw-text-opacity, 1));
+}.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1));
+}.text-emerald-700 {
+  --tw-text-opacity: 1;
+  color: rgb(4 120 87 / var(--tw-text-opacity, 1));
+}.text-emerald-800 {
+  --tw-text-opacity: 1;
+  color: rgb(6 95 70 / var(--tw-text-opacity, 1));
+}.text-emerald-900 {
+  --tw-text-opacity: 1;
+  color: rgb(6 78 59 / var(--tw-text-opacity, 1));
+}.text-emerald-950 {
+  --tw-text-opacity: 1;
+  color: rgb(2 44 34 / var(--tw-text-opacity, 1));
+}.text-indigo-200 {
+  --tw-text-opacity: 1;
+  color: rgb(199 210 254 / var(--tw-text-opacity, 1));
+}.text-indigo-300 {
+  --tw-text-opacity: 1;
+  color: rgb(165 180 252 / var(--tw-text-opacity, 1));
+}.text-indigo-400 {
+  --tw-text-opacity: 1;
+  color: rgb(129 140 248 / var(--tw-text-opacity, 1));
+}.text-indigo-600 {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.text-indigo-700 {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.text-indigo-800 {
+  --tw-text-opacity: 1;
+  color: rgb(55 48 163 / var(--tw-text-opacity, 1));
+}.text-indigo-950 {
+  --tw-text-opacity: 1;
+  color: rgb(30 27 75 / var(--tw-text-opacity, 1));
+}.text-rose-600 {
+  --tw-text-opacity: 1;
+  color: rgb(225 29 72 / var(--tw-text-opacity, 1));
+}.text-rose-800 {
+  --tw-text-opacity: 1;
+  color: rgb(159 18 57 / var(--tw-text-opacity, 1));
+}.text-rose-900 {
+  --tw-text-opacity: 1;
+  color: rgb(136 19 55 / var(--tw-text-opacity, 1));
+}.text-rose-950 {
+  --tw-text-opacity: 1;
+  color: rgb(76 5 25 / var(--tw-text-opacity, 1));
+}.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1));
+}.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+}.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+}.text-teal-800 {
+  --tw-text-opacity: 1;
+  color: rgb(17 94 89 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.opacity-70 {
+  opacity: 0.7;
+}.shadow {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.ring-1 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-2 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-emerald-500 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(16 185 129 / var(--tw-ring-opacity, 1));
+}.ring-indigo-500 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.ring-indigo-600 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(79 70 229 / var(--tw-ring-opacity, 1));
+}.ring-rose-400 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(251 113 133 / var(--tw-ring-opacity, 1));
+}.ring-offset-1 {
+  --tw-ring-offset-width: 1px;
+}.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.backdrop-blur-md {
+  --tw-backdrop-blur: blur(12px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.backdrop-blur-sm {
+  --tw-backdrop-blur: blur(4px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-200 {
+  transition-duration: 200ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.duration-500 {
+  transition-duration: 500ms;
+}.hover\:border-emerald-500:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.hover\:bg-amber-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 243 199 / var(--tw-bg-opacity, 1));
+}.hover\:bg-emerald-50\/40:hover {
+  background-color: rgb(236 253 245 / 0.4);
+}.hover\:bg-emerald-50\/50:hover {
+  background-color: rgb(236 253 245 / 0.5);
+}.hover\:bg-emerald-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(4 120 87 / var(--tw-bg-opacity, 1));
+}.hover\:bg-indigo-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(67 56 202 / var(--tw-bg-opacity, 1));
+}.hover\:bg-rose-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-200:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-200\/80:hover {
+  background-color: rgb(226 232 240 / 0.8);
+}.hover\:bg-slate-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-800:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}.hover\:bg-white\/10:hover {
+  background-color: rgb(255 255 255 / 0.1);
+}.hover\:text-amber-500:hover {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
+}.hover\:text-rose-600:hover {
+  --tw-text-opacity: 1;
+  color: rgb(225 29 72 / var(--tw-text-opacity, 1));
+}.hover\:text-slate-900:hover {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+}.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.focus\:border-emerald-500:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(16 185 129 / var(--tw-border-opacity, 1));
+}.focus\:border-indigo-500:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(99 102 241 / var(--tw-border-opacity, 1));
+}.focus\:ring-emerald-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(16 185 129 / var(--tw-ring-opacity, 1));
+}.focus\:ring-indigo-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.disabled\:cursor-not-allowed:disabled {
+  cursor: not-allowed;
+}.disabled\:opacity-40:disabled {
+  opacity: 0.4;
+}@media (min-width: 640px) {
+
+  .sm\:min-h-\[350px\] {
+    min-height: 350px;
+  }
+
+  .sm\:w-auto {
+    width: auto;
+  }
+
+  .sm\:flex-none {
+    flex: none;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:flex-row {
+    flex-direction: row;
+  }
+
+  .sm\:space-x-2 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+    margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)));
+  }
+
+  .sm\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\:p-8 {
+    padding: 2rem;
+  }
+
+  .sm\:px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}@media (min-width: 768px) {
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}@media (min-width: 1024px) {
+
+  .lg\:col-span-1 {
+    grid-column: span 1 / span 1;
+  }
+
+  .lg\:col-span-3 {
+    grid-column: span 3 / span 3;
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .lg\:p-8 {
+    padding: 2rem;
+  }
+
+  .lg\:px-8 {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col font-sans"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-emerald-700 via-teal-800 to-indigo-900 text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center space-x-3">
+        <div class="p-2 bg-emerald-500/20 rounded-xl backdrop-blur-sm border border-emerald-400/30">
+          <svg class="w-6 h-6 text-emerald-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight">Theo's Finance Test Prep</h1>
+          <p class="text-xs text-emerald-200">Personal Finance • Intro to Credit & Cards</p>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex items-center space-x-1 sm:space-x-2 bg-slate-900/40 p-1 rounded-xl backdrop-blur-md border border-white/10 text-sm font-medium">
+        <button id="nav-quiz" onclick="switchTab('quiz')" class="px-3.5 py-1.5 rounded-lg transition-all flex items-center space-x-1.5 bg-emerald-500 text-white shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          <span>Practice Exam (50 Qs)</span>
+        </button>
+        <button id="nav-flashcards" onclick="switchTab('flashcards')" class="px-3.5 py-1.5 rounded-lg transition-all flex items-center space-x-1.5 text-slate-200 hover:text-white hover:bg-white/10">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+          <span>Flashcards (28 Terms)</span>
+        </button>
+        <button id="nav-guide" onclick="switchTab('guide')" class="px-3.5 py-1.5 rounded-lg transition-all flex items-center space-x-1.5 text-slate-200 hover:text-white hover:bg-white/10">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          <span>Study Guide &amp; Tools</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- ==================== TAB 1: PRACTICE EXAM ==================== -->
+    <section id="section-quiz" class="space-y-6">
+      <!-- Exam Control Bar -->
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Filter Topic:</span>
+          <div class="inline-flex rounded-lg border border-slate-200 p-0.5 bg-slate-50 text-xs font-medium">
+            <button onclick="setFilter('all')" id="filter-all" class="px-3 py-1.5 rounded-md bg-white text-emerald-700 shadow-sm font-semibold">All (50)</button>
+            <button onclick="setFilter('lesson1')" id="filter-lesson1" class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900">Lesson 1: Credit (15)</button>
+            <button onclick="setFilter('lesson2')" id="filter-lesson2" class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900">Lesson 2: Young Adults (17)</button>
+            <button onclick="setFilter('lesson3')" id="filter-lesson3" class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900">Lesson 3: Wise Usage (18)</button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 text-xs">
+          <label class="flex items-center gap-2 cursor-pointer bg-slate-100 hover:bg-slate-200/80 px-3 py-1.5 rounded-lg border border-slate-200 transition">
+            <input type="checkbox" id="toggle-instant-feedback" checked class="rounded text-emerald-600 focus:ring-emerald-500">
+            <span class="font-medium text-slate-700">Study Mode (Instant Feedback)</span>
+          </label>
+          <button onclick="resetExam()" class="px-3 py-1.5 text-slate-600 hover:text-rose-600 hover:bg-rose-50 border border-slate-200 rounded-lg font-medium transition flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            Reset Test
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Quiz Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+        <!-- Question Box (Col 3) -->
+        <div class="lg:col-span-3 space-y-4">
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 relative">
+            <!-- Progress Bar -->
+            <div class="mb-5">
+              <div class="flex justify-between items-center text-xs font-semibold text-slate-500 mb-1.5">
+                <span id="quiz-question-counter">Question 1 of 50</span>
+                <span id="quiz-answered-badge" class="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">0 Answered</span>
+              </div>
+              <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                <div id="quiz-progress-bar" class="bg-gradient-to-r from-emerald-500 to-indigo-600 h-2 rounded-full transition-all duration-300" style="width: 2%;"></div>
+              </div>
+            </div>
+
+            <!-- Question Metadata -->
+            <div class="flex items-center justify-between mb-3">
+              <span id="question-lesson-badge" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-indigo-50 text-indigo-700 border border-indigo-100">
+                Lesson 1
+              </span>
+              <button onclick="toggleBookmarkCurrent()" id="btn-bookmark" class="text-slate-400 hover:text-amber-500 flex items-center gap-1 text-xs font-medium transition">
+                <svg id="bookmark-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                </svg>
+                <span id="bookmark-text">Bookmark</span>
+              </button>
+            </div>
+
+            <!-- Question Text -->
+            <h2 id="question-text" class="text-lg sm:text-xl font-bold text-slate-900 leading-snug mb-6">
+              Loading question...
+            </h2>
+
+            <!-- Options Container -->
+            <div id="options-container" class="space-y-3 mb-6">
+              <!-- Dynamically populated -->
+            </div>
+
+            <!-- Explanation & Rationale Card -->
+            <div id="explanation-box" class="hidden p-4 rounded-xl border text-sm transition-all duration-200 mb-6">
+              <!-- Explanation content -->
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+              <button onclick="prevQuestion()" id="btn-prev" class="px-4 py-2 text-sm font-semibold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-xl transition flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                Previous
+              </button>
+              <div class="flex items-center gap-2">
+                <button onclick="nextQuestion()" id="btn-next" class="px-5 py-2 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-sm transition flex items-center gap-1.5">
+                  <span>Next Question</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+                <button onclick="submitExam()" id="btn-submit-exam" class="hidden px-5 py-2 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-sm transition flex items-center gap-1.5">
+                  Finish &amp; Score Test
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Question Map (Col 1) -->
+        <div class="lg:col-span-1 space-y-4">
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+            <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center justify-between">
+              <span>Question Navigator</span>
+              <span id="nav-score-display" class="text-xs font-semibold text-emerald-600">0/50</span>
+            </h3>
+
+            <!-- Legend -->
+            <div class="grid grid-cols-2 gap-2 text-[11px] text-slate-500 mb-4 pb-3 border-b border-slate-100">
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200"></span> Unanswered</div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span> Current</div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Correct</div>
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Incorrect</div>
+            </div>
+
+            <!-- Grid of Question Buttons -->
+            <div id="question-navigator-grid" class="grid grid-cols-5 gap-2 max-h-[360px] overflow-y-auto pr-1 custom-scrollbar">
+              <!-- Dynamically populated -->
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-col gap-2">
+              <button onclick="submitExam()" class="w-full py-2 bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs rounded-xl shadow transition">
+                View Full Score Report
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Score Report Modal / Section -->
+      <div id="score-report-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[90vh] overflow-y-auto custom-scrollbar">
+          <div class="text-center mb-6">
+            <div id="report-grade-badge" class="w-20 h-20 rounded-full mx-auto flex items-center justify-center text-3xl font-extrabold text-white shadow-lg mb-3 bg-emerald-600">
+              A
+            </div>
+            <h2 class="text-2xl font-bold text-slate-900" id="report-title">Great Job, Theo!</h2>
+            <p class="text-sm text-slate-500 mt-1" id="report-subtitle">You have completed the finance practice test.</p>
+          </div>
+
+          <!-- Score Metrics -->
+          <div class="grid grid-cols-3 gap-3 mb-6 text-center">
+            <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+              <div class="text-2xl font-black text-slate-800" id="report-score-fraction">0/50</div>
+              <div class="text-xs font-semibold text-slate-500 uppercase">Correct</div>
+            </div>
+            <div class="p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+              <div class="text-2xl font-black text-emerald-700" id="report-percentage">0%</div>
+              <div class="text-xs font-semibold text-emerald-600 uppercase">Percentage</div>
+            </div>
+            <div class="p-4 bg-indigo-50 rounded-2xl border border-indigo-100">
+              <div class="text-2xl font-black text-indigo-700" id="report-mastery-level">Master</div>
+              <div class="text-xs font-semibold text-indigo-600 uppercase">Readiness</div>
+            </div>
+          </div>
+
+          <!-- Topic Breakdown -->
+          <div class="space-y-3 mb-6 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-600">Performance By Lesson</h4>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1">
+                <span>Lesson 1: Intro to Credit</span>
+                <span id="report-l1-stat" class="font-bold">0/15</span>
+              </div>
+              <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                <div id="report-l1-bar" class="bg-emerald-500 h-full rounded-full" style="width: 0%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1">
+                <span>Lesson 2: Young Adults &amp; Cards</span>
+                <span id="report-l2-stat" class="font-bold">0/17</span>
+              </div>
+              <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                <div id="report-l2-bar" class="bg-teal-500 h-full rounded-full" style="width: 0%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-medium mb-1">
+                <span>Lesson 3: Using Cards Wisely</span>
+                <span id="report-l3-stat" class="font-bold">0/18</span>
+              </div>
+              <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                <div id="report-l3-bar" class="bg-indigo-500 h-full rounded-full" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-3">
+            <button onclick="closeReportModal()" class="flex-1 py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold rounded-xl transition text-sm">
+              Review Questions
+            </button>
+            <button onclick="resetExam(); closeReportModal();" class="flex-1 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition text-sm shadow">
+              Retake Entire Test
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FLASHCARDS ==================== -->
+    <section id="section-flashcards" class="hidden space-y-6">
+      <div class="max-w-3xl mx-auto space-y-6">
+        <!-- Deck Stats & Header -->
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Vocabulary Mastery Deck</h2>
+            <p class="text-xs text-slate-500">28 Essential Credit &amp; Debt Terms for Theo</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="shuffleFlashcards()" class="px-3 py-1.5 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+              Shuffle Deck
+            </button>
+            <button onclick="resetFlashcardMastery()" class="px-3 py-1.5 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition">
+              Reset Progress
+            </button>
+          </div>
+        </div>
+
+        <!-- Mastery Counts -->
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm">
+            <span class="block text-xl font-bold text-slate-800" id="card-total-stat">28</span>
+            <span class="text-[11px] uppercase font-semibold text-slate-400">Total Terms</span>
+          </div>
+          <div class="bg-emerald-50 p-3 rounded-xl border border-emerald-100 shadow-sm">
+            <span class="block text-xl font-bold text-emerald-700" id="card-mastered-stat">0</span>
+            <span class="text-[11px] uppercase font-semibold text-emerald-600">Mastered</span>
+          </div>
+          <div class="bg-amber-50 p-3 rounded-xl border border-amber-100 shadow-sm">
+            <span class="block text-xl font-bold text-amber-700" id="card-learning-stat">28</span>
+            <span class="text-[11px] uppercase font-semibold text-amber-600">To Review</span>
+          </div>
+        </div>
+
+        <!-- 3D Flip Flashcard -->
+        <div class="perspective-1000 w-full min-h-[320px] sm:min-h-[350px] cursor-pointer" onclick="flipCurrentCard()">
+          <div id="flashcard-element" class="relative w-full h-full min-h-[320px] sm:min-h-[350px] rounded-3xl transform-style-3d transition-transform duration-500 shadow-xl border border-slate-200">
+            <!-- Front Face -->
+            <div class="absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br from-white to-slate-50 rounded-3xl p-8 flex flex-col justify-between border-2 border-slate-200/80">
+              <div class="flex justify-between items-center text-xs font-semibold text-slate-400">
+                <span id="card-index-indicator" class="bg-slate-100 px-3 py-1 rounded-full text-slate-600">Card 1 of 28</span>
+                <span class="flex items-center gap-1 text-emerald-600">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/></svg>
+                  Click or Space to Flip
+                </span>
+              </div>
+              <div class="text-center my-auto px-4">
+                <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 rounded-full text-xs font-bold uppercase tracking-wider mb-4">Finance Vocabulary</span>
+                <h3 id="card-front-term" class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Annual Fee</h3>
+                <p class="text-xs text-slate-400 mt-3">What is the exact definition and importance?</p>
+              </div>
+              <div class="text-center text-xs font-medium text-slate-400">
+                Tap card to reveal definition
+              </div>
+            </div>
+
+            <!-- Back Face -->
+            <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br from-slate-900 to-indigo-950 text-white rounded-3xl p-8 flex flex-col justify-between border-2 border-indigo-700/50">
+              <div class="flex justify-between items-center text-xs font-semibold text-indigo-300">
+                <span id="card-back-term-title" class="font-bold uppercase tracking-wider">Annual Fee</span>
+                <span class="bg-indigo-800/60 px-2.5 py-0.5 rounded-full text-indigo-200">Definition</span>
+              </div>
+              <div class="my-auto px-2 space-y-4">
+                <p id="card-back-definition" class="text-lg sm:text-xl font-medium leading-relaxed text-slate-100">
+                  A yearly fee that may be charged for having a credit card, independent of how you use the card.
+                </p>
+                <div id="card-back-tip" class="p-3 bg-white/10 rounded-xl text-xs text-indigo-200 border border-white/10">
+                  <strong class="text-emerald-300">Exam Note:</strong> Listed in the Schumer box; can be avoided by picking a no-annual-fee card!
+                </div>
+              </div>
+              <div class="text-center text-xs text-indigo-400">
+                Click again to flip back
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls & Mastery Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <div class="flex items-center gap-2">
+            <button onclick="prevFlashcard()" class="p-3 bg-white hover:bg-slate-100 text-slate-700 rounded-2xl border border-slate-200 shadow-sm transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button onclick="nextFlashcard()" class="p-3 bg-white hover:bg-slate-100 text-slate-700 rounded-2xl border border-slate-200 shadow-sm transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+            <span class="text-xs text-slate-400 font-medium ml-2">Keys: Left / Right arrows</span>
+          </div>
+
+          <div class="flex items-center gap-2 w-full sm:w-auto">
+            <button onclick="markCurrentCard(false)" class="flex-1 sm:flex-none px-4 py-2.5 bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 rounded-xl font-semibold text-xs transition flex items-center justify-center gap-1.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Still Learning
+            </button>
+            <button onclick="markCurrentCard(true)" class="flex-1 sm:flex-none px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-semibold text-xs shadow transition flex items-center justify-center gap-1.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Mastered!
+            </button>
+          </div>
+        </div>
+
+        <!-- Term Directory / Search Table -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 mt-8">
+          <div class="flex justify-between items-center mb-4">
+            <h3 class="text-sm font-bold text-slate-900">Vocabulary Glossary List (28 Terms)</h3>
+            <span class="text-xs text-slate-400">Click any term to load on flashcard</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 max-h-60 overflow-y-auto pr-1 custom-scrollbar text-xs">
+            <!-- Populated via JS -->
+            <div id="vocabulary-directory" class="contents"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: STUDY GUIDE & TOOLS ==================== -->
+    <section id="section-guide" class="hidden space-y-8">
+      <!-- Interactive Financial Calculators -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Net Worth Interactive Widget -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <div class="flex items-center space-x-3 mb-4">
+            <div class="p-2 bg-emerald-100 text-emerald-700 rounded-xl">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900">Net Worth Calculator Widget</h3>
+              <p class="text-xs text-slate-500">Net Worth = Total Assets − Total Liabilities</p>
+            </div>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Total Assets (Savings, Car Value, Cash) ($):</label>
+              <input type="number" id="calc-assets" value="15000" oninput="calculateNetWorthTool()" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:ring-emerald-500 focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Total Liabilities (Auto Loan, Credit Card Balance) ($):</label>
+              <input type="number" id="calc-liabilities" value="5000" oninput="calculateNetWorthTool()" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:ring-emerald-500 focus:border-emerald-500">
+            </div>
+            <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-100 flex justify-between items-center">
+              <span class="font-semibold text-emerald-800">Calculated Net Worth:</span>
+              <span id="calc-networth-result" class="text-base font-extrabold text-emerald-700">$10,000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Available Credit Interactive Widget -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <div class="flex items-center space-x-3 mb-4">
+            <div class="p-2 bg-indigo-100 text-indigo-700 rounded-xl">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900">Available Credit Calculator</h3>
+              <p class="text-xs text-slate-500">Available Credit = Credit Limit − Current Balance</p>
+            </div>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Credit Limit ($):</label>
+              <input type="number" id="calc-limit" value="2500" oninput="calculateAvailableCreditTool()" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+            <div>
+              <label class="block font-semibold text-slate-700 mb-1">Current Balance Owed ($):</label>
+              <input type="number" id="calc-balance" value="850" oninput="calculateAvailableCreditTool()" class="w-full px-3 py-2 border border-slate-200 rounded-lg focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+            <div class="p-3 bg-indigo-50 rounded-xl border border-indigo-100 flex justify-between items-center">
+              <span class="font-semibold text-indigo-800">Available Spending Power:</span>
+              <span id="calc-available-result" class="text-base font-extrabold text-indigo-700">$1,650</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Study Guide Chapters -->
+      <div class="space-y-6">
+        <!-- Lesson 1 Card -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="px-3 py-1 bg-emerald-100 text-emerald-800 rounded-full font-bold text-xs uppercase tracking-wider">Lesson 1</span>
+            <h3 class="text-xl font-bold text-slate-900">Intro to Credit Fundamentals</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-700">
+            <div class="space-y-3">
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">1. Three Components of Lines of Credit:</h4>
+                <ul class="list-disc list-inside space-y-1 text-xs">
+                  <li><strong>Principal:</strong> The original dollar sum of money borrowed or loaned.</li>
+                  <li><strong>Interest Rate:</strong> The percentage charged periodically for borrowing the principal.</li>
+                  <li><strong>Term:</strong> The total agreed duration of time you have to repay the balance in full.</li>
+                </ul>
+              </div>
+
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">2. Secured vs. Unsecured Debt:</h4>
+                <p class="text-xs leading-relaxed">
+                  <strong>Secured Debt</strong> is backed by collateral (e.g., auto loan secured by the car, mortgage secured by the house). Lenders face less risk because if the borrower defaults, the lender legally seizes the asset.<br>
+                  <strong>Unsecured Debt</strong> has no collateral backing (e.g., standard credit cards, student loans). The lender relies solely on your promise and credit score to repay.
+                </p>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">3. Installment vs. Revolving Credit:</h4>
+                <p class="text-xs leading-relaxed">
+                  <strong>Installment:</strong> Fixed loan amount borrowed upfront, repaid in equal monthly payments over a set term (e.g., 60-month auto loan, mortgage).<br>
+                  <strong>Revolving:</strong> Open line of credit you can borrow repeatedly up to a maximum limit; monthly payments vary based on balance (e.g., credit cards).
+                </p>
+              </div>
+
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">4. Fixed vs. Variable Rates:</h4>
+                <p class="text-xs leading-relaxed">
+                  <strong>Fixed Rate:</strong> Interest rate never changes during the loan term; payments remain predictable.<br>
+                  <strong>Variable Rate:</strong> Rate can adjust up or down depending on benchmark rates (like the Prime Rate), making future payments unpredictable.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lesson 2 Card -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="px-3 py-1 bg-teal-100 text-teal-800 rounded-full font-bold text-xs uppercase tracking-wider">Lesson 2</span>
+            <h3 class="text-xl font-bold text-slate-900">Young People &amp; Credit Cards</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-700">
+            <div class="space-y-3">
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">Debit vs. Prepaid vs. Credit Cards:</h4>
+                <ul class="list-disc list-inside space-y-1 text-xs">
+                  <li><strong>Debit Card:</strong> Linked directly to your checking account; uses your own existing money. Does not build credit.</li>
+                  <li><strong>Prepaid Debit:</strong> Loaded with a set amount of cash beforehand. No bank account or credit check required; does not build credit.</li>
+                  <li><strong>Credit Card:</strong> Short-term loan from a bank up to a credit limit. Builds credit history if paid on time.</li>
+                </ul>
+              </div>
+
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">4 Ways for Young Adults Under 21 to Get a Card:</h4>
+                <ol class="list-decimal list-inside space-y-1 text-xs">
+                  <li>Become an <strong>Authorized User</strong> on a parent's credit card.</li>
+                  <li>Apply with an adult <strong>Co-Signer</strong> who takes legal liability.</li>
+                  <li>Prove <strong>Independent Verifiable Income</strong> (CARD Act requirement).</li>
+                  <li>Open a <strong>Secured Credit Card</strong> using an upfront security deposit.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <!-- Schumer Box Infographic -->
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
+                <h4 class="font-bold text-slate-900 mb-1 flex items-center justify-between">
+                  <span>The Schumer Box</span>
+                  <span class="text-[10px] bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded font-mono">Federal Law</span>
+                </h4>
+                <p class="text-xs text-slate-600 mb-2">A standardized summary table required in all credit card agreements detailing rates &amp; fees:</p>
+                <div class="border border-slate-300 rounded text-[11px] overflow-hidden bg-white">
+                  <div class="grid grid-cols-2 bg-slate-100 border-b border-slate-300 p-1.5 font-bold">
+                    <span>Item</span>
+                    <span>Typical Disclosure</span>
+                  </div>
+                  <div class="grid grid-cols-2 border-b border-slate-200 p-1.5">
+                    <span class="font-medium">Purchase APR</span>
+                    <span>18.99% – 26.99% (Variable)</span>
+                  </div>
+                  <div class="grid grid-cols-2 border-b border-slate-200 p-1.5">
+                    <span class="font-medium">Grace Period</span>
+                    <span>At least 21 to 25 days</span>
+                  </div>
+                  <div class="grid grid-cols-2 border-b border-slate-200 p-1.5">
+                    <span class="font-medium">Annual Fee</span>
+                    <span>$0 to $95+</span>
+                  </div>
+                  <div class="grid grid-cols-2 p-1.5">
+                    <span class="font-medium">Penalty APR &amp; Fee</span>
+                    <span>Up to 29.99% APR &amp; up to $40 fee</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">Secured Credit Cards:</h4>
+                <p class="text-xs leading-relaxed">
+                  The cardholder deposits cash (e.g. $200–$500) which serves as collateral and becomes their credit limit. It provides zero risk to the issuer, making it accessible to individuals with no credit history, while reporting monthly payments to credit bureaus.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lesson 3 Card -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="px-3 py-1 bg-indigo-100 text-indigo-800 rounded-full font-bold text-xs uppercase tracking-wider">Lesson 3</span>
+            <h3 class="text-xl font-bold text-slate-900">Using Credit Cards Wisely &amp; Debt Psychology</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-700">
+            <div class="space-y-3">
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">How Credit Card Billing Works:</h4>
+                <p class="text-xs leading-relaxed">
+                  During a ~30-day billing cycle, charges accumulate. At the end, a <strong>Statement</strong> is generated showing your Statement Balance, Minimum Payment Due, and Payment Due Date. You have a ~21-day <strong>Grace Period</strong> between statement closing and the due date.
+                </p>
+              </div>
+
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">Avoiding vs. Minimizing Interest:</h4>
+                <p class="text-xs leading-relaxed">
+                  <strong>To avoid 100% of interest:</strong> Pay the full Statement Balance every single month on or before the due date.<br>
+                  <strong>The Minimum Payment Trap:</strong> Paying only the minimum prevents late fees, but maximizes interest charges and extends repayment for years.
+                </p>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                <h4 class="font-bold text-slate-900 mb-1">Why Debt Perceptions Differ Between People:</h4>
+                <p class="text-xs leading-relaxed">
+                  Two people with the exact same $5,000 credit card debt can feel completely different about it because of:
+                </p>
+                <ul class="list-disc list-inside space-y-1 text-xs mt-1">
+                  <li><strong>Income &amp; Cash Flow:</strong> High earners can clear $5,000 quickly; low earners struggle.</li>
+                  <li><strong>Emergency Savings:</strong> A person with $30,000 in savings feels safe; someone with $0 feels panicked.</li>
+                  <li><strong>Job Security &amp; Risk Tolerance:</strong> Stability shapes psychological comfort.</li>
+                  <li><strong>Upbringing &amp; Financial Literacy:</strong> Attitudes toward debt are heavily influenced by family experience.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-4 mt-8">
+    <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500">
+      Personal Finance Test Preparation • Master Credit, Cards, and Debt Concepts • Built for Theo
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // --- 28 VOCABULARY TERMS DATA ---
+    const vocabularyList = [
+      {
+        id: 1,
+        term: "Annual Fee",
+        definition: "A yearly fee that may be charged for having a credit card, independent of how you use the card.",
+        examTip: "Always check the Schumer Box for this fee; many student/beginner cards charge $0."
+      },
+      {
+        id: 2,
+        term: "Annual Percentage Rate (APR)",
+        definition: "Cost of borrowing expressed as a yearly percentage, usually refers to credit card debt.",
+        examTip: "Credit cards often feature multiple APRs (purchase APR, cash advance APR, penalty APR)."
+      },
+      {
+        id: 3,
+        term: "Authorized User",
+        definition: "A person who has permission to use and/or carry another person's credit card, but isn't legally responsible for paying the bill.",
+        examTip: "A prime way for teens under 21 to build credit safely through their parents' account."
+      },
+      {
+        id: 4,
+        term: "Balance Transfer",
+        definition: "The act of transferring debt from one credit card account to another, usually for a fee.",
+        examTip: "Often done to secure a lower introductory APR, but usually carries a 3% to 5% balance transfer fee."
+      },
+      {
+        id: 5,
+        term: "Cash Advance",
+        definition: "A credit card service that allows cardholders to withdraw a certain amount of cash, either through an ATM or directly from a bank, typically at a high interest rate or for a fee.",
+        examTip: "Cash advances usually have NO grace period—interest begins accruing the moment money is withdrawn."
+      },
+      {
+        id: 6,
+        term: "Cash Back",
+        definition: "A credit card benefit that pays the cardholder a small percentage of their net expenditures, often in cash, payment toward their balance, reward points, travel miles, or gift cards.",
+        examTip: "Only truly beneficial if you pay your monthly statement balance in full to avoid interest."
+      },
+      {
+        id: 7,
+        term: "Collateral",
+        definition: "Something of value pledged as security for repayment of a loan, to be forfeited in the event of a default.",
+        examTip: "Examples: A car for an auto loan, a home for a mortgage, cash for a secured card."
+      },
+      {
+        id: 8,
+        term: "Co-Signer",
+        definition: "Someone who legally agrees to take responsibility for a person's debt if they cannot repay it.",
+        examTip: "Unlike an authorized user, a co-signer is legally on the hook if the primary borrower stops paying."
+      },
+      {
+        id: 9,
+        term: "Credit Card Agreement",
+        definition: "A contract that outlines the terms and conditions for using your credit card.",
+        examTip: "Legally binding agreement that includes the mandated Schumer Box disclosures."
+      },
+      {
+        id: 10,
+        term: "Credit Card",
+        definition: "A plastic card that allows you to make purchases now with borrowed money, which then you must repay to the lender in one lump sum or in monthly payments with interest.",
+        examTip: "Represents revolving, unsecured credit (unless it is a secured card)."
+      },
+      {
+        id: 11,
+        term: "Credit Limit",
+        definition: "The maximum amount that may be borrowed on a credit card.",
+        examTip: "Available Credit = Credit Limit minus Current Balance."
+      },
+      {
+        id: 12,
+        term: "Default",
+        definition: "Long-term failure to pay back a loan/borrowed credit.",
+        examTip: "Triggers severe credit score drops, collections, forfeiture of collateral, and legal action."
+      },
+      {
+        id: 13,
+        term: "Fixed-Rate Loan",
+        definition: "A loan with an interest rate that does not change over the life of the loan.",
+        examTip: "Provides predictable monthly payments (e.g. 30-year fixed home mortgage)."
+      },
+      {
+        id: 14,
+        term: "Grace Period",
+        definition: "The number of days between a borrower's statement date and when payment is due, often without accruing interest.",
+        examTip: "Federal law mandates at least 21 days; paying the full statement balance keeps this interest-free."
+      },
+      {
+        id: 15,
+        term: "Interest",
+        definition: "The amount you owe as the cost of borrowing money.",
+        examTip: "The fee paid to the lender in exchange for using their capital."
+      },
+      {
+        id: 16,
+        term: "Introductory APR",
+        definition: "The typically low rate charged during the introductory period after a credit account is opened, after which the regular, typically higher, APR will apply.",
+        examTip: "Also known as a 'teaser rate'; cardholders must pay close attention to the expiration date."
+      },
+      {
+        id: 17,
+        term: "Joint Account",
+        definition: "A bank or credit account that is shared between two or more individuals which allows everyone named on the account to access the funds.",
+        examTip: "All account holders share equal responsibility for paying any debt incurred."
+      },
+      {
+        id: 18,
+        term: "Late Payment Fee",
+        definition: "A fee charged if your payment is received after the due date.",
+        examTip: "Can be as high as $30-$40, and being over 30 days late also damages your credit report."
+      },
+      {
+        id: 19,
+        term: "Minimum Payment",
+        definition: "The smallest amount of a credit card bill that a credit card holder must pay during a billing cycle to remain in good standing with the lender.",
+        examTip: "Paying only this avoids late fees but leaves the remaining balance accruing compound interest."
+      },
+      {
+        id: 20,
+        term: "Penalty APR",
+        definition: "A higher interest rate triggered by being late with or missing a credit card payment.",
+        examTip: "Can soar up to 29.99% and apply to both past balances and future purchases."
+      },
+      {
+        id: 21,
+        term: "Revolving Credit",
+        definition: "Open line of credit that can be used for any purchases as long as you are under the limit and that's payments vary monthly based on size of the debt.",
+        examTip: "Contrasts with installment credit where the loan balance and payments are fixed."
+      },
+      {
+        id: 22,
+        term: "Schumer Box",
+        definition: "A standard table that legally must appear in a credit card agreement showing basic information about the card's rates and fees.",
+        examTip: "Created by Senator Charles Schumer to ensure clear, transparent disclosures."
+      },
+      {
+        id: 23,
+        term: "Secured Credit Card",
+        definition: "A type of credit card that requires the borrower to pay the company a fixed, up-front amount of money as collateral, which becomes the credit limit of the card, thereby making it low-risk to the credit card company.",
+        examTip: "Top recommendation for teens/young adults with zero credit history."
+      },
+      {
+        id: 24,
+        term: "Secured Debt",
+        definition: "Debt that is backed up by collateral in case the borrower defaults.",
+        examTip: "Lower risk to lenders, which generally translates to lower interest rates."
+      },
+      {
+        id: 25,
+        term: "Statement",
+        definition: "A monthly record of your account transactions provided by your credit card company electronically or on paper.",
+        examTip: "Shows the statement balance, minimum payment due, due date, and payment history."
+      },
+      {
+        id: 26,
+        term: "Term",
+        definition: "The amount of time you have to repay your loan.",
+        examTip: "A longer term reduces monthly payments but significantly increases total lifetime interest paid."
+      },
+      {
+        id: 27,
+        term: "Unsecured Debt",
+        definition: "Debt that is not backed by collateral.",
+        examTip: "Higher risk to lenders; includes student loans, medical bills, and traditional credit cards."
+      },
+      {
+        id: 28,
+        term: "Variable-Rate Loan",
+        definition: "A loan for which the interest rate can adjust both up or down over the life of the loan.",
+        examTip: "Typically pegged to an economic benchmark like the U.S. Prime Rate."
+      }
+    ];
+
+    // --- 50 MULTIPLE CHOICE QUESTIONS ---
+    const quizQuestions = [
+      // LESSON 1: QUESTIONS 1 - 15
+      {
+        id: 1,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "What is the 'principal' of a loan or line of credit?",
+        options: [
+          "The percentage fee charged each month by the bank",
+          "The original amount of money borrowed before interest",
+          "The total duration of time agreed upon to repay the debt",
+          "The cash deposit held as collateral by the lender"
+        ],
+        correct: 1,
+        explanation: "The principal is the initial sum of money borrowed or loaned, excluding interest or additional finance charges."
+      },
+      {
+        id: 2,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Why are secured loans considered substantially less risky for a lender compared to unsecured loans?",
+        options: [
+          "Secured loans have shorter grace periods mandated by federal law",
+          "Secured loans are backed by collateral that the lender can legally seize upon default",
+          "Borrowers of secured loans are not legally obligated to pay interest",
+          "Secured loans are always backed by the federal government"
+        ],
+        correct: 1,
+        explanation: "Secured debt is backed by a specific pledged asset (collateral). If the borrower fails to repay (defaults), the lender has the legal right to take ownership of the collateral to recover their losses."
+      },
+      {
+        id: 3,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Which of the following describes an 'Installment Loan'?",
+        options: [
+          "An open credit line where you borrow and repay as often as you want",
+          "A loan with a set amount borrowed upfront and repaid in regular equal payments over a fixed term",
+          "A credit card that requires an upfront cash deposit equal to your limit",
+          "An emergency loan with an interest rate that adjusts daily"
+        ],
+        correct: 1,
+        explanation: "Installment credit involves borrowing a predetermined lump sum and making fixed, scheduled payments (installments) until the debt is paid off by the end of the term (e.g., auto loan or mortgage)."
+      },
+      {
+        id: 4,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Which of the following is the best example of 'Revolving Credit'?",
+        options: [
+          "A 30-year fixed home mortgage",
+          "A 48-month auto financing loan",
+          "A standard credit card",
+          "A federal subsidized undergraduate student loan"
+        ],
+        correct: 2,
+        explanation: "A credit card is revolving credit because you are given a maximum credit limit, you can borrow against it repeatedly, and your monthly required payment fluctuates based on your balance."
+      },
+      {
+        id: 5,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Which of the following pairs correctly illustrates Secured Debt vs. Unsecured Debt?",
+        options: [
+          "Auto Loan (Secured) vs. Credit Card Debt (Unsecured)",
+          "Credit Card (Secured) vs. Home Mortgage (Unsecured)",
+          "Student Loan (Secured) vs. Auto Loan (Unsecured)",
+          "Medical Bill (Secured) vs. Pawn Shop Loan (Unsecured)"
+        ],
+        correct: 0,
+        explanation: "An auto loan is secured by the vehicle itself. A traditional credit card balance has no physical collateral pledged, making it unsecured."
+      },
+      {
+        id: 6,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "What is the primary difference between a Fixed-Rate Loan and a Variable-Rate Loan?",
+        options: [
+          "A fixed-rate loan has no interest charges, while a variable-rate loan does",
+          "A fixed-rate loan's interest rate stays constant, while a variable-rate loan's rate can adjust up or down",
+          "A fixed-rate loan requires collateral, while a variable-rate loan never requires collateral",
+          "A fixed-rate loan has no fixed repayment term, while a variable loan has a 10-year term"
+        ],
+        correct: 1,
+        explanation: "Fixed-rate loans guarantee the same interest rate for the entire lifespan of the loan. Variable-rate loans fluctuate based on broader economic interest rate indices."
+      },
+      {
+        id: 7,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "How is an individual's 'Net Worth' calculated?",
+        options: [
+          "Total Monthly Income minus Total Monthly Expenses",
+          "Total Credit Limit minus Total Credit Card Balances",
+          "Total Assets minus Total Liabilities",
+          "Total Bank Account Balance plus Annual Gross Salary"
+        ],
+        correct: 2,
+        explanation: "Net Worth is the fundamental measure of financial health, calculated as: Assets (everything you own of value) minus Liabilities (everything you owe to others)."
+      },
+      {
+        id: 8,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Theo has $3,000 in a savings account and a car valued at $10,000. He owes $4,000 on his car loan and has a $1,000 credit card balance. What is Theo's Net Worth?",
+        options: [
+          "$13,000",
+          "$8,000",
+          "$5,000",
+          "$18,000"
+        ],
+        correct: 1,
+        explanation: "Assets = $3,000 + $10,000 = $13,000. Liabilities = $4,000 + $1,000 = $5,000. Net Worth = Assets ($13,000) - Liabilities ($5,000) = $8,000."
+      },
+      {
+        id: 9,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "If Marcus uses $500 from his checking account to pay off $500 of his credit card debt, how does his Net Worth change?",
+        options: [
+          "His Net Worth increases by $500",
+          "His Net Worth decreases by $500",
+          "His Net Worth remains completely unchanged",
+          "His Net Worth doubles"
+        ],
+        correct: 2,
+        explanation: "Assets decrease by $500 (less cash in checking) and Liabilities decrease by $500 (less debt). Because both decrease by the exact same amount, Net Worth remains unchanged ($Assets - Liabilities$ stays equal)."
+      },
+      {
+        id: 10,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "What does the 'term' of a loan refer to?",
+        options: [
+          "The interest rate charged per calendar quarter",
+          "The amount of time you have to repay the loan",
+          "The legal penalties outlined for default",
+          "The down payment required at loan origination"
+        ],
+        correct: 1,
+        explanation: "The term is the designated duration of time the borrower has to repay the loan in full (e.g., a 3-year, 5-year, or 30-year term)."
+      },
+      {
+        id: 11,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "When comparing a 3-year auto loan to a 5-year auto loan for the exact same principal and interest rate, the 5-year loan will have:",
+        options: [
+          "Lower monthly payments and lower total interest paid over the life of the loan",
+          "Higher monthly payments and higher total interest paid over the life of the loan",
+          "Lower monthly payments but higher total interest paid over the life of the loan",
+          "Identical monthly payments and identical total interest paid"
+        ],
+        correct: 2,
+        explanation: "Stretching the loan over a longer term (5 years vs 3 years) lowers the individual monthly payment, but because interest accumulates for two extra years, the total cost of borrowing is much higher."
+      },
+      {
+        id: 12,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Which of the following is a valid financial reason why a person might want or need credit?",
+        options: [
+          "To avoid ever having to pay for purchases",
+          "To finance major investments like a home or education that are difficult to pay in full upfront",
+          "To artificially inflate their bank checking account balance without repaying",
+          "Because using credit eliminates state and federal sales taxes"
+        ],
+        correct: 1,
+        explanation: "Credit allows consumers to make critical long-term life investments (such as higher education or purchasing a home) and manage emergencies, while building a documented payment history."
+      },
+      {
+        id: 13,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "What occurs if a borrower experiences 'Default' on a loan?",
+        options: [
+          "The borrower is automatically rewarded with a lower interest rate",
+          "The borrower has failed long-term to repay their loan, triggering serious legal and financial consequences",
+          "The lender forgives the entire remaining loan balance without penalty",
+          "The loan term is automatically extended by 10 years without interest"
+        ],
+        correct: 1,
+        explanation: "Default represents the prolonged failure to meet legal repayment obligations. It severely damages credit reports, triggers collections, and causes collateral repossession."
+      },
+      {
+        id: 14,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "Which of the following items is classified as a 'Liability' when computing net worth?",
+        options: [
+          "A retirement investment account",
+          "An outstanding medical bill",
+          "The fair market resale value of a computer",
+          "A paycheck that was just deposited"
+        ],
+        correct: 1,
+        explanation: "A liability is any debt or financial obligation owed to another party. An unpaid medical bill is a liability; cash, investments, and physical possessions are assets."
+      },
+      {
+        id: 15,
+        lesson: "Lesson 1: Intro to Credit",
+        lessonKey: "lesson1",
+        question: "If an individual has $4,000 in assets and $7,000 in liabilities, what is their financial status?",
+        options: [
+          "They have a positive net worth of $3,000",
+          "They have a negative net worth of -$3,000",
+          "They have a net worth of $0",
+          "Their net worth cannot be determined without knowing their APR"
+        ],
+        correct: 1,
+        explanation: "Net worth = Assets ($4,000) - Liabilities ($7,000) = -$3,000. When debts exceed assets, net worth is negative."
+      },
+
+      // LESSON 2: QUESTIONS 16 - 32
+      {
+        id: 16,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is the primary difference in money flow between a Debit Card and a Credit Card?",
+        options: [
+          "Debit cards borrow money from a bank that you repay monthly; credit cards deduct money instantly from checking",
+          "Debit cards withdraw money directly from your existing checking account; credit cards borrow money from the card issuer",
+          "Debit cards build your credit score faster than credit cards",
+          "Debit cards charge an annual percentage rate on every purchase; credit cards never charge interest"
+        ],
+        correct: 1,
+        explanation: "A debit card spends your own money directly out of your bank checking account. A credit card borrows money up to a credit limit from the bank, requiring repayment later."
+      },
+      {
+        id: 17,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "How does a Prepaid Debit Card differ from a standard Debit Card?",
+        options: [
+          "A prepaid debit card is linked directly to a checking account at a bank",
+          "A prepaid debit card is loaded with a set amount of cash beforehand and does not require a bank account",
+          "A prepaid debit card extends a line of credit and reports to credit bureaus",
+          "A prepaid debit card charges a penalty APR if you do not reload it monthly"
+        ],
+        correct: 1,
+        explanation: "Prepaid cards are not linked to a checking account; you load money onto them in advance. They do not involve borrowing or extending credit."
+      },
+      {
+        id: 18,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Does regularly spending money on a Prepaid Debit Card help Theo build his credit history?",
+        options: [
+          "Yes, because every card swipe is reported directly to the major credit bureaus",
+          "Yes, provided he loads at least $500 every month onto the card",
+          "No, because no credit is being extended or borrowed, so activity is not reported to credit bureaus",
+          "No, unless he pays an annual fee to the credit bureau directly"
+        ],
+        correct: 2,
+        explanation: "Prepaid debit cards do not build credit because you are spending your own pre-deposited money. No lender is extending credit, and transactions are not reported to credit reporting bureaus."
+      },
+      {
+        id: 19,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Under the Credit CARD Act of 2009, how can an 18-year-old student obtain a credit card in their own name without a co-signer?",
+        options: [
+          "By showing a valid high school diploma",
+          "By providing proof of independent, verifiable income sufficient to repay debt",
+          "By opening three separate checking accounts at the same bank",
+          "Students under 21 are completely banned from having credit cards under all circumstances"
+        ],
+        correct: 1,
+        explanation: "Federal law requires applicants under age 21 to either have an adult co-signer or provide proof of independent verifiable income showing they have the financial ability to repay debt."
+      },
+      {
+        id: 20,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is an 'Authorized User' on a credit card account?",
+        options: [
+          "A person who is legally and solely responsible for paying the entire credit card bill",
+          "A person given permission to carry and use the card, but who has no legal liability for paying the bill",
+          "A bank employee who audits the monthly transactions for fraudulent charges",
+          "A co-signer who must surrender collateral if the balance exceeds the credit limit"
+        ],
+        correct: 1,
+        explanation: "An authorized user gets a card with their name on it and can make purchases, but the primary account holder remains 100% legally liable for all payments."
+      },
+      {
+        id: 21,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Which of the following is a key difference between an Authorized User and a Co-Signer?",
+        options: [
+          "A co-signer is legally responsible for repaying the debt if the primary user fails to pay, while an authorized user is not",
+          "An authorized user must put down a cash deposit, while a co-signer does not",
+          "A co-signer receives a card to spend freely, while an authorized user cannot make purchases",
+          "An authorized user must be at least 25 years old by federal regulation"
+        ],
+        correct: 0,
+        explanation: "A co-signer signs the legal credit contract and is legally obligated to repay the full debt if the primary borrower defaults. Authorized users have zero legal obligation to make payments."
+      },
+      {
+        id: 22,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "How does a 'Secured Credit Card' work?",
+        options: [
+          "The card issuer holds your vehicle's physical title as security",
+          "You make an upfront refundable cash deposit that typically becomes your credit limit",
+          "The federal government insures the card balance against any missed payments",
+          "It is a debit card that locks your bank account if you overspend"
+        ],
+        correct: 1,
+        explanation: "With a secured card, you provide a cash security deposit (e.g., $300), which acts as collateral and sets your credit limit. If you fail to pay, the lender uses that deposit to cover the debt."
+      },
+      {
+        id: 23,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Why is a secured credit card considered an excellent tool for young adults starting out?",
+        options: [
+          "It never charges interest even if you carry a large balance from month to month",
+          "It is easy to qualify for with no prior credit history, and responsible use builds your credit report",
+          "The bank doubles your security deposit in cash after your first month of purchases",
+          "It provides unlimited cash advances with zero fees at any ATM"
+        ],
+        correct: 1,
+        explanation: "Because the deposit protects the lender from loss, secured cards have very low approval hurdles. As you make on-time monthly payments, the issuer reports this positive history to credit bureaus."
+      },
+      {
+        id: 24,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is a 'Schumer Box'?",
+        options: [
+          "A lockbox provided by banks to protect physical credit cards from theft",
+          "A standardized legal disclosure table outlining key rates, grace periods, and fees for a credit card",
+          "A formula used by credit bureaus to calculate your three-digit credit score",
+          "A monthly statement envelope used to mail cash payments to the card issuer"
+        ],
+        correct: 1,
+        explanation: "Named after Senator Charles Schumer, the Schumer Box is a legally required standardized table that clearly displays interest rates (APRs), fees, and grace period terms in credit card agreements."
+      },
+      {
+        id: 25,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Why is the Schumer Box important to consumers shopping for a credit card?",
+        options: [
+          "It prevents credit card companies from ever raising interest rates or charging late fees",
+          "It presents all essential rates and fees in an easy-to-read, standardized format for straightforward comparison",
+          "It guarantees that every applicant receives an introductory 0% APR for two years",
+          "It allows cardholders to legally waive their obligation to make minimum payments"
+        ],
+        correct: 1,
+        explanation: "Before the Schumer Box, critical fees and rates were buried in lengthy, microscopic fine print. The standardized table allows consumers to easily compare terms across different cards."
+      },
+      {
+        id: 26,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is a credit card's 'Grace Period'?",
+        options: [
+          "The number of days you have to activate your card after receiving it in the mail",
+          "The window of time between the statement closing date and due date where no interest accrues if paid in full",
+          "The time a lender gives you after missing three consecutive payments before declaring default",
+          "A one-year trial period where all annual fees are waived by the bank"
+        ],
+        correct: 1,
+        explanation: "The grace period is the period (typically 21–25 days) between the statement date and the due date. If you pay your previous balance in full, new purchases during this window accrue zero interest."
+      },
+      {
+        id: 27,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What action typically causes a cardholder to lose their interest-free grace period?",
+        options: [
+          "Making more than 10 purchases in a single calendar week",
+          "Carrying an unpaid balance past the due date from the previous billing cycle",
+          "Using the credit card to purchase groceries or gasoline",
+          "Checking their available balance online through a mobile banking app"
+        ],
+        correct: 1,
+        explanation: "If you carry a revolving balance (do not pay the statement balance in full by the due date), you lose the grace period. New purchases begin accruing interest immediately from the purchase date."
+      },
+      {
+        id: 28,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is a credit card 'Annual Fee'?",
+        options: [
+          "A fee charged only if you fail to swipe your card at least once every 12 months",
+          "A fixed yearly fee charged simply for holding the credit card, regardless of how much you use it",
+          "The total sum of all interest accrued over a 12-month calendar period",
+          "A tax paid to the state government for holding a revolving line of credit"
+        ],
+        correct: 1,
+        explanation: "An annual fee is a flat charge billed once per year simply for having the account open, whether you use the card frequently or keep it tucked in a drawer."
+      },
+      {
+        id: 29,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What triggers a 'Penalty APR' on a credit card, and what is its consequence?",
+        options: [
+          "Paying your bill two weeks before the due date, resulting in an account audit",
+          "Missing a payment or paying significantly late, resulting in a drastically higher ongoing interest rate",
+          "Exceeding your checking account balance, resulting in immediate card cancellation",
+          "Refusing to enroll in electronic paperless billing statements"
+        ],
+        correct: 1,
+        explanation: "A penalty APR is triggered by severe delinquency (such as being 60+ days late on a payment). The bank increases your APR significantly (often to nearly 30%), dramatically increasing borrowing costs."
+      },
+      {
+        id: 30,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Which of the following is true regarding a 'Joint Account' for credit?",
+        options: [
+          "Only the primary user can spend money, but both must pay the bills",
+          "Both account holders have access to the account and share equal legal liability for repaying all balances",
+          "If one user defaults, the debt is completely forgiven by the lending institution",
+          "Joint accounts are strictly restricted to corporate business partners"
+        ],
+        correct: 1,
+        explanation: "On a joint account, all individuals named on the account share equal access to the credit line and are equally responsible under the law for repaying the entire debt."
+      },
+      {
+        id: 31,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "What is a 'Late Payment Fee'?",
+        options: [
+          "A fee charged whenever you make a payment on a Saturday or Sunday",
+          "A fee charged if your minimum payment is received after the designated due date",
+          "A penalty fee deducted by your employer from your biweekly paycheck",
+          "An upfront fee charged to transfer credit balances between competing cards"
+        ],
+        correct: 1,
+        explanation: "If your payment arrives after the monthly due date listed on your billing statement, the credit card company charges a late payment fee (typically $25 to $40)."
+      },
+      {
+        id: 32,
+        lesson: "Lesson 2: Young People & Cards",
+        lessonKey: "lesson2",
+        question: "Which feature in a Schumer Box details the interest rate charged if you borrow physical cash from an ATM using your credit card?",
+        options: [
+          "Purchase APR",
+          "Cash Advance APR",
+          "Introductory Balance Transfer Rate",
+          "Minimum Finance Fee"
+        ],
+        correct: 1,
+        explanation: "The Cash Advance APR specifically dictates the interest rate charged when withdrawing cash. It is almost always higher than the Purchase APR and rarely includes a grace period."
+      },
+
+      // LESSON 3: QUESTIONS 33 - 50
+      {
+        id: 33,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Maya has a credit card with a Credit Limit of $1,500. Her current balance is $450. What is her Available Credit?",
+        options: [
+          "$1,950",
+          "$1,050",
+          "$450",
+          "$1,500"
+        ],
+        correct: 1,
+        explanation: "Available Credit = Credit Limit minus Current Balance. $1,500 - $450 = $1,050 available to spend."
+      },
+      {
+        id: 34,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is the single most effective way to use a credit card and NEVER pay a penny of interest?",
+        options: [
+          "Always make the required minimum payment on the exact due date",
+          "Pay the full statement balance in full every single month on or before the due date",
+          "Keep your total balance below 50% of your credit limit at all times",
+          "Make cash advances at the beginning of each billing cycle"
+        ],
+        correct: 1,
+        explanation: "Paying the full statement balance every billing cycle takes advantage of the grace period, ensuring that zero interest is charged on your purchases."
+      },
+      {
+        id: 35,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What happens if a cardholder pays only the 'Minimum Payment' each month instead of the full statement balance?",
+        options: [
+          "The credit card company immediately closes their account and files a lawsuit",
+          "They remain in good standing and avoid late fees, but the remaining balance accrues compound interest, keeping them in debt for years",
+          "The remaining balance is forgiven at the end of each calendar year",
+          "Their credit limit automatically increases to cover the unpaid charges"
+        ],
+        correct: 1,
+        explanation: "The minimum payment is designed to keep the account current and avoid late penalties, but interest continues to accumulate on the unpaid principal balance, making repayment lengthy and expensive."
+      },
+      {
+        id: 36,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "How is interest typically calculated on credit card balances when a balance is revolved past the due date?",
+        options: [
+          "Calculated once a year based on your December 31st balance",
+          "Calculated daily based on your average daily balance multiplied by the daily periodic rate",
+          "Calculated as a flat $25 charge regardless of how much you owe",
+          "Calculated by taking 10% of your total credit limit"
+        ],
+        correct: 1,
+        explanation: "Credit card issuers typically calculate interest daily using the Average Daily Balance method: your daily balance is multiplied by the daily periodic rate (APR divided by 365) and added up over the cycle."
+      },
+      {
+        id: 37,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Jordan has $4,000 in credit card debt and feels extreme anxiety, while Taylor also has $4,000 in credit card debt but feels perfectly relaxed. What is the most plausible financial explanation?",
+        options: [
+          "Credit cards carry different legal definitions of debt depending on gender",
+          "Differences in monthly income, emergency savings, job security, and personal risk tolerance strongly impact debt comfort",
+          "Taylor's credit card company does not report balances to credit bureaus",
+          "Jordan is required to pay daily cash advance fees while Taylor is exempt"
+        ],
+        correct: 1,
+        explanation: "Perceptions of debt vary widely. If Taylor earns $120,000/year with $25,000 in savings, $4,000 is easily manageable. If Jordan earns $25,000/year with zero savings, that same $4,000 represents a serious financial emergency."
+      },
+      {
+        id: 38,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is a 'Balance Transfer'?",
+        options: [
+          "Moving cash from your personal checking account to your savings account",
+          "Moving debt from one credit card account to another, typically to take advantage of a lower interest rate",
+          "Converting your physical paper statement into an electronic document",
+          "Using a debit card to withdraw cash from a rival bank's ATM"
+        ],
+        correct: 1,
+        explanation: "A balance transfer involves shifting existing debt from a high-interest credit card to a new or different card (often offering a 0% introductory APR), usually for a 3% to 5% transfer fee."
+      },
+      {
+        id: 39,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is a potential trap of relying on a '0% Introductory APR' balance transfer promotion?",
+        options: [
+          "The promotional rate can never expire under federal law",
+          "If the balance is not paid off before the introductory period ends, the remaining balance is hit with high regular APR interest",
+          "Cardholders are forbidden from making payments until the promotion ends",
+          "The credit card company confiscates your checking account funds upon transfer"
+        ],
+        correct: 1,
+        explanation: "Introductory APRs are temporary. If you do not aggressively pay off the balance before the promo window closes, the standard (often high) APR kicks in on whatever balance remains."
+      },
+      {
+        id: 40,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is a 'Cash Advance' on a credit card?",
+        options: [
+          "A paycheck paid two weeks in advance by your employer into your account",
+          "A service allowing cardholders to withdraw cash using their credit line at an ATM or bank branch",
+          "A reward where the bank gives you free spending money for signing up",
+          "A rebate given when returning an item to a retail store"
+        ],
+        correct: 1,
+        explanation: "A cash advance allows you to withdraw cash against your credit limit. It carries steep transaction fees, a higher APR, and has no grace period."
+      },
+      {
+        id: 41,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Why do financial advisors strongly discourage using credit cards for cash advances?",
+        options: [
+          "Cash advances trigger immediate interest charges from day one with no grace period, plus high upfront fees",
+          "ATMs will permanently confiscate any credit card inserted into the machine",
+          "Cash advances automatically lower your credit limit to zero for six months",
+          "You are legally required to repay cash advances within 24 hours of withdrawal"
+        ],
+        correct: 0,
+        explanation: "Cash advances are one of the most expensive ways to borrow money: issuers charge an upfront fee (e.g. 5%) and immediately begin charging high interest without any grace period."
+      },
+      {
+        id: 42,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is 'Cash Back' on a credit card?",
+        options: [
+          "A mandatory penalty fee charged whenever you spend money at an ATM",
+          "A rewards benefit that pays the cardholder back a small percentage of their expenditures in cash, statement credits, or points",
+          "The change returned to you by a cashier when paying with physical bills",
+          "The security deposit returned when you close a checking account"
+        ],
+        correct: 1,
+        explanation: "Cash back is an incentive program where the card company returns a percentage (e.g., 1.5% to 5%) of your net spending back to you as cash, statement credit, or rewards."
+      },
+      {
+        id: 43,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is a 'Credit Card Agreement'?",
+        options: [
+          "A casual handshake promise made to the store cashier when paying with plastic",
+          "A formal, legally binding contract outlining all terms, rates, fees, and rules for using the credit card",
+          "A receipt printed out after buying groceries",
+          "A credit bureau certificate verifying that you have zero debt"
+        ],
+        correct: 1,
+        explanation: "The Credit Card Agreement is the legally binding contract between the cardholder and the issuing financial institution governing the account."
+      },
+      {
+        id: 44,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is a credit card 'Statement'?",
+        options: [
+          "A public speech delivered by the bank CEO regarding interest rates",
+          "A monthly accounting record provided to the cardholder detailing all transactions, balance, and payment details",
+          "A tax document filed with the IRS reporting personal property",
+          "An advertisement sent in the mail encouraging consumers to apply for loans"
+        ],
+        correct: 1,
+        explanation: "The statement is your monthly itemized summary showing the billing cycle dates, previous balance, payments made, new purchases, current statement balance, minimum payment, and payment due date."
+      },
+      {
+        id: 45,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Sam has a $2,000 credit limit. He charges $1,800 on his card in his first month. What financial concern does this raise?",
+        options: [
+          "He will be arrested for spending too close to his credit limit",
+          "His credit utilization ratio is 90%, which can severely damage his credit score and leave almost no available emergency credit",
+          "The bank will automatically reduce his APR to 0%",
+          "His net worth will instantly increase by $1,800"
+        ],
+        correct: 1,
+        explanation: "Using $1,800 of a $2,000 limit represents a 90% credit utilization ratio. High utilization signals financial risk to credit bureaus, hurts credit scores, and leaves only $200 in available credit."
+      },
+      {
+        id: 46,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "If a credit card statement shows a 'Statement Balance' of $600 and a 'Minimum Payment' of $35 due by October 25th, what should Theo pay to avoid paying any interest?",
+        options: [
+          "$0, because he has until next month to make a payment",
+          "$35 on or before October 25th",
+          "The entire $600 statement balance on or before October 25th",
+          "$300 (exactly half) on October 25th"
+        ],
+        correct: 2,
+        explanation: "To preserve his grace period and avoid all interest charges, Theo must pay the full statement balance of $600 by the due date."
+      },
+      {
+        id: 47,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Which of the following defines a loan with an interest rate tied to an index (such as the prime rate) that can increase or decrease over time?",
+        options: [
+          "Fixed-Rate Loan",
+          "Variable-Rate Loan",
+          "Secured Certificate Loan",
+          "Collateral-Free Loan"
+        ],
+        correct: 1,
+        explanation: "A Variable-Rate Loan has an interest rate that adjusts over the life of the loan according to benchmark market interest rates."
+      },
+      {
+        id: 48,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Why might someone with high financial literacy choose to pay with a credit card instead of cash or debit, even when they have plenty of cash?",
+        options: [
+          "Credit cards eliminate sales taxes on retail transactions",
+          "Credit cards offer fraud protections, cash-back rewards, and help build a credit profile when paid in full monthly",
+          "Credit cards do not require repayment if you throw away the monthly statement",
+          "Debit cards are illegal for transactions over $100"
+        ],
+        correct: 1,
+        explanation: "When managed responsibly (paying in full each month), credit cards provide superior fraud protection under federal law, earn rewards/cash back, and build credit history at zero interest cost."
+      },
+      {
+        id: 49,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "Liam's credit limit is $1,000. He currently has an unpaid balance of $300. He wants to purchase a new television priced at $800. What will happen?",
+        options: [
+          "The transaction will proceed normally because $800 is less than his $1,000 credit limit",
+          "The transaction will be declined (or incur an over-limit penalty) because his available credit is only $700 ($1,000 - $300)",
+          "The store will automatically increase Liam's credit limit by $100",
+          "The bank will convert his credit card into a secured installment loan"
+        ],
+        correct: 1,
+        explanation: "Liam's available credit is $1,000 - $300 = $700. Because the $800 television exceeds his $700 available credit, the transaction cannot go through without exceeding his limit."
+      },
+      {
+        id: 50,
+        lesson: "Lesson 3: Wise Usage & Terms",
+        lessonKey: "lesson3",
+        question: "What is 'Default' in the context of credit cards?",
+        options: [
+          "The standard preset font size used on electronic bank statements",
+          "A persistent, long-term failure to pay back borrowed debt, leading to account closure, severe credit damage, and collections",
+          "The automatic renewal of a credit card after its expiration date",
+          "The initial 0% APR offered on a new credit card account"
+        ],
+        correct: 1,
+        explanation: "Default occurs when a borrower fails to meet their scheduled legal debt payments for an extended period (typically 180 days delinquent for credit cards), prompting charge-offs and aggressive debt collection."
+      }
+    ];
+
+    // --- APPLICATION STATE ---
+    let currentFilter = 'all';
+    let filteredQuestions = [...quizQuestions];
+    let currentQuestionIndex = 0;
+    let userAnswers = {}; // { questionId: selectedOptionIndex }
+    let bookmarkedQuestions = new Set();
+    let instantFeedback = true;
+
+    // Flashcard state
+    let currentCardIndex = 0;
+    let isCardFlipped = false;
+    let masteredCards = new Set();
+    let flashcardDeck = [...vocabularyList];
+
+    // --- INITIALIZATION ---
+    window.addEventListener('DOMContentLoaded', () => {
+      initExam();
+      initFlashcards();
+      initDirectory();
+      calculateNetWorthTool();
+      calculateAvailableCreditTool();
+
+      // Keyboard navigation
+      document.addEventListener('keydown', (e) => {
+        // Flashcard keys when flashcards tab is active
+        const flashcardTabActive = !document.getElementById('section-flashcards').classList.contains('hidden');
+        if (flashcardTabActive) {
+          if (e.code === 'Space') {
+            e.preventDefault();
+            flipCurrentCard();
+          } else if (e.code === 'ArrowLeft') {
+            prevFlashcard();
+          } else if (e.code === 'ArrowRight') {
+            nextFlashcard();
+          }
+        }
+      });
+
+      document.getElementById('toggle-instant-feedback').addEventListener('change', (e) => {
+        instantFeedback = e.target.checked;
+        renderCurrentQuestion();
+      });
+    });
+
+    // --- TAB SWITCHING ---
+    function switchTab(tabId) {
+      const tabs = ['quiz', 'flashcards', 'guide'];
+      tabs.forEach(t => {
+        const sec = document.getElementById(`section-${t}`);
+        const nav = document.getElementById(`nav-${t}`);
+        if (t === tabId) {
+          sec.classList.remove('hidden');
+          nav.className = "px-3.5 py-1.5 rounded-lg transition-all flex items-center space-x-1.5 bg-emerald-500 text-white shadow-sm font-semibold";
+        } else {
+          sec.classList.add('hidden');
+          nav.className = "px-3.5 py-1.5 rounded-lg transition-all flex items-center space-x-1.5 text-slate-200 hover:text-white hover:bg-white/10 font-medium";
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // --- EXAM LOGIC ---
+    function initExam() {
+      applyFilter('all');
+    }
+
+    function setFilter(filterKey) {
+      currentFilter = filterKey;
+      ['all', 'lesson1', 'lesson2', 'lesson3'].forEach(f => {
+        const btn = document.getElementById(`filter-${f}`);
+        if (f === filterKey) {
+          btn.className = "px-3 py-1.5 rounded-md bg-white text-emerald-700 shadow-sm font-semibold";
+        } else {
+          btn.className = "px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900";
+        }
+      });
+      applyFilter(filterKey);
+    }
+
+    function applyFilter(filterKey) {
+      if (filterKey === 'all') {
+        filteredQuestions = [...quizQuestions];
+      } else {
+        filteredQuestions = quizQuestions.filter(q => q.lessonKey === filterKey);
+      }
+      currentQuestionIndex = 0;
+      renderNavigator();
+      renderCurrentQuestion();
+    }
+
+    function renderCurrentQuestion() {
+      if (filteredQuestions.length === 0) return;
+      const q = filteredQuestions[currentQuestionIndex];
+      const total = filteredQuestions.length;
+
+      // Header info
+      document.getElementById('quiz-question-counter').innerText = `Question ${currentQuestionIndex + 1} of ${total} (ID #${q.id})`;
+      document.getElementById('question-lesson-badge').innerText = q.lesson;
+
+      // Progress bar
+      const progressPercent = Math.round(((currentQuestionIndex + 1) / total) * 100);
+      document.getElementById('quiz-progress-bar').style.width = `${progressPercent}%`;
+
+      // Answered counter
+      const answeredCount = Object.keys(userAnswers).length;
+      document.getElementById('quiz-answered-badge').innerText = `${answeredCount}/50 Total Answered`;
+
+      // Bookmark state
+      const isBookmarked = bookmarkedQuestions.has(q.id);
+      document.getElementById('bookmark-text').innerText = isBookmarked ? "Bookmarked" : "Bookmark";
+      document.getElementById('bookmark-icon').className = isBookmarked ? "w-4 h-4 text-amber-500 fill-amber-400" : "w-4 h-4 text-slate-400";
+
+      // Question text
+      document.getElementById('question-text').innerText = q.question;
+
+      // Options
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+
+      const selectedOption = userAnswers[q.id];
+      const isAnswered = selectedOption !== undefined;
+
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.onclick = () => selectOption(q.id, idx);
+        btn.className = "w-full text-left p-4 rounded-xl border text-sm font-medium transition flex items-start gap-3 relative ";
+
+        let letter = String.fromCharCode(65 + idx);
+        let badgeClass = "w-6 h-6 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 ";
+
+        if (!isAnswered) {
+          // Unanswered state
+          btn.className += "border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 text-slate-700 bg-white";
+          badgeClass += "bg-slate-100 text-slate-600";
+        } else {
+          // Answered state
+          if (instantFeedback) {
+            if (idx === q.correct) {
+              btn.className += "border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold ring-1 ring-emerald-500";
+              badgeClass += "bg-emerald-600 text-white";
+            } else if (idx === selectedOption) {
+              btn.className += "border-rose-400 bg-rose-50 text-rose-950 ring-1 ring-rose-400";
+              badgeClass += "bg-rose-500 text-white";
+            } else {
+              btn.className += "border-slate-200 bg-slate-50/50 text-slate-400 opacity-70";
+              badgeClass += "bg-slate-200 text-slate-500";
+            }
+          } else {
+            // Exam mode without instant feedback
+            if (idx === selectedOption) {
+              btn.className += "border-indigo-600 bg-indigo-50 text-indigo-950 ring-1 ring-indigo-500 font-semibold";
+              badgeClass += "bg-indigo-600 text-white";
+            } else {
+              btn.className += "border-slate-200 text-slate-700 hover:bg-slate-50 bg-white";
+              badgeClass += "bg-slate-100 text-slate-600";
+            }
+          }
+        }
+
+        btn.innerHTML = `
+          <span class="${badgeClass}">${letter}</span>
+          <span class="pt-0.5 leading-relaxed">${optText}</span>
+        `;
+        optionsContainer.appendChild(btn);
+      });
+
+      // Explanation box
+      const explanationBox = document.getElementById('explanation-box');
+      if (isAnswered && instantFeedback) {
+        const isCorrect = selectedOption === q.correct;
+        explanationBox.classList.remove('hidden');
+        if (isCorrect) {
+          explanationBox.className = "p-4 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-900 text-sm mb-6";
+          explanationBox.innerHTML = `
+            <div class="flex items-center gap-2 font-bold mb-1 text-emerald-800">
+              <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Correct!
+            </div>
+            <p class="text-xs leading-relaxed">${q.explanation}</p>
+          `;
+        } else {
+          explanationBox.className = "p-4 rounded-xl border border-rose-200 bg-rose-50 text-rose-900 text-sm mb-6";
+          explanationBox.innerHTML = `
+            <div class="flex items-center gap-2 font-bold mb-1 text-rose-800">
+              <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+              Incorrect (Correct Answer: ${String.fromCharCode(65 + q.correct)})
+            </div>
+            <p class="text-xs leading-relaxed">${q.explanation}</p>
+          `;
+        }
+      } else {
+        explanationBox.classList.add('hidden');
+      }
+
+      // Prev / Next button states
+      document.getElementById('btn-prev').disabled = currentQuestionIndex === 0;
+
+      const isLast = currentQuestionIndex === total - 1;
+      const btnNext = document.getElementById('btn-next');
+      const btnSubmit = document.getElementById('btn-submit-exam');
+
+      if (isLast) {
+        btnNext.classList.add('hidden');
+        btnSubmit.classList.remove('hidden');
+      } else {
+        btnNext.classList.remove('hidden');
+        btnSubmit.classList.add('hidden');
+      }
+
+      renderNavigator();
+    }
+
+    function selectOption(questionId, optionIndex) {
+      userAnswers[questionId] = optionIndex;
+      renderCurrentQuestion();
+      renderNavigator();
+    }
+
+    function prevQuestion() {
+      if (currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        renderCurrentQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentQuestionIndex < filteredQuestions.length - 1) {
+        currentQuestionIndex++;
+        renderCurrentQuestion();
+      }
+    }
+
+    function jumpToQuestion(index) {
+      currentQuestionIndex = index;
+      renderCurrentQuestion();
+    }
+
+    function toggleBookmarkCurrent() {
+      const q = filteredQuestions[currentQuestionIndex];
+      if (bookmarkedQuestions.has(q.id)) {
+        bookmarkedQuestions.delete(q.id);
+      } else {
+        bookmarkedQuestions.add(q.id);
+      }
+      renderCurrentQuestion();
+    }
+
+    function renderNavigator() {
+      const grid = document.getElementById('question-navigator-grid');
+      grid.innerHTML = '';
+
+      let correctCount = 0;
+      filteredQuestions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.onclick = () => jumpToQuestion(idx);
+        btn.className = "w-full py-2 rounded-lg text-xs font-bold transition flex items-center justify-center relative ";
+
+        const ans = userAnswers[q.id];
+        const isCurrent = idx === currentQuestionIndex;
+
+        if (ans === undefined) {
+          btn.className += "bg-slate-100 text-slate-700 hover:bg-slate-200";
+        } else {
+          if (instantFeedback) {
+            if (ans === q.correct) {
+              btn.className += "bg-emerald-500 text-white";
+              correctCount++;
+            } else {
+              btn.className += "bg-rose-500 text-white";
+            }
+          } else {
+            btn.className += "bg-slate-700 text-white";
+          }
+        }
+
+        if (isCurrent) {
+          btn.className += " ring-2 ring-indigo-600 ring-offset-1 font-extrabold";
+        }
+
+        if (bookmarkedQuestions.has(q.id)) {
+          btn.innerHTML = `${idx + 1}<span class="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-amber-400"></span>`;
+        } else {
+          btn.innerText = idx + 1;
+        }
+
+        grid.appendChild(btn);
+      });
+
+      if (instantFeedback) {
+        document.getElementById('nav-score-display').innerText = `${correctCount}/${filteredQuestions.length} Correct`;
+      } else {
+        document.getElementById('nav-score-display').innerText = `${Object.keys(userAnswers).length}/${filteredQuestions.length} Answered`;
+      }
+    }
+
+    function resetExam() {
+      if (confirm("Reset Theo's test progress and clear all answered questions?")) {
+        userAnswers = {};
+        bookmarkedQuestions.clear();
+        currentQuestionIndex = 0;
+        renderCurrentQuestion();
+      }
+    }
+
+    function submitExam() {
+      // Calculate overall and category scores
+      let totalCorrect = 0;
+      let l1Correct = 0, l1Total = 0;
+      let l2Correct = 0, l2Total = 0;
+      let l3Correct = 0, l3Total = 0;
+
+      quizQuestions.forEach(q => {
+        if (q.lessonKey === 'lesson1') l1Total++;
+        if (q.lessonKey === 'lesson2') l2Total++;
+        if (q.lessonKey === 'lesson3') l3Total++;
+
+        if (userAnswers[q.id] === q.correct) {
+          totalCorrect++;
+          if (q.lessonKey === 'lesson1') l1Correct++;
+          if (q.lessonKey === 'lesson2') l2Correct++;
+          if (q.lessonKey === 'lesson3') l3Correct++;
+        }
+      });
+
+      const totalQuestions = quizQuestions.length;
+      const percentage = Math.round((totalCorrect / totalQuestions) * 100);
+
+      document.getElementById('report-score-fraction').innerText = `${totalCorrect}/${totalQuestions}`;
+      document.getElementById('report-percentage').innerText = `${percentage}%`;
+
+      // Letter grade & mastery badge
+      let grade = 'F';
+      let gradeBg = 'bg-rose-600';
+      let masteryText = 'Needs Review';
+      let message = "Keep studying Theo! Review the flashcards and practice guide.";
+
+      if (percentage >= 90) {
+        grade = 'A';
+        gradeBg = 'bg-emerald-600';
+        masteryText = 'Exam Ready';
+        message = "Outstanding performance, Theo! You have mastered credit concepts and are ready to ace the unit test!";
+      } else if (percentage >= 80) {
+        grade = 'B';
+        gradeBg = 'bg-teal-600';
+        masteryText = 'Proficient';
+        message = "Great work, Theo! Review a few missed questions and you will be completely set.";
+      } else if (percentage >= 70) {
+        grade = 'C';
+        gradeBg = 'bg-indigo-600';
+        masteryText = 'Adequate';
+        message = "Solid foundation, Theo. Spend 15 minutes reviewing the Schumer box and debt terms.";
+      } else if (percentage >= 60) {
+        grade = 'D';
+        gradeBg = 'bg-amber-600';
+        masteryText = 'Needs Study';
+        message = "You're halfway there. Flip through the vocabulary flashcards to reinforce key definitions.";
+      }
+
+      const gradeBadge = document.getElementById('report-grade-badge');
+      gradeBadge.innerText = grade;
+      gradeBadge.className = `w-20 h-20 rounded-full mx-auto flex items-center justify-center text-3xl font-extrabold text-white shadow-lg mb-3 ${gradeBg}`;
+
+      document.getElementById('report-mastery-level').innerText = masteryText;
+      document.getElementById('report-subtitle').innerText = message;
+
+      // Category breakdown
+      document.getElementById('report-l1-stat').innerText = `${l1Correct}/${l1Total} (${Math.round((l1Correct/l1Total)*100)}%)`;
+      document.getElementById('report-l1-bar').style.width = `${Math.round((l1Correct/l1Total)*100)}%`;
+
+      document.getElementById('report-l2-stat').innerText = `${l2Correct}/${l2Total} (${Math.round((l2Correct/l2Total)*100)}%)`;
+      document.getElementById('report-l2-bar').style.width = `${Math.round((l2Correct/l2Total)*100)}%`;
+
+      document.getElementById('report-l3-stat').innerText = `${l3Correct}/${l3Total} (${Math.round((l3Correct/l3Total)*100)}%)`;
+      document.getElementById('report-l3-bar').style.width = `${Math.round((l3Correct/l3Total)*100)}%`;
+
+      document.getElementById('score-report-modal').classList.remove('hidden');
+    }
+
+    function closeReportModal() {
+      document.getElementById('score-report-modal').classList.add('hidden');
+    }
+
+    // --- FLASHCARD LOGIC ---
+    function initFlashcards() {
+      renderFlashcard();
+      updateFlashcardStats();
+    }
+
+    function renderFlashcard() {
+      const card = flashcardDeck[currentCardIndex];
+      const el = document.getElementById('flashcard-element');
+
+      // Reset flip
+      isCardFlipped = false;
+      el.classList.remove('rotate-y-180');
+
+      document.getElementById('card-index-indicator').innerText = `Card ${currentCardIndex + 1} of ${flashcardDeck.length}`;
+      document.getElementById('card-front-term').innerText = card.term;
+      document.getElementById('card-back-term-title').innerText = card.term;
+      document.getElementById('card-back-definition').innerText = card.definition;
+      document.getElementById('card-back-tip').innerHTML = `<strong class="text-emerald-300">Exam Note:</strong> ${card.examTip}`;
+    }
+
+    function flipCurrentCard() {
+      const el = document.getElementById('flashcard-element');
+      isCardFlipped = !isCardFlipped;
+      if (isCardFlipped) {
+        el.classList.add('rotate-y-180');
+      } else {
+        el.classList.remove('rotate-y-180');
+      }
+    }
+
+    function prevFlashcard() {
+      currentCardIndex = (currentCardIndex - 1 + flashcardDeck.length) % flashcardDeck.length;
+      renderFlashcard();
+    }
+
+    function nextFlashcard() {
+      currentCardIndex = (currentCardIndex + 1) % flashcardDeck.length;
+      renderFlashcard();
+    }
+
+    function shuffleFlashcards() {
+      for (let i = flashcardDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [flashcardDeck[i], flashcardDeck[j]] = [flashcardDeck[j], flashcardDeck[i]];
+      }
+      currentCardIndex = 0;
+      renderFlashcard();
+    }
+
+    function markCurrentCard(isMastered) {
+      const card = flashcardDeck[currentCardIndex];
+      if (isMastered) {
+        masteredCards.add(card.id);
+      } else {
+        masteredCards.delete(card.id);
+      }
+      updateFlashcardStats();
+      nextFlashcard();
+    }
+
+    function resetFlashcardMastery() {
+      masteredCards.clear();
+      updateFlashcardStats();
+    }
+
+    function updateFlashcardStats() {
+      const total = flashcardDeck.length;
+      const mastered = masteredCards.size;
+      const learning = total - mastered;
+
+      document.getElementById('card-total-stat').innerText = total;
+      document.getElementById('card-mastered-stat').innerText = mastered;
+      document.getElementById('card-learning-stat').innerText = learning;
+    }
+
+    function initDirectory() {
+      const container = document.getElementById('vocabulary-directory');
+      container.innerHTML = '';
+      vocabularyList.forEach((item, index) => {
+        const div = document.createElement('button');
+        div.onclick = () => {
+          const deckIdx = flashcardDeck.findIndex(c => c.id === item.id);
+          if (deckIdx !== -1) {
+            currentCardIndex = deckIdx;
+            renderFlashcard();
+            window.scrollTo({ top: 120, behavior: 'smooth' });
+          }
+        };
+        div.className = "text-left p-2.5 rounded-lg border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/50 transition flex items-center justify-between";
+        div.innerHTML = `
+          <span class="font-semibold text-slate-800">${item.id}. ${item.term}</span>
+          <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    // --- INTERACTIVE FINANCIAL TOOLS ---
+    function calculateNetWorthTool() {
+      const assets = parseFloat(document.getElementById('calc-assets').value) || 0;
+      const liabilities = parseFloat(document.getElementById('calc-liabilities').value) || 0;
+      const netWorth = assets - liabilities;
+
+      const formatted = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(netWorth);
+      const resEl = document.getElementById('calc-networth-result');
+      resEl.innerText = formatted;
+
+      if (netWorth < 0) {
+        resEl.className = "text-base font-extrabold text-rose-600";
+      } else {
+        resEl.className = "text-base font-extrabold text-emerald-700";
+      }
+    }
+
+    function calculateAvailableCreditTool() {
+      const limit = parseFloat(document.getElementById('calc-limit').value) || 0;
+      const balance = parseFloat(document.getElementById('calc-balance').value) || 0;
+      const available = limit - balance;
+
+      const formatted = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(available);
+      const resEl = document.getElementById('calc-available-result');
+      resEl.innerText = formatted;
+
+      if (available < 0) {
+        resEl.className = "text-base font-extrabold text-rose-600";
+      } else {
+        resEl.className = "text-base font-extrabold text-indigo-700";
+      }
+    }
+  </script>
+</body>
+</html>

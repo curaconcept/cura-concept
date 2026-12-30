@@ -1,0 +1,2857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leo's Word Quiz - Vocabulary Master</title>
+  <script>window.tailwind={}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-fun {
+      font-family: 'Fredoka', cursive, sans-serif;
+    }
+    /* 3D Flip Card Styles */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    /* Tile Match Shake & Pulse */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: shake 0.4s ease-in-out;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+<style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}.container {
+  width: 100%;
+}@media (min-width: 640px) {
+
+  .container {
+    max-width: 640px;
+  }
+}@media (min-width: 768px) {
+
+  .container {
+    max-width: 768px;
+  }
+}@media (min-width: 1024px) {
+
+  .container {
+    max-width: 1024px;
+  }
+}@media (min-width: 1280px) {
+
+  .container {
+    max-width: 1280px;
+  }
+}@media (min-width: 1536px) {
+
+  .container {
+    max-width: 1536px;
+  }
+}.pointer-events-none {
+  pointer-events: none;
+}.fixed {
+  position: fixed;
+}.absolute {
+  position: absolute;
+}.relative {
+  position: relative;
+}.sticky {
+  position: sticky;
+}.inset-0 {
+  inset: 0px;
+}.right-5 {
+  right: 1.25rem;
+}.top-0 {
+  top: 0px;
+}.top-5 {
+  top: 1.25rem;
+}.z-40 {
+  z-index: 40;
+}.z-50 {
+  z-index: 50;
+}.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}.my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}.mb-0\.5 {
+  margin-bottom: 0.125rem;
+}.mb-2 {
+  margin-bottom: 0.5rem;
+}.mb-3 {
+  margin-bottom: 0.75rem;
+}.mb-4 {
+  margin-bottom: 1rem;
+}.mb-6 {
+  margin-bottom: 1.5rem;
+}.ml-2 {
+  margin-left: 0.5rem;
+}.mr-1 {
+  margin-right: 0.25rem;
+}.mt-0\.5 {
+  margin-top: 0.125rem;
+}.mt-1 {
+  margin-top: 0.25rem;
+}.mt-1\.5 {
+  margin-top: 0.375rem;
+}.mt-12 {
+  margin-top: 3rem;
+}.mt-2 {
+  margin-top: 0.5rem;
+}.mt-4 {
+  margin-top: 1rem;
+}.mt-6 {
+  margin-top: 1.5rem;
+}.mt-8 {
+  margin-top: 2rem;
+}.block {
+  display: block;
+}.inline {
+  display: inline;
+}.flex {
+  display: flex;
+}.grid {
+  display: grid;
+}.hidden {
+  display: none;
+}.h-10 {
+  height: 2.5rem;
+}.h-11 {
+  height: 2.75rem;
+}.h-2 {
+  height: 0.5rem;
+}.h-20 {
+  height: 5rem;
+}.h-4 {
+  height: 1rem;
+}.h-5 {
+  height: 1.25rem;
+}.h-6 {
+  height: 1.5rem;
+}.h-7 {
+  height: 1.75rem;
+}.h-80 {
+  height: 20rem;
+}.h-full {
+  height: 100%;
+}.min-h-\[110px\] {
+  min-height: 110px;
+}.min-h-\[90px\] {
+  min-height: 90px;
+}.min-h-screen {
+  min-height: 100vh;
+}.w-10 {
+  width: 2.5rem;
+}.w-11 {
+  width: 2.75rem;
+}.w-20 {
+  width: 5rem;
+}.w-4 {
+  width: 1rem;
+}.w-5 {
+  width: 1.25rem;
+}.w-6 {
+  width: 1.5rem;
+}.w-7 {
+  width: 1.75rem;
+}.w-full {
+  width: 100%;
+}.w-px {
+  width: 1px;
+}.max-w-2xl {
+  max-width: 42rem;
+}.max-w-3xl {
+  max-width: 48rem;
+}.max-w-4xl {
+  max-width: 56rem;
+}.max-w-5xl {
+  max-width: 64rem;
+}.max-w-6xl {
+  max-width: 72rem;
+}.max-w-md {
+  max-width: 28rem;
+}.flex-1 {
+  flex: 1 1 0%;
+}.shrink-0 {
+  flex-shrink: 0;
+}.translate-y-\[-150\%\] {
+  --tw-translate-y: -150%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.scale-95 {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}@keyframes bounce {
+
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8,0,1,1);
+  }
+
+  50% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0,0,0.2,1);
+  }
+}.animate-bounce {
+  animation: bounce 1s infinite;
+}.cursor-pointer {
+  cursor: pointer;
+}.select-none {
+  user-select: none;
+}.resize {
+  resize: both;
+}.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}.flex-col {
+  flex-direction: column;
+}.flex-wrap {
+  flex-wrap: wrap;
+}.items-start {
+  align-items: flex-start;
+}.items-center {
+  align-items: center;
+}.justify-center {
+  justify-content: center;
+}.justify-between {
+  justify-content: space-between;
+}.gap-1 {
+  gap: 0.25rem;
+}.gap-1\.5 {
+  gap: 0.375rem;
+}.gap-2 {
+  gap: 0.5rem;
+}.gap-2\.5 {
+  gap: 0.625rem;
+}.gap-3 {
+  gap: 0.75rem;
+}.gap-4 {
+  gap: 1rem;
+}.gap-6 {
+  gap: 1.5rem;
+}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.125rem * var(--tw-space-y-reverse));
+}.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}.self-start {
+  align-self: flex-start;
+}.overflow-hidden {
+  overflow: hidden;
+}.overflow-x-auto {
+  overflow-x: auto;
+}.whitespace-nowrap {
+  white-space: nowrap;
+}.rounded-2xl {
+  border-radius: 1rem;
+}.rounded-3xl {
+  border-radius: 1.5rem;
+}.rounded-full {
+  border-radius: 9999px;
+}.rounded-lg {
+  border-radius: 0.5rem;
+}.rounded-md {
+  border-radius: 0.375rem;
+}.rounded-xl {
+  border-radius: 0.75rem;
+}.border {
+  border-width: 1px;
+}.border-2 {
+  border-width: 2px;
+}.border-b {
+  border-bottom-width: 1px;
+}.border-b-2 {
+  border-bottom-width: 2px;
+}.border-l-2 {
+  border-left-width: 2px;
+}.border-t {
+  border-top-width: 1px;
+}.border-amber-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(253 230 138 / var(--tw-border-opacity, 1));
+}.border-emerald-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(167 243 208 / var(--tw-border-opacity, 1));
+}.border-emerald-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(110 231 183 / var(--tw-border-opacity, 1));
+}.border-emerald-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(52 211 153 / var(--tw-border-opacity, 1));
+}.border-indigo-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(224 231 255 / var(--tw-border-opacity, 1));
+}.border-indigo-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(199 210 254 / var(--tw-border-opacity, 1));
+}.border-indigo-600 {
+  --tw-border-opacity: 1;
+  border-color: rgb(79 70 229 / var(--tw-border-opacity, 1));
+}.border-rose-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 205 211 / var(--tw-border-opacity, 1));
+}.border-rose-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(253 164 175 / var(--tw-border-opacity, 1));
+}.border-rose-400 {
+  --tw-border-opacity: 1;
+  border-color: rgb(251 113 133 / var(--tw-border-opacity, 1));
+}.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1));
+}.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+}.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1));
+}.border-transparent {
+  border-color: transparent;
+}.border-white {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+}.border-white\/10 {
+  border-color: rgb(255 255 255 / 0.1);
+}.border-white\/20 {
+  border-color: rgb(255 255 255 / 0.2);
+}.border-white\/30 {
+  border-color: rgb(255 255 255 / 0.3);
+}.bg-amber-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 243 199 / var(--tw-bg-opacity, 1));
+}.bg-amber-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
+}.bg-emerald-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 250 229 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(236 253 245 / var(--tw-bg-opacity, 1));
+}.bg-emerald-50\/70 {
+  background-color: rgb(236 253 245 / 0.7);
+}.bg-emerald-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(16 185 129 / var(--tw-bg-opacity, 1));
+}.bg-emerald-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.bg-indigo-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(224 231 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 242 255 / var(--tw-bg-opacity, 1));
+}.bg-indigo-50\/50 {
+  background-color: rgb(238 242 255 / 0.5);
+}.bg-indigo-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(79 70 229 / var(--tw-bg-opacity, 1));
+}.bg-rose-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 241 242 / var(--tw-bg-opacity, 1));
+}.bg-rose-50\/70 {
+  background-color: rgb(255 241 242 / 0.7);
+}.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+}.bg-slate-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
+}.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.bg-white\/10 {
+  background-color: rgb(255 255 255 / 0.1);
+}.bg-white\/15 {
+  background-color: rgb(255 255 255 / 0.15);
+}.bg-white\/20 {
+  background-color: rgb(255 255 255 / 0.2);
+}.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}.from-indigo-600 {
+  --tw-gradient-from: #4f46e5 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(79 70 229 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-indigo-700 {
+  --tw-gradient-from: #4338ca var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(67 56 202 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-indigo-900 {
+  --tw-gradient-from: #312e81 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(49 46 129 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.from-slate-900 {
+  --tw-gradient-from: #0f172a var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(15 23 42 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}.via-indigo-800 {
+  --tw-gradient-to: rgb(55 48 163 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #3730a3 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}.via-purple-600 {
+  --tw-gradient-to: rgb(147 51 234 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #9333ea var(--tw-gradient-via-position), var(--tw-gradient-to);
+}.to-indigo-950 {
+  --tw-gradient-to: #1e1b4b var(--tw-gradient-to-position);
+}.to-pink-500 {
+  --tw-gradient-to: #ec4899 var(--tw-gradient-to-position);
+}.to-purple-900 {
+  --tw-gradient-to: #581c87 var(--tw-gradient-to-position);
+}.p-2 {
+  padding: 0.5rem;
+}.p-2\.5 {
+  padding: 0.625rem;
+}.p-3 {
+  padding: 0.75rem;
+}.p-3\.5 {
+  padding: 0.875rem;
+}.p-4 {
+  padding: 1rem;
+}.p-5 {
+  padding: 1.25rem;
+}.p-6 {
+  padding: 1.5rem;
+}.p-8 {
+  padding: 2rem;
+}.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}.py-3\.5 {
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+}.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}.pb-6 {
+  padding-bottom: 1.5rem;
+}.pl-10 {
+  padding-left: 2.5rem;
+}.pl-4 {
+  padding-left: 1rem;
+}.pt-4 {
+  padding-top: 1rem;
+}.text-left {
+  text-align: left;
+}.text-center {
+  text-align: center;
+}.text-right {
+  text-align: right;
+}.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}.text-\[10px\] {
+  font-size: 10px;
+}.text-\[11px\] {
+  font-size: 11px;
+}.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}.font-black {
+  font-weight: 900;
+}.font-bold {
+  font-weight: 700;
+}.font-extrabold {
+  font-weight: 800;
+}.font-medium {
+  font-weight: 500;
+}.font-normal {
+  font-weight: 400;
+}.font-semibold {
+  font-weight: 600;
+}.uppercase {
+  text-transform: uppercase;
+}.italic {
+  font-style: italic;
+}.leading-relaxed {
+  line-height: 1.625;
+}.leading-snug {
+  line-height: 1.375;
+}.tracking-tight {
+  letter-spacing: -0.025em;
+}.tracking-wide {
+  letter-spacing: 0.025em;
+}.tracking-wider {
+  letter-spacing: 0.05em;
+}.text-amber-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 191 36 / var(--tw-text-opacity, 1));
+}.text-amber-500 {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1));
+}.text-amber-600 {
+  --tw-text-opacity: 1;
+  color: rgb(217 119 6 / var(--tw-text-opacity, 1));
+}.text-amber-700 {
+  --tw-text-opacity: 1;
+  color: rgb(180 83 9 / var(--tw-text-opacity, 1));
+}.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1));
+}.text-emerald-700 {
+  --tw-text-opacity: 1;
+  color: rgb(4 120 87 / var(--tw-text-opacity, 1));
+}.text-emerald-800 {
+  --tw-text-opacity: 1;
+  color: rgb(6 95 70 / var(--tw-text-opacity, 1));
+}.text-emerald-900 {
+  --tw-text-opacity: 1;
+  color: rgb(6 78 59 / var(--tw-text-opacity, 1));
+}.text-emerald-950 {
+  --tw-text-opacity: 1;
+  color: rgb(2 44 34 / var(--tw-text-opacity, 1));
+}.text-indigo-100 {
+  --tw-text-opacity: 1;
+  color: rgb(224 231 255 / var(--tw-text-opacity, 1));
+}.text-indigo-200 {
+  --tw-text-opacity: 1;
+  color: rgb(199 210 254 / var(--tw-text-opacity, 1));
+}.text-indigo-400 {
+  --tw-text-opacity: 1;
+  color: rgb(129 140 248 / var(--tw-text-opacity, 1));
+}.text-indigo-500 {
+  --tw-text-opacity: 1;
+  color: rgb(99 102 241 / var(--tw-text-opacity, 1));
+}.text-indigo-600 {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.text-indigo-700 {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.text-indigo-900 {
+  --tw-text-opacity: 1;
+  color: rgb(49 46 129 / var(--tw-text-opacity, 1));
+}.text-rose-700 {
+  --tw-text-opacity: 1;
+  color: rgb(190 18 60 / var(--tw-text-opacity, 1));
+}.text-rose-800 {
+  --tw-text-opacity: 1;
+  color: rgb(159 18 57 / var(--tw-text-opacity, 1));
+}.text-rose-900 {
+  --tw-text-opacity: 1;
+  color: rgb(136 19 55 / var(--tw-text-opacity, 1));
+}.text-rose-950 {
+  --tw-text-opacity: 1;
+  color: rgb(76 5 25 / var(--tw-text-opacity, 1));
+}.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+}.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.opacity-40 {
+  opacity: 0.4;
+}.shadow {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-inner {
+  --tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.shadow-emerald-600\/30 {
+  --tw-shadow-color: rgb(5 150 105 / 0.3);
+  --tw-shadow: var(--tw-shadow-colored);
+}.ring-4 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}.ring-indigo-500 {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}.backdrop-blur-md {
+  --tw-backdrop-blur: blur(12px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.backdrop-blur-sm {
+  --tw-backdrop-blur: blur(4px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}.duration-200 {
+  transition-duration: 200ms;
+}.duration-300 {
+  transition-duration: 300ms;
+}.duration-500 {
+  transition-duration: 500ms;
+}.selection\:bg-indigo-500 *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.selection\:bg-indigo-500::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(99 102 241 / var(--tw-bg-opacity, 1));
+}.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.hover\:border-indigo-400:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(129 140 248 / var(--tw-border-opacity, 1));
+}.hover\:border-indigo-500:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(99 102 241 / var(--tw-border-opacity, 1));
+}.hover\:border-slate-300:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1));
+}.hover\:bg-black:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}.hover\:bg-emerald-600:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 150 105 / var(--tw-bg-opacity, 1));
+}.hover\:bg-emerald-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(4 120 87 / var(--tw-bg-opacity, 1));
+}.hover\:bg-indigo-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(224 231 255 / var(--tw-bg-opacity, 1));
+}.hover\:bg-indigo-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 242 255 / var(--tw-bg-opacity, 1));
+}.hover\:bg-indigo-50\/60:hover {
+  background-color: rgb(238 242 255 / 0.6);
+}.hover\:bg-indigo-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(67 56 202 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-200:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+}.hover\:bg-slate-300:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(203 213 225 / var(--tw-bg-opacity, 1));
+}.hover\:bg-white:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}.hover\:bg-white\/25:hover {
+  background-color: rgb(255 255 255 / 0.25);
+}.hover\:bg-white\/30:hover {
+  background-color: rgb(255 255 255 / 0.3);
+}.hover\:text-indigo-600:hover {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}.hover\:text-indigo-700:hover {
+  --tw-text-opacity: 1;
+  color: rgb(67 56 202 / var(--tw-text-opacity, 1));
+}.hover\:text-slate-700:hover {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+}.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}.hover\:shadow:hover {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.hover\:shadow-md:hover {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}.hover\:shadow-indigo-200:hover {
+  --tw-shadow-color: #c7d2fe;
+  --tw-shadow: var(--tw-shadow-colored);
+}.focus\:border-indigo-600:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(79 70 229 / var(--tw-border-opacity, 1));
+}.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}.focus\:ring-indigo-500:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(99 102 241 / var(--tw-ring-opacity, 1));
+}.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.active\:scale-\[0\.98\]:active {
+  --tw-scale-x: 0.98;
+  --tw-scale-y: 0.98;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}.active\:scale-\[0\.99\]:active {
+  --tw-scale-x: 0.99;
+  --tw-scale-y: 0.99;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}@media (min-width: 640px) {
+
+  .sm\:h-96 {
+    height: 24rem;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .sm\:flex-row {
+    flex-direction: row;
+  }
+
+  .sm\:items-center {
+    align-items: center;
+  }
+
+  .sm\:gap-2 {
+    gap: 0.5rem;
+  }
+
+  .sm\:gap-4 {
+    gap: 1rem;
+  }
+
+  .sm\:self-auto {
+    align-self: auto;
+  }
+
+  .sm\:p-5 {
+    padding: 1.25rem;
+  }
+
+  .sm\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\:p-8 {
+    padding: 2rem;
+  }
+
+  .sm\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .sm\:text-5xl {
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}@media (min-width: 768px) {
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .md\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}@media (min-width: 1024px) {
+
+  .lg\:p-8 {
+    padding: 2rem;
+  }
+}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white"><script>(function(d){var t=d.createElement('template');t.innerHTML="\u003cdiv style=\"all:initial;display:block;background:#FFFFFF;border-bottom:1px solid rgba(15,23,42,.12)\">\u003cdiv style=\"all:initial;display:block;box-sizing:border-box;max-width:72rem;margin:0 auto;padding:8px 16px\">\u003cimg src=\"data:image/png;base64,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\" alt=\"Your Company\" width=\"124\" height=\"28\" style=\"all:initial;display:block;width:min(124px,60vw);height:28px;object-fit:contain;object-position:left\">\u003c/div>\u003c/div>";d.documentElement.insertBefore(t.content,d.body);d.currentScript.remove()})(document)</script>
+
+  <!-- Confetti Canvas for Celebrations -->
+  <canvas id="confettiCanvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>
+
+  <!-- Notification Banner -->
+  <div id="toastMessage" class="fixed top-5 right-5 z-50 bg-slate-900 text-white px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 transform translate-y-[-150%] transition-transform duration-300 font-medium">
+    <span id="toastIcon">⭐</span>
+    <span id="toastText">Great job, Leo!</span>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center text-2xl shadow-inner border border-white/30">
+          🚀
+        </div>
+        <div>
+          <h1 class="text-xl md:text-2xl font-black tracking-tight font-fun">Leo's Word Quiz</h1>
+          <p class="text-xs text-indigo-100 font-medium">10 Core Vocabulary Words to Master</p>
+        </div>
+      </div>
+      
+      <!-- Quick Speech Sound Toggle -->
+      <div class="flex items-center gap-2">
+        <button id="audioMuteBtn" class="flex items-center gap-1.5 px-3 py-1.5 bg-white/15 hover:bg-white/25 active:scale-95 rounded-xl text-xs font-semibold backdrop-blur-sm transition">
+          <span id="audioIcon">🔊</span>
+          <span id="audioStatusText">Sound On</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="max-w-6xl mx-auto px-4 flex gap-1 sm:gap-2 overflow-x-auto scrollbar-none border-t border-white/10 text-sm font-semibold">
+      <button onclick="switchTab('flashcards')" id="tabBtn-flashcards" class="tab-button py-2.5 px-4 border-b-2 border-white text-white flex items-center gap-2 whitespace-nowrap transition">
+        <span>📇</span> Flashcards
+      </button>
+      <button onclick="switchTab('learn')" id="tabBtn-learn" class="tab-button py-2.5 px-4 border-b-2 border-transparent text-indigo-100 hover:text-white flex items-center gap-2 whitespace-nowrap transition">
+        <span>🧠</span> Learn Mode
+      </button>
+      <button onclick="switchTab('match')" id="tabBtn-match" class="tab-button py-2.5 px-4 border-b-2 border-transparent text-indigo-100 hover:text-white flex items-center gap-2 whitespace-nowrap transition">
+        <span>⚡</span> Match Game
+      </button>
+      <button onclick="switchTab('tests')" id="tabBtn-tests" class="tab-button py-2.5 px-4 border-b-2 border-transparent text-indigo-100 hover:text-white flex items-center gap-2 whitespace-nowrap transition">
+        <span>📝</span> 5 Practice Tests
+      </button>
+      <button onclick="switchTab('glossary')" id="tabBtn-glossary" class="tab-button py-2.5 px-4 border-b-2 border-transparent text-indigo-100 hover:text-white flex items-center gap-2 whitespace-nowrap transition">
+        <span>📚</span> Word Bank
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- ========================================== -->
+    <!-- SECTION 1: FLASHCARDS                      -->
+    <!-- ========================================== -->
+    <section id="section-flashcards" class="tab-section block">
+      <div class="flex flex-col items-center max-w-2xl mx-auto">
+        
+        <!-- Header & Progress -->
+        <div class="w-full flex items-center justify-between mb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full">Flashcards</span>
+            <span id="fcCounter" class="text-sm font-semibold text-slate-500 ml-2">Card 1 of 10</span>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="shuffleFlashcards()" title="Shuffle Flashcards" class="p-2 text-slate-600 hover:text-indigo-600 hover:bg-white rounded-lg transition border border-slate-200 shadow-sm flex items-center gap-1 text-xs font-medium">
+              🔀 Shuffle
+            </button>
+            <button onclick="speakCurrentWord()" title="Listen to pronunciation" class="p-2 text-slate-600 hover:text-indigo-600 hover:bg-white rounded-lg transition border border-slate-200 shadow-sm flex items-center gap-1 text-xs font-medium">
+              🔊 Pronounce
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full bg-slate-200 h-2 rounded-full mb-6 overflow-hidden">
+          <div id="fcProgressBar" class="bg-indigo-600 h-full rounded-full transition-all duration-300" style="width: 10%;"></div>
+        </div>
+
+        <!-- The Interactive 3D Card -->
+        <div class="w-full h-80 sm:h-96 perspective-1000 cursor-pointer select-none mb-6" onclick="flipFlashcard()">
+          <div id="flashcardInner" class="w-full h-full relative transform-style-3d transition-transform duration-500 shadow-xl rounded-3xl">
+            
+            <!-- Front of Card (Word) -->
+            <div class="absolute inset-0 backface-hidden bg-white border-2 border-indigo-100 rounded-3xl p-8 flex flex-col justify-between items-center text-center shadow-sm">
+              <div class="w-full flex justify-between items-center text-xs font-semibold text-slate-400">
+                <span class="bg-slate-100 px-3 py-1 rounded-full text-slate-600" id="fcPartOfSpeech">Verb</span>
+                <span class="flex items-center gap-1 text-indigo-500 hover:text-indigo-700" onclick="event.stopPropagation(); speakCurrentWord();">
+                  <svg class="w-4 h-4 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>
+                  Listen
+                </span>
+              </div>
+
+              <div class="my-auto">
+                <h2 id="fcWord" class="text-4xl sm:text-5xl font-black text-indigo-900 font-fun tracking-wide mb-2">Embark</h2>
+                <p id="fcPhonetic" class="text-sm font-medium text-slate-400 italic">/em·​bark/</p>
+              </div>
+
+              <div class="text-xs font-semibold text-indigo-500 flex items-center gap-1 bg-indigo-50 px-3 py-1.5 rounded-full">
+                <span>🔄 Click anywhere to flip & see definition</span>
+              </div>
+            </div>
+
+            <!-- Back of Card (Definition) -->
+            <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-700 via-indigo-800 to-purple-900 text-white rounded-3xl p-8 flex flex-col justify-between items-center text-center shadow-sm">
+              <div class="w-full flex justify-between items-center text-xs font-medium text-indigo-200">
+                <span class="bg-white/10 px-3 py-1 rounded-full">Definition & Context</span>
+                <span id="fcBackWord" class="font-bold text-white tracking-wider uppercase text-xs">Embark</span>
+              </div>
+
+              <div class="my-auto max-w-md">
+                <p id="fcDefinition" class="text-xl sm:text-2xl font-bold leading-relaxed mb-4 font-fun">
+                  To begin a journey, especially on a ship or airplane; or to start a new adventure.
+                </p>
+                <div class="p-3 bg-white/10 rounded-xl text-sm italic text-indigo-100 border border-white/10">
+                  "<span id="fcExample">Leo prepared to embark on a quest through the ancient jungle.</span>"
+                </div>
+              </div>
+
+              <div class="text-xs font-semibold text-indigo-200 flex items-center gap-1 bg-white/10 px-3 py-1.5 rounded-full">
+                <span>🔄 Click to flip back to word</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Flashcard Controls -->
+        <div class="flex items-center gap-4">
+          <button onclick="prevFlashcard()" class="p-3.5 bg-white border border-slate-200 hover:border-indigo-400 text-slate-700 hover:text-indigo-600 rounded-2xl shadow-sm hover:shadow transition active:scale-95 font-bold flex items-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            <span>Previous</span>
+          </button>
+          
+          <button onclick="flipFlashcard()" class="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl shadow-md hover:shadow-indigo-200 transition active:scale-95 font-bold flex items-center gap-2">
+            <span>Flip Card</span>
+          </button>
+
+          <button onclick="nextFlashcard()" class="p-3.5 bg-white border border-slate-200 hover:border-indigo-400 text-slate-700 hover:text-indigo-600 rounded-2xl shadow-sm hover:shadow transition active:scale-95 font-bold flex items-center gap-2">
+            <span>Next</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+          </button>
+        </div>
+        
+        <p class="text-xs text-slate-400 mt-4">Tip: You can use your keyboard <strong>Left / Right Arrow</strong> to switch cards and <strong>Spacebar</strong> to flip!</p>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 2: LEARN MODE (QUIZLET STYLE)      -->
+    <!-- ========================================== -->
+    <section id="section-learn" class="tab-section hidden">
+      <div class="max-w-2xl mx-auto">
+        
+        <!-- Learn Header Stats -->
+        <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-xl font-black text-slate-800 font-fun flex items-center gap-2">
+              <span>🧠 Quizlet Learn Game</span>
+            </h2>
+            <p class="text-xs text-slate-500">Answer correctly to move words from <span class="font-bold text-amber-500">Learning</span> to <span class="font-bold text-emerald-600">Mastered</span>!</p>
+          </div>
+          
+          <div class="flex items-center gap-4 text-center">
+            <div class="px-3 py-1 bg-amber-50 rounded-xl border border-amber-200">
+              <div id="learnRemainingCount" class="text-base font-extrabold text-amber-700">10</div>
+              <div class="text-[10px] uppercase font-bold text-amber-600">Remaining</div>
+            </div>
+            <div class="px-3 py-1 bg-emerald-50 rounded-xl border border-emerald-200">
+              <div id="learnMasteredCount" class="text-base font-extrabold text-emerald-700">0</div>
+              <div class="text-[10px] uppercase font-bold text-emerald-600">Mastered</div>
+            </div>
+            <button onclick="resetLearnGame()" class="p-2 text-slate-400 hover:text-slate-700 rounded-lg text-xs" title="Restart Learn Mode">
+              🔄 Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- Question Container -->
+        <div id="learnActiveCard" class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-8 transition-all">
+          <div class="flex justify-between items-center mb-4">
+            <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider bg-indigo-50 px-3 py-1 rounded-full">Definition Clue</span>
+            <span id="learnQuestionModeBadge" class="text-xs font-semibold text-slate-400">Multiple Choice</span>
+          </div>
+
+          <div class="min-h-[90px] mb-6 flex items-center">
+            <p id="learnPromptText" class="text-xl sm:text-2xl font-bold text-slate-800 leading-snug">
+              Loading prompt...
+            </p>
+          </div>
+
+          <!-- Multiple Choice Options Grid -->
+          <div id="learnOptionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+            <!-- Dynamically populated buttons -->
+          </div>
+
+          <!-- Typing Input Fallback for Advanced Mastery Rounds -->
+          <div id="learnTypingContainer" class="hidden flex-col gap-3">
+            <div class="relative">
+              <input type="text" id="learnTypeInput" placeholder="Type the vocabulary word here..." autocomplete="off" class="w-full px-4 py-3.5 text-lg font-bold border-2 border-slate-200 rounded-2xl focus:border-indigo-600 focus:outline-none transition">
+            </div>
+            <div class="flex gap-2">
+              <button onclick="submitLearnTyping()" class="flex-1 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow transition">
+                Check Word
+              </button>
+              <button onclick="dontKnowLearnTyping()" class="px-4 py-3 bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold rounded-xl transition text-sm">
+                I Don't Know
+              </button>
+            </div>
+          </div>
+
+          <!-- Feedback Box -->
+          <div id="learnFeedbackBox" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+            <div class="flex items-start gap-3">
+              <span id="learnFeedbackIcon" class="text-2xl">✅</span>
+              <div class="flex-1">
+                <h4 id="learnFeedbackTitle" class="font-bold text-base">Correct!</h4>
+                <p id="learnFeedbackDetail" class="text-sm mt-1 text-slate-600"></p>
+              </div>
+            </div>
+            <button id="learnFeedbackNextBtn" onclick="nextLearnQuestion()" class="mt-4 w-full py-2.5 bg-slate-900 hover:bg-black text-white font-bold rounded-xl text-sm transition">
+              Continue ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- Learn Completion Celebration View -->
+        <div id="learnFinishedCard" class="hidden bg-white rounded-3xl border border-emerald-200 shadow-xl p-8 text-center">
+          <div class="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-4xl mx-auto mb-4 animate-bounce">
+            🏆
+          </div>
+          <h3 class="text-3xl font-black text-slate-800 font-fun mb-2">Leo Mastered All 10 Words!</h3>
+          <p class="text-slate-600 mb-6">Incredible effort! You went through every definition and got them all 100% right.</p>
+          <div class="flex justify-center gap-4">
+            <button onclick="resetLearnGame()" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow transition">
+              Play Learn Again
+            </button>
+            <button onclick="switchTab('match')" class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold rounded-xl transition">
+              Try Match Game ➔
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 3: THE MATCH GAME                  -->
+    <!-- ========================================== -->
+    <section id="section-match" class="tab-section hidden">
+      <div class="max-w-4xl mx-auto">
+        
+        <!-- Game Status & Scoreboard -->
+        <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-sm mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold">
+              ⚡
+            </div>
+            <div>
+              <h2 class="text-lg font-black text-slate-800 font-fun">Speed Match Game</h2>
+              <p class="text-xs text-slate-500">Tap a word, then tap its matching definition to clear the board!</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="text-right">
+              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Timer</span>
+              <span id="matchTimer" class="text-2xl font-black text-indigo-600 font-mono">0.0s</span>
+            </div>
+            <div class="text-right">
+              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Matches</span>
+              <span id="matchCountText" class="text-2xl font-black text-emerald-600 font-fun">0 / 6</span>
+            </div>
+            <button onclick="restartMatchGame()" class="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs transition">
+              🔄 Restart
+            </button>
+          </div>
+        </div>
+
+        <!-- Match Grid -->
+        <div id="matchGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-4">
+          <!-- 12 tiles (6 words + 6 definitions) per quick-fire match round -->
+        </div>
+
+        <!-- Match Victory Overlay / Modal -->
+        <div id="matchWinModal" class="hidden mt-8 bg-gradient-to-br from-indigo-900 to-purple-900 text-white rounded-3xl p-8 text-center shadow-2xl border border-white/20">
+          <div class="text-5xl mb-3">⚡🎉</div>
+          <h3 class="text-3xl font-black font-fun mb-2">Sensational Speed, Leo!</h3>
+          <p class="text-indigo-200 mb-4 text-base">You cleared the match board in <span id="winTimeDisplay" class="font-bold text-white text-xl">0.0s</span>!</p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button onclick="restartMatchGame()" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl shadow transition">
+              Play Another Round (New Words)
+            </button>
+            <button onclick="switchTab('tests')" class="px-6 py-3 bg-white/20 hover:bg-white/30 text-white font-bold rounded-xl backdrop-blur-sm transition">
+              Take A Practice Test ➔
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 4: 5 PRACTICE TESTS                -->
+    <!-- ========================================== -->
+    <section id="section-tests" class="tab-section hidden">
+      <div class="max-w-3xl mx-auto">
+        
+        <!-- Test Selector Bar -->
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm mb-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+            <div>
+              <h2 class="text-xl font-black text-slate-800 font-fun">Leo's 5 Test Iterations</h2>
+              <p class="text-xs text-slate-500">Pick any test format below to test your mastery. Instant grading!</p>
+            </div>
+            <div id="testBestBadge" class="hidden text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-full">
+              Score: 100%
+            </div>
+          </div>
+
+          <!-- The 5 Test Tabs -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+            <button onclick="loadTest(1)" id="testTab-1" class="test-select-btn p-2.5 rounded-xl text-center border-2 border-indigo-600 bg-indigo-50/50 text-indigo-900 font-bold text-xs transition">
+              <span class="block text-sm mb-0.5">Test 1</span>
+              <span class="text-[10px] text-slate-500 font-normal">Core Definitions</span>
+            </button>
+            <button onclick="loadTest(2)" id="testTab-2" class="test-select-btn p-2.5 rounded-xl text-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-bold text-xs transition">
+              <span class="block text-sm mb-0.5">Test 2</span>
+              <span class="text-[10px] text-slate-500 font-normal">Fill-in Blank</span>
+            </button>
+            <button onclick="loadTest(3)" id="testTab-3" class="test-select-btn p-2.5 rounded-xl text-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-bold text-xs transition">
+              <span class="block text-sm mb-0.5">Test 3</span>
+              <span class="text-[10px] text-slate-500 font-normal">True / False</span>
+            </button>
+            <button onclick="loadTest(4)" id="testTab-4" class="test-select-btn p-2.5 rounded-xl text-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-bold text-xs transition">
+              <span class="block text-sm mb-0.5">Test 4</span>
+              <span class="text-[10px] text-slate-500 font-normal">Synonym / Match</span>
+            </button>
+            <button onclick="loadTest(5)" id="testTab-5" class="test-select-btn p-2.5 rounded-xl text-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-bold text-xs transition">
+              <span class="block text-sm mb-0.5">Test 5</span>
+              <span class="text-[10px] text-slate-500 font-normal">Master Challenge</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Test Banner Info -->
+        <div class="bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-2xl p-5 mb-6 flex items-center justify-between">
+          <div>
+            <span id="currentTestBadge" class="text-[11px] uppercase tracking-wider font-extrabold text-indigo-400 bg-white/10 px-2.5 py-1 rounded-md">Iteration 1</span>
+            <h3 id="currentTestTitle" class="text-xl font-bold font-fun mt-1.5">Test 1: Definition Matching</h3>
+            <p id="currentTestDesc" class="text-xs text-slate-300 mt-0.5">Read each meaning carefully and choose the correct vocabulary word.</p>
+          </div>
+          <div class="text-right">
+            <span class="text-2xl font-black text-amber-400 font-fun">10 Qs</span>
+            <span class="block text-[10px] text-slate-400 font-semibold uppercase">Total</span>
+          </div>
+        </div>
+
+        <!-- Test Questions Form Container -->
+        <form id="testForm" onsubmit="event.preventDefault(); submitActiveTest();" class="space-y-4">
+          <div id="testQuestionsList" class="space-y-4">
+            <!-- Dynamically populated 10 questions -->
+          </div>
+
+          <!-- Submit / Review Action Area -->
+          <div class="pt-4 flex flex-col sm:flex-row gap-3">
+            <button type="submit" id="submitTestBtn" class="flex-1 py-4 bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-extrabold text-lg rounded-2xl shadow-lg shadow-emerald-600/30 transition flex items-center justify-center gap-2">
+              <span>Grade My Test, Leo!</span>
+              <span>🚀</span>
+            </button>
+            <button type="button" onclick="resetActiveTest()" class="px-6 py-4 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold rounded-2xl transition text-sm">
+              Clear Answers
+            </button>
+          </div>
+        </form>
+
+        <!-- Test Results Report Card (hidden until submitted) -->
+        <div id="testResultsBox" class="hidden mt-8 bg-white rounded-3xl border-2 border-indigo-200 p-6 sm:p-8 shadow-xl">
+          <div class="text-center pb-6 border-b border-slate-100">
+            <div id="resultScoreEmoji" class="text-5xl mb-2">🎉</div>
+            <h3 class="text-2xl font-black text-slate-800 font-fun" id="resultGradeText">Outstanding Job, Leo!</h3>
+            <p class="text-slate-500 text-sm mt-1" id="resultSubText">You scored 10 out of 10 points (100%)</p>
+            
+            <div class="flex items-center justify-center gap-6 mt-4">
+              <div class="text-center">
+                <span class="text-xs font-bold text-slate-400 uppercase">Score</span>
+                <span id="resultScoreNumber" class="text-3xl font-black text-indigo-600 block">10 / 10</span>
+              </div>
+              <div class="w-px h-10 bg-slate-200"></div>
+              <div class="text-center">
+                <span class="text-xs font-bold text-slate-400 uppercase">Grade</span>
+                <span id="resultGradeBadge" class="text-3xl font-black text-emerald-600 block">A+</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Answer Key Review -->
+          <div class="mt-6">
+            <h4 class="font-bold text-slate-700 mb-3 text-sm flex items-center justify-between">
+              <span>Question-by-Question Breakdown:</span>
+              <span class="text-xs font-normal text-slate-500">Review your answers</span>
+            </h4>
+            <div id="testBreakdownList" class="space-y-3">
+              <!-- Dynamically populated review items -->
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap gap-3 justify-center">
+            <button onclick="retakeActiveTest()" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-sm transition">
+              Retake This Test
+            </button>
+            <button onclick="nextTestIteration()" class="px-6 py-3 bg-slate-900 hover:bg-black text-white font-bold rounded-xl text-sm transition">
+              Try Next Test Iteration ➔
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECTION 5: WORD BANK / GLOSSARY            -->
+    <!-- ========================================== -->
+    <section id="section-glossary" class="tab-section hidden">
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-black text-slate-800 font-fun">Leo's Vocabulary Bank</h2>
+            <p class="text-xs text-slate-500">All 10 vocabulary words with definitions, parts of speech, and sample sentences.</p>
+          </div>
+          <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-full border border-indigo-100 self-start sm:self-auto">
+            10 Words Total
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="glossaryGrid">
+          <!-- Dynamically populated word bank cards -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-12 py-6 text-center text-xs text-slate-500 font-medium">
+    <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>⭐ Designed especially for <strong>Leo's Word Quiz</strong> study sessions.</p>
+      <div class="flex gap-4">
+        <span>Embark • Navigate • Exert • Recline • Maneuver</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT LOGIC                           -->
+  <!-- ========================================== -->
+  <script>
+    /* ==========================================
+       DATA: VOCABULARY WORDS & DEFINITIONS
+       ========================================== */
+    const VOCAB_LIST = [
+      {
+        word: "Embark",
+        partOfSpeech: "verb",
+        phonetic: "/em-BARK/",
+        definition: "To begin a journey, especially on a ship or airplane; to set out on a new project or venture.",
+        example: "Leo and his family will embark on an exciting summer cruise tomorrow morning.",
+        synonyms: ["Begin", "Launch", "Set sail", "Commence"],
+        antonyms: ["Finish", "Arrive", "End"]
+      },
+      {
+        word: "Navigate",
+        partOfSpeech: "verb",
+        phonetic: "/NAV-uh-gayt/",
+        definition: "To steer, guide, or direct the route of a ship, aircraft, or vehicle; to find one's way through an area.",
+        example: "With the help of a compass and map, they learned to navigate through the dense forest.",
+        synonyms: ["Steer", "Guide", "Pilot", "Direct"],
+        antonyms: ["Get lost", "Wander aimlessly"]
+      },
+      {
+        word: "Exert",
+        partOfSpeech: "verb",
+        phonetic: "/ig-ZURT/",
+        definition: "To put forth or bring to bear physical strength, vigorous effort, or strong influence.",
+        example: "Leo had to exert all his muscle strength to hoist the heavy backpack onto the bench.",
+        synonyms: ["Apply", "Strive", "Employ", "Wield"],
+        antonyms: ["Relax", "Rest", "Idle"]
+      },
+      {
+        word: "Recline",
+        partOfSpeech: "verb",
+        phonetic: "/rih-KLYNE/",
+        definition: "To lean back or lie down comfortably in a rested position.",
+        example: "After finishing his homework, Leo decided to recline in the hammock with a good book.",
+        synonyms: ["Lean back", "Lounge", "Lie down", "Rest"],
+        antonyms: ["Stand up", "Sit erect", "Rise"]
+      },
+      {
+        word: "Maneuver",
+        partOfSpeech: "verb & noun",
+        phonetic: "/muh-NOO-vur/",
+        definition: "To move, steer, or guide skillfully through a tight space or tricky situation.",
+        example: "He had to maneuver his bicycle carefully around the cones during the obstacle course.",
+        synonyms: ["Guide", "Navigate", "Manipulate", "Steer"],
+        antonyms: ["Bungle", "Collide", "Stumble"]
+      },
+      {
+        word: "Wade",
+        partOfSpeech: "verb",
+        phonetic: "/WAYD/",
+        definition: "To walk through water, mud, or snow with effort because it slows you down.",
+        example: "The children took off their sneakers to wade through the cool creek water.",
+        synonyms: ["Paddle", "Trudge", "Trek through water", "Splash"],
+        antonyms: ["Fly", "Glide", "Sprint on dry land"]
+      },
+      {
+        word: "Suspend",
+        partOfSpeech: "verb",
+        phonetic: "/suh-SPEND/",
+        definition: "To hang something from above, or to temporarily pause, delay, or stop an activity.",
+        example: "The principal had to suspend recess until the heavy rain shower passed.",
+        synonyms: ["Hang", "Pause", "Delay", "Halt temporarily"],
+        antonyms: ["Continue", "Resume", "Drop"]
+      },
+      {
+        word: "Transmit",
+        partOfSpeech: "verb",
+        phonetic: "/trans-MIT/",
+        definition: "To send, broadcast, or pass along a signal, message, sound, or information across a distance.",
+        example: "The satellite will transmit high-definition photos of the planet back to Earth.",
+        synonyms: ["Broadcast", "Send", "Transfer", "Relay"],
+        antonyms: ["Receive", "Block", "Intercept"]
+      },
+      {
+        word: "Dismount",
+        partOfSpeech: "verb",
+        phonetic: "/dis-MOWNT/",
+        definition: "To get off or step down from something you were riding or climbing, like a horse or bicycle.",
+        example: "Leo was instructed to dismount his scooter before entering the school hallway.",
+        synonyms: ["Get off", "Step down", "Alight", "Descend"],
+        antonyms: ["Mount", "Climb on", "Board"]
+      },
+      {
+        word: "Transfer",
+        partOfSpeech: "verb & noun",
+        phonetic: "/trans-FUR/",
+        definition: "To move, carry, or shift someone or something from one place, person, or position to another.",
+        example: "The teacher asked Leo to transfer his files from the tablet to the class folder.",
+        synonyms: ["Move", "Shift", "Relocate", "Pass over"],
+        antonyms: ["Keep", "Hold", "Remain"]
+      }
+    ];
+
+    /* ==========================================
+       SYNTHESIZER SOUND ENGINE (Zero Dependencies)
+       ========================================== */
+    let audioEnabled = true;
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    let audioCtx = null;
+
+    function getAudioContext() {
+      if (!audioCtx) {
+        audioCtx = new AudioContext();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, type = 'sine', duration = 0.15, gainVal = 0.1) {
+      if (!audioEnabled) return;
+      try {
+        const ctx = getAudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        gain.gain.setValueAtTime(gainVal, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration);
+      } catch (e) {
+        // Audio fallback
+      }
+    }
+
+    function soundFlip() {
+      playTone(400, 'sine', 0.08, 0.05);
+    }
+
+    function soundCorrect() {
+      if (!audioEnabled) return;
+      playTone(523.25, 'triangle', 0.1, 0.08); // C5
+      setTimeout(() => playTone(659.25, 'triangle', 0.15, 0.08), 80); // E5
+      setTimeout(() => playTone(783.99, 'triangle', 0.25, 0.09), 160); // G5
+    }
+
+    function soundIncorrect() {
+      if (!audioEnabled) return;
+      playTone(260, 'sawtooth', 0.15, 0.07);
+      setTimeout(() => playTone(220, 'sawtooth', 0.25, 0.07), 120);
+    }
+
+    function soundFanfare() {
+      if (!audioEnabled) return;
+      const notes = [523.25, 659.25, 783.99, 1046.50];
+      notes.forEach((freq, idx) => {
+        setTimeout(() => playTone(freq, 'sine', 0.22, 0.1), idx * 100);
+      });
+    }
+
+    // Toggle Audio
+    document.getElementById('audioMuteBtn').addEventListener('click', () => {
+      audioEnabled = !audioEnabled;
+      const icon = document.getElementById('audioIcon');
+      const text = document.getElementById('audioStatusText');
+      if (audioEnabled) {
+        icon.textContent = '🔊';
+        text.textContent = 'Sound On';
+        showToast('Sound enabled 🎵');
+      } else {
+        icon.textContent = '🔇';
+        text.textContent = 'Muted';
+        showToast('Sound muted');
+      }
+    });
+
+    // Native Speech Synthesis for Pronunciation
+    function speakWord(text) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); // Stop prior
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.rate = 0.85; // Slightly slower, clear for kids
+        utterance.pitch = 1.05;
+        window.speechSynthesis.speak(utterance);
+      } else {
+        showToast(`Pronunciation: ${text}`);
+      }
+    }
+
+    function showToast(msg, icon = '⭐') {
+      const toast = document.getElementById('toastMessage');
+      const text = document.getElementById('toastText');
+      const ico = document.getElementById('toastIcon');
+      text.textContent = msg;
+      ico.textContent = icon;
+      toast.classList.remove('translate-y-[-150%]');
+      setTimeout(() => {
+        toast.classList.add('translate-y-[-150%]');
+      }, 2500);
+    }
+
+    /* ==========================================
+       CONFETTI CANNON ANIMATION
+       ========================================== */
+    const canvas = document.getElementById('confettiCanvas');
+    const ctxCanvas = canvas.getContext('2d');
+    let confettiParticles = [];
+    let confettiAnimationId = null;
+
+    function resizeConfetti() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfetti);
+    resizeConfetti();
+
+    function triggerConfetti() {
+      soundFanfare();
+      confettiParticles = [];
+      const colors = ['#6366f1', '#ec4899', '#10b981', '#f59e0b', '#3b82f6', '#8b5cf6'];
+      for (let i = 0; i < 110; i++) {
+        confettiParticles.push({
+          x: canvas.width / 2,
+          y: canvas.height / 2,
+          r: Math.random() * 6 + 4,
+          dx: (Math.random() - 0.5) * 16,
+          dy: (Math.random() - 0.5) * 16 - 3,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          tilt: Math.random() * 10,
+          tiltAngle: 0,
+          tiltAngleInc: (Math.random() * 0.08) + 0.05,
+          life: 120
+        });
+      }
+      if (!confettiAnimationId) {
+        animateConfetti();
+      }
+    }
+
+    function animateConfetti() {
+      ctxCanvas.clearRect(0, 0, canvas.width, canvas.height);
+      confettiParticles.forEach((p, idx) => {
+        p.tiltAngle += p.tiltAngleInc;
+        p.y += (Math.cos(p.tiltAngle) + 1 + p.r / 2) / 2 + p.dy;
+        p.x += Math.sin(p.tiltAngle) * 2 + p.dx;
+        p.dy += 0.15; // gravity
+        p.dx *= 0.98;
+        p.life--;
+
+        ctxCanvas.beginPath();
+        ctxCanvas.lineWidth = p.r;
+        ctxCanvas.strokeStyle = p.color;
+        ctxCanvas.moveTo(p.x + p.tilt + p.r / 2, p.y);
+        ctxCanvas.lineTo(p.x + p.tilt, p.y + p.tilt + p.r / 2);
+        ctxCanvas.stroke();
+
+        if (p.life <= 0 || p.y > canvas.height) {
+          confettiParticles.splice(idx, 1);
+        }
+      });
+
+      if (confettiParticles.length > 0) {
+        confettiAnimationId = requestAnimationFrame(animateConfetti);
+      } else {
+        cancelAnimationFrame(confettiAnimationId);
+        confettiAnimationId = null;
+        ctxCanvas.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    /* ==========================================
+       TAB SWITCHING NAVIGATION
+       ========================================== */
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
+      document.querySelectorAll('.tab-button').forEach(btn => {
+        btn.classList.remove('border-white', 'text-white');
+        btn.classList.add('border-transparent', 'text-indigo-100');
+      });
+
+      const targetSec = document.getElementById(`section-${tabId}`);
+      const targetBtn = document.getElementById(`tabBtn-${tabId}`);
+      if (targetSec && targetBtn) {
+        targetSec.classList.remove('hidden');
+        targetBtn.classList.add('border-white', 'text-white');
+        targetBtn.classList.remove('border-transparent', 'text-indigo-100');
+      }
+
+      if (tabId === 'match' && matchGameCards.length === 0) {
+        initMatchGame();
+      } else if (tabId === 'learn' && learnQueue.length === 0) {
+        initLearnGame();
+      }
+    }
+
+    /* ==========================================
+       1. FLASHCARDS LOGIC
+       ========================================== */
+    let currentFcIndex = 0;
+    let isFlipped = false;
+    let flashcardDeck = [...VOCAB_LIST];
+
+    function updateFlashcardUI() {
+      const card = flashcardDeck[currentFcIndex];
+      const inner = document.getElementById('flashcardInner');
+      
+      // If currently flipped, flip back smoothly before swapping content
+      if (isFlipped) {
+        inner.classList.remove('rotate-y-180');
+        isFlipped = false;
+      }
+
+      setTimeout(() => {
+        document.getElementById('fcWord').textContent = card.word;
+        document.getElementById('fcPhonetic').textContent = card.phonetic;
+        document.getElementById('fcPartOfSpeech').textContent = card.partOfSpeech;
+        document.getElementById('fcDefinition').textContent = card.definition;
+        document.getElementById('fcExample').textContent = card.example;
+        document.getElementById('fcBackWord').textContent = card.word;
+        document.getElementById('fcCounter').textContent = `Card ${currentFcIndex + 1} of ${flashcardDeck.length}`;
+        document.getElementById('fcProgressBar').style.width = `${((currentFcIndex + 1) / flashcardDeck.length) * 100}%`;
+      }, 150);
+    }
+
+    function flipFlashcard() {
+      soundFlip();
+      const inner = document.getElementById('flashcardInner');
+      isFlipped = !isFlipped;
+      if (isFlipped) {
+        inner.classList.add('rotate-y-180');
+      } else {
+        inner.classList.remove('rotate-y-180');
+      }
+    }
+
+    function nextFlashcard() {
+      currentFcIndex = (currentFcIndex + 1) % flashcardDeck.length;
+      updateFlashcardUI();
+    }
+
+    function prevFlashcard() {
+      currentFcIndex = (currentFcIndex - 1 + flashcardDeck.length) % flashcardDeck.length;
+      updateFlashcardUI();
+    }
+
+    function shuffleFlashcards() {
+      soundFlip();
+      flashcardDeck.sort(() => Math.random() - 0.5);
+      currentFcIndex = 0;
+      updateFlashcardUI();
+      showToast("Flashcards shuffled! 🔀");
+    }
+
+    function speakCurrentWord() {
+      const card = flashcardDeck[currentFcIndex];
+      if (card) speakWord(card.word);
+    }
+
+    // Keyboard Shortcuts for Flashcards
+    window.addEventListener('keydown', (e) => {
+      const fcSec = document.getElementById('section-flashcards');
+      if (fcSec && !fcSec.classList.contains('hidden')) {
+        if (e.code === 'Space') {
+          e.preventDefault();
+          flipFlashcard();
+        } else if (e.code === 'ArrowRight') {
+          nextFlashcard();
+        } else if (e.code === 'ArrowLeft') {
+          prevFlashcard();
+        }
+      }
+    });
+
+    /* ==========================================
+       2. QUIZLET LEARN MODE LOGIC
+       ========================================== */
+    let learnQueue = [];
+    let learnMastered = [];
+    let currentLearnItem = null;
+    let isTypingRound = false;
+
+    function initLearnGame() {
+      learnQueue = VOCAB_LIST.map(item => ({ ...item, streak: 0 }));
+      learnMastered = [];
+      document.getElementById('learnActiveCard').classList.remove('hidden');
+      document.getElementById('learnFinishedCard').classList.add('hidden');
+      loadNextLearnQuestion();
+    }
+
+    function resetLearnGame() {
+      initLearnGame();
+      showToast("Learn Mode has been reset! 🔄");
+    }
+
+    function updateLearnStats() {
+      document.getElementById('learnRemainingCount').textContent = learnQueue.length;
+      document.getElementById('learnMasteredCount').textContent = learnMastered.length;
+    }
+
+    function loadNextLearnQuestion() {
+      updateLearnStats();
+      const feedbackBox = document.getElementById('learnFeedbackBox');
+      feedbackBox.classList.add('hidden');
+
+      if (learnQueue.length === 0) {
+        // Complete!
+        document.getElementById('learnActiveCard').classList.add('hidden');
+        document.getElementById('learnFinishedCard').classList.remove('hidden');
+        triggerConfetti();
+        return;
+      }
+
+      // Pick next in queue
+      currentLearnItem = learnQueue[0];
+      // If item has streak >= 1, we test with typing mode for real mastery!
+      isTypingRound = currentLearnItem.streak >= 1;
+
+      document.getElementById('learnPromptText').textContent = currentLearnItem.definition;
+      
+      const optContainer = document.getElementById('learnOptionsContainer');
+      const typingContainer = document.getElementById('learnTypingContainer');
+      const modeBadge = document.getElementById('learnQuestionModeBadge');
+
+      if (!isTypingRound) {
+        // Multiple Choice Mode
+        modeBadge.textContent = "Step 1: Multiple Choice";
+        optContainer.classList.remove('hidden');
+        typingContainer.classList.add('hidden');
+
+        // Pick 3 distractors
+        const distractors = VOCAB_LIST
+          .filter(v => v.word !== currentLearnItem.word)
+          .sort(() => Math.random() - 0.5)
+          .slice(0, 3)
+          .map(v => v.word);
+
+        const choices = [...distractors, currentLearnItem.word].sort(() => Math.random() - 0.5);
+
+        optContainer.innerHTML = choices.map(choice => `
+          <button onclick="handleLearnChoice('${choice}')" class="learn-option-btn w-full p-4 text-left font-bold text-slate-700 bg-slate-50 hover:bg-indigo-50 border-2 border-slate-200 hover:border-indigo-500 rounded-2xl transition active:scale-[0.98] flex items-center justify-between">
+            <span>${choice}</span>
+            <span class="text-xs text-slate-400">➔</span>
+          </button>
+        `).join('');
+
+      } else {
+        // Typing Mode
+        modeBadge.textContent = "Step 2: Recall & Type";
+        optContainer.classList.add('hidden');
+        typingContainer.classList.remove('hidden');
+        const input = document.getElementById('learnTypeInput');
+        input.value = '';
+        input.disabled = false;
+        setTimeout(() => input.focus(), 100);
+      }
+    }
+
+    function handleLearnChoice(selectedWord) {
+      const isCorrect = selectedWord.toLowerCase() === currentLearnItem.word.toLowerCase();
+      showLearnFeedback(isCorrect, selectedWord);
+    }
+
+    function submitLearnTyping() {
+      const input = document.getElementById('learnTypeInput');
+      const val = input.value.trim();
+      if (!val) return;
+      const isCorrect = val.toLowerCase() === currentLearnItem.word.toLowerCase();
+      input.disabled = true;
+      showLearnFeedback(isCorrect, val);
+    }
+
+    function dontKnowLearnTyping() {
+      showLearnFeedback(false, "Skipped");
+    }
+
+    function showLearnFeedback(isCorrect, userVal) {
+      const box = document.getElementById('learnFeedbackBox');
+      const title = document.getElementById('learnFeedbackTitle');
+      const detail = document.getElementById('learnFeedbackDetail');
+      const icon = document.getElementById('learnFeedbackIcon');
+      box.classList.remove('hidden');
+
+      if (isCorrect) {
+        soundCorrect();
+        box.className = "mt-6 p-4 rounded-2xl border bg-emerald-50 border-emerald-300 text-emerald-900";
+        icon.textContent = "🌟";
+        title.textContent = "Spot on, Leo! That's correct!";
+        detail.textContent = `"${currentLearnItem.word}" — ${currentLearnItem.definition}`;
+        currentLearnItem.streak += 1;
+
+        if (currentLearnItem.streak >= 2) {
+          // Word Mastered!
+          learnQueue.shift();
+          learnMastered.push(currentLearnItem);
+          showToast(`Mastered: ${currentLearnItem.word}! 🎉`);
+        } else {
+          // Rotate to end of queue for typing verification
+          learnQueue.shift();
+          learnQueue.push(currentLearnItem);
+        }
+      } else {
+        soundIncorrect();
+        box.className = "mt-6 p-4 rounded-2xl border bg-rose-50 border-rose-300 text-rose-900";
+        icon.textContent = "💡";
+        title.textContent = `Correct Answer: ${currentLearnItem.word}`;
+        detail.innerHTML = `You answered: <em>${userVal}</em>.<br><strong>Definition:</strong> ${currentLearnItem.definition}`;
+        currentLearnItem.streak = 0;
+        // Shift to end to try again
+        learnQueue.shift();
+        learnQueue.push(currentLearnItem);
+      }
+      updateLearnStats();
+    }
+
+    function nextLearnQuestion() {
+      loadNextLearnQuestion();
+    }
+
+    // Allow enter key in typing mode
+    document.getElementById('learnTypeInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        submitLearnTyping();
+      }
+    });
+
+    /* ==========================================
+       3. MATCH GAME LOGIC
+       ========================================== */
+    let matchGameCards = [];
+    let selectedFirstCard = null;
+    let matchedPairsCount = 0;
+    let matchTimerInterval = null;
+    let matchStartTime = null;
+    let isMatchProcessing = false;
+    const MATCH_SUBSET_SIZE = 6; // 6 words = 12 tiles
+
+    function initMatchGame() {
+      clearInterval(matchTimerInterval);
+      document.getElementById('matchTimer').textContent = "0.0s";
+      document.getElementById('matchWinModal').classList.add('hidden');
+      selectedFirstCard = null;
+      matchedPairsCount = 0;
+      isMatchProcessing = false;
+      document.getElementById('matchCountText').textContent = `0 / ${MATCH_SUBSET_SIZE}`;
+
+      // Pick 6 random words
+      const subset = [...VOCAB_LIST].sort(() => Math.random() - 0.5).slice(0, MATCH_SUBSET_SIZE);
+      
+      const tiles = [];
+      subset.forEach((item, idx) => {
+        // Word Tile
+        tiles.push({
+          id: `w-${idx}`,
+          pairId: item.word,
+          type: 'word',
+          text: item.word,
+          isMatched: false
+        });
+        // Definition Tile (concise definition)
+        tiles.push({
+          id: `d-${idx}`,
+          pairId: item.word,
+          type: 'def',
+          text: item.definition.split(';')[0], // Short summary
+          isMatched: false
+        });
+      });
+
+      // Shuffle tiles
+      tiles.sort(() => Math.random() - 0.5);
+      matchGameCards = tiles;
+
+      renderMatchGrid();
+    }
+
+    function renderMatchGrid() {
+      const grid = document.getElementById('matchGrid');
+      grid.innerHTML = matchGameCards.map(tile => `
+        <div id="tile-${tile.id}" onclick="handleMatchTileClick('${tile.id}')" 
+             class="match-tile select-none min-h-[110px] p-4 bg-white border-2 border-slate-200 hover:border-indigo-400 rounded-2xl shadow-sm flex items-center justify-center text-center cursor-pointer transition transform active:scale-95 duration-200">
+          <span class="${tile.type === 'word' ? 'text-lg sm:text-xl font-black text-indigo-900 font-fun' : 'text-xs sm:text-sm font-semibold text-slate-700 leading-snug'}">
+            ${tile.text}
+          </span>
+        </div>
+      `).join('');
+    }
+
+    function startMatchTimerIfNeeded() {
+      if (!matchStartTime) {
+        matchStartTime = Date.now();
+        matchTimerInterval = setInterval(() => {
+          const elapsed = ((Date.now() - matchStartTime) / 1000).toFixed(1);
+          document.getElementById('matchTimer').textContent = `${elapsed}s`;
+        }, 100);
+      }
+    }
+
+    function handleMatchTileClick(tileId) {
+      if (isMatchProcessing) return;
+      const tile = matchGameCards.find(t => t.id === tileId);
+      if (!tile || tile.isMatched) return;
+
+      startMatchTimerIfNeeded();
+      const el = document.getElementById(`tile-${tileId}`);
+
+      // If clicked the same card, deselect
+      if (selectedFirstCard && selectedFirstCard.id === tile.id) {
+        el.classList.remove('ring-4', 'ring-indigo-500', 'bg-indigo-50');
+        selectedFirstCard = null;
+        return;
+      }
+
+      if (!selectedFirstCard) {
+        // Select first card
+        selectedFirstCard = tile;
+        soundFlip();
+        el.classList.add('ring-4', 'ring-indigo-500', 'bg-indigo-50');
+      } else {
+        // Select second card -> Check Match
+        const firstEl = document.getElementById(`tile-${selectedFirstCard.id}`);
+        el.classList.add('ring-4', 'ring-indigo-500', 'bg-indigo-50');
+
+        if (selectedFirstCard.pairId === tile.pairId && selectedFirstCard.type !== tile.type) {
+          // MATCH!
+          isMatchProcessing = true;
+          soundCorrect();
+          tile.isMatched = true;
+          selectedFirstCard.isMatched = true;
+          matchedPairsCount++;
+          document.getElementById('matchCountText').textContent = `${matchedPairsCount} / ${MATCH_SUBSET_SIZE}`;
+
+          setTimeout(() => {
+            firstEl.className = "min-h-[110px] p-4 bg-emerald-100 border-2 border-emerald-400 rounded-2xl flex items-center justify-center opacity-40 transition scale-95 pointer-events-none";
+            el.className = "min-h-[110px] p-4 bg-emerald-100 border-2 border-emerald-400 rounded-2xl flex items-center justify-center opacity-40 transition scale-95 pointer-events-none";
+            selectedFirstCard = null;
+            isMatchProcessing = false;
+
+            if (matchedPairsCount === MATCH_SUBSET_SIZE) {
+              completeMatchGame();
+            }
+          }, 400);
+
+        } else {
+          // MISMATCH
+          isMatchProcessing = true;
+          soundIncorrect();
+          firstEl.classList.add('animate-shake', 'bg-rose-50', 'border-rose-400');
+          el.classList.add('animate-shake', 'bg-rose-50', 'border-rose-400');
+
+          setTimeout(() => {
+            firstEl.classList.remove('ring-4', 'ring-indigo-500', 'bg-indigo-50', 'animate-shake', 'bg-rose-50', 'border-rose-400');
+            el.classList.remove('ring-4', 'ring-indigo-500', 'bg-indigo-50', 'animate-shake', 'bg-rose-50', 'border-rose-400');
+            selectedFirstCard = null;
+            isMatchProcessing = false;
+          }, 700);
+        }
+      }
+    }
+
+    function completeMatchGame() {
+      clearInterval(matchTimerInterval);
+      const totalTime = ((Date.now() - matchStartTime) / 1000).toFixed(1);
+      matchStartTime = null;
+      document.getElementById('winTimeDisplay').textContent = `${totalTime} seconds`;
+      document.getElementById('matchWinModal').classList.remove('hidden');
+      triggerConfetti();
+    }
+
+    function restartMatchGame() {
+      matchStartTime = null;
+      initMatchGame();
+      showToast("Match Game reshuffled! Ready, set, go! ⚡");
+    }
+
+    /* ==========================================
+       4. THE 5 PRACTICE TESTS ENGINE
+       ========================================== */
+    const TEST_DATABASE = {
+      1: {
+        title: "Test 1: Core Definitions Mastery",
+        desc: "Match the definition with the exact vocabulary word it describes.",
+        questions: [
+          { q: "To skillfully guide or steer something through a narrow or difficult space.", answer: "Maneuver", options: ["Recline", "Wade", "Maneuver", "Suspend"] },
+          { q: "To begin an adventure, journey, or project (especially on a ship or airplane).", answer: "Embark", options: ["Transfer", "Embark", "Navigate", "Dismount"] },
+          { q: "To send, broadcast, or pass along a signal, message, or sound.", answer: "Transmit", options: ["Exert", "Wade", "Recline", "Transmit"] },
+          { q: "To apply or put forth physical strength, energy, or strong effort.", answer: "Exert", options: ["Exert", "Dismount", "Suspend", "Navigate"] },
+          { q: "To climb down or get off a bicycle, horse, or apparatus.", answer: "Dismount", options: ["Embark", "Transfer", "Dismount", "Maneuver"] },
+          { q: "To steer, guide, or plan a route through a course or tricky terrain.", answer: "Navigate", options: ["Transmit", "Navigate", "Wade", "Exert"] },
+          { q: "To walk with effort through water, mud, or snow.", answer: "Wade", options: ["Suspend", "Recline", "Embark", "Wade"] },
+          { q: "To hang from above, or to temporarily pause and stop an ongoing event.", answer: "Suspend", options: ["Suspend", "Maneuver", "Transmit", "Transfer"] },
+          { q: "To move or shift someone or something from one place to another.", answer: "Transfer", options: ["Navigate", "Exert", "Transfer", "Dismount"] },
+          { q: "To lean back or lie down comfortably in a rested position.", answer: "Recline", options: ["Wade", "Recline", "Embark", "Suspend"] }
+        ]
+      },
+      2: {
+        title: "Test 2: Context Clues & Fill-in-the-Blank",
+        desc: "Read each real-world sentence and choose the missing vocabulary word.",
+        questions: [
+          { q: "Dad used the GPS map on his phone to _____ safely through the heavy fog.", answer: "Navigate", options: ["Transfer", "Wade", "Exert", "Navigate"] },
+          { q: "Leo wanted to _____ on the sofa with a warm blanket after soccer practice.", answer: "Recline", options: ["Embark", "Recline", "Suspend", "Dismount"] },
+          { q: "The hikers rolled up their pant legs so they could _____ across the shallow creek.", answer: "Wade", options: ["Wade", "Navigate", "Transmit", "Exert"] },
+          { q: "The submarine captain had to _____ the vessel past the underwater coral reef.", answer: "Maneuver", options: ["Dismount", "Transfer", "Maneuver", "Suspend"] },
+          { q: "The radio tower was built on the mountain peak to _____ emergency broadcasts to the valley.", answer: "Transmit", options: ["Exert", "Transmit", "Embark", "Wade"] },
+          { q: "Before the explorers could _____ across the Atlantic Ocean, they packed food and supplies.", answer: "Embark", options: ["Recline", "Navigate", "Suspend", "Embark"] },
+          { q: "Make sure you come to a complete stop and _____ your horse gently.", answer: "Dismount", options: ["Dismount", "Transfer", "Maneuver", "Exert"] },
+          { q: "The coach asked Leo to _____ the extra cones to the other side of the field.", answer: "Transfer", options: ["Suspend", "Embark", "Transfer", "Recline"] },
+          { q: "You will have to _____ all your strength to push the stalled go-kart up the hill.", answer: "Exert", options: ["Transmit", "Exert", "Wade", "Navigate"] },
+          { q: "The soccer referee had to _____ the match until the lightning storm cleared.", answer: "Suspend", options: ["Maneuver", "Dismount", "Recline", "Suspend"] }
+        ]
+      },
+      3: {
+        title: "Test 3: True or False Precision",
+        desc: "Determine whether the vocabulary word is used or defined correctly in each statement.",
+        questions: [
+          { q: "True or False: When you 'wade', you are walking with effort through water or mud.", answer: "True", options: ["True", "False"], note: "Correct! Walking through water is called wading." },
+          { q: "True or False: To 'embark' on a quest means you have reached the finish line and are heading home to rest.", answer: "False", options: ["True", "False"], note: "Embark means to BEGIN or set out on a journey." },
+          { q: "True or False: Space satellites 'transmit' pictures and weather data down to Earth using radio signals.", answer: "True", options: ["True", "False"], note: "Correct! Transmit means to broadcast or send signals." },
+          { q: "True or False: To 'dismount' a bike means to hop onto the seat and begin pedaling down the hill.", answer: "False", options: ["True", "False"], note: "Dismount means to get off or step down from something you were riding." },
+          { q: "True or False: To 'maneuver' a drone through thick tree branches requires careful skill and control.", answer: "True", options: ["True", "False"], note: "Correct! Maneuver means steering or guiding skillfully." },
+          { q: "True or False: If you 'exert' yourself, you are lying completely relaxed without using any physical energy.", answer: "False", options: ["True", "False"], note: "Exert means putting forth physical effort or strength." },
+          { q: "True or False: When you 'transfer' photos from a camera to a tablet, you move them from one place to another.", answer: "True", options: ["True", "False"], note: "Correct! Transfer means moving something from one place to another." },
+          { q: "True or False: To 'recline' means to jump up quickly and sprint as fast as you can.", answer: "False", options: ["True", "False"], note: "Recline means to lean back and relax comfortably." },
+          { q: "True or False: Airplane pilots must 'navigate' tricky flight paths during stormy weather.", answer: "True", options: ["True", "False"], note: "Correct! Pilots navigate their course." },
+          { q: "True or False: If school officials 'suspend' classes due to heavy snow, the school day continues normally.", answer: "False", options: ["True", "False"], note: "Suspend means temporarily pausing or halting an activity." }
+        ]
+      },
+      4: {
+        title: "Test 4: Synonyms & Real-World Scenarios",
+        desc: "Pick the vocabulary word that best matches each real-life scenario or synonym clue.",
+        questions: [
+          { q: "Which word means 'apply force, strive with energy, or wield strong effort'?", answer: "Exert", options: ["Transmit", "Recline", "Exert", "Navigate"] },
+          { q: "Shifting money from a piggy bank into a real bank savings account is a:", answer: "Transfer", options: ["Transfer", "Suspend", "Maneuver", "Recline"] },
+          { q: "A race car driver swiftly weaving around three spinning cars on the track is making an expert:", answer: "Maneuver", options: ["Embark", "Dismount", "Transfer", "Maneuver"] },
+          { q: "If Captain Jack announces, 'All hands on deck, we set sail on our voyage!', the crew is about to:", answer: "Embark", options: ["Wade", "Embark", "Transfer", "Exert"] },
+          { q: "A suspension bridge has its roadway hanging from high cables. This uses the root word:", answer: "Suspend", options: ["Recline", "Transmit", "Suspend", "Navigate"] },
+          { q: "A gymnast finishing their routine on the balance beam with a clean jump to the mat performs a:", answer: "Dismount", options: ["Dismount", "Transfer", "Exert", "Embark"] },
+          { q: "Which word is the closest synonym for 'steer', 'pilot', or 'plot a course'?", answer: "Navigate", options: ["Suspend", "Recline", "Dismount", "Navigate"] },
+          { q: "Splashing slowly through knee-deep tide pools at the beach to catch crabs is called:", answer: "Wade", options: ["Exert", "Wade", "Suspend", "Navigate"] },
+          { q: "Sending a text message or beaming WiFi radio waves from a router is to:", answer: "Transmit", options: ["Dismount", "Wade", "Transmit", "Embark"] },
+          { q: "A dentist adjusts the dental chair so it tilts backward for you to rest your head. The chair is set to:", answer: "Recline", options: ["Maneuver", "Wade", "Suspend", "Recline"] }
+        ]
+      },
+      5: {
+        title: "Test 5: Leo's Master Challenge Exam",
+        desc: "A comprehensive final challenge combining definitions, sentence fill-ins, and recall!",
+        questions: [
+          { q: "When a game is temporarily paused until rain stops, the umpire chooses to _____ play.", answer: "Suspend", options: ["Transmit", "Suspend", "Transfer", "Dismount"] },
+          { q: "The astronauts put on their helmets, ready to _____ on the historic mission to Mars.", answer: "Embark", options: ["Transfer", "Wade", "Embark", "Dismount"] },
+          { q: "Using stars or a compass to guide a ship across the midnight ocean is to:", answer: "Navigate", options: ["Navigate", "Exert", "Recline", "Wade"] },
+          { q: "What does it mean to 'wade' across a pond?", answer: "To walk through water with effort", options: ["To fly over it in an airplane", "To swim like a dolphin", "To sit quietly on the dock", "To walk through water with effort"] },
+          { q: "If you push a heavy boulder up a hill, you must _____ great physical strength.", answer: "Exert", options: ["Transmit", "Exert", "Maneuver", "Navigate"] },
+          { q: "If a student moves to another classroom or shifts books from desk to locker, they _____ them.", answer: "Transfer", options: ["Navigate", "Dismount", "Suspend", "Transfer"] },
+          { q: "Which word means to step down or get off from a horse or bicycle?", answer: "Dismount", options: ["Dismount", "Suspend", "Recline", "Exert"] },
+          { q: "Cell towers _____ radio waves directly to your smartphone so you can watch videos.", answer: "Transmit", options: ["Recline", "Wade", "Transmit", "Maneuver"] },
+          { q: "To guide something with precision through a tricky obstacle course is to:", answer: "Maneuver", options: ["Recline", "Maneuver", "Embark", "Wade"] },
+          { q: "To lean or lie back comfortably in an airplane seat is to:", answer: "Recline", options: ["Exert", "Embark", "Navigate", "Recline"] }
+        ]
+      }
+    };
+
+    let activeTestId = 1;
+    let userTestAnswers = {};
+
+    function loadTest(testNum) {
+      activeTestId = testNum;
+      userTestAnswers = {};
+      document.getElementById('testResultsBox').classList.add('hidden');
+      document.getElementById('testForm').reset();
+
+      // Update button tab states
+      for (let i = 1; i <= 5; i++) {
+        const btn = document.getElementById(`testTab-${i}`);
+        if (i === testNum) {
+          btn.className = "test-select-btn p-2.5 rounded-xl text-center border-2 border-indigo-600 bg-indigo-50/50 text-indigo-900 font-bold text-xs transition shadow-sm";
+        } else {
+          btn.className = "test-select-btn p-2.5 rounded-xl text-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-bold text-xs transition";
+        }
+      }
+
+      const testData = TEST_DATABASE[testNum];
+      document.getElementById('currentTestBadge').textContent = `Iteration ${testNum} of 5`;
+      document.getElementById('currentTestTitle').textContent = testData.title;
+      document.getElementById('currentTestDesc').textContent = testData.desc;
+
+      renderTestQuestions(testData.questions);
+    }
+
+    function renderTestQuestions(questions) {
+      const container = document.getElementById('testQuestionsList');
+      const letterLabels = ['A', 'B', 'C', 'D'];
+      container.innerHTML = questions.map((item, qIdx) => `
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm transition hover:border-slate-300" id="qBlock-${qIdx}">
+          <div class="flex items-start gap-3 mb-3">
+            <span class="w-7 h-7 rounded-xl bg-indigo-100 text-indigo-700 font-black text-xs flex items-center justify-center shrink-0 mt-0.5">
+              ${qIdx + 1}
+            </span>
+            <p class="font-bold text-slate-800 text-sm sm:text-base leading-snug">
+              ${item.q}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pl-10">
+            ${item.options.map((opt, optIdx) => `
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 hover:bg-indigo-50/60 cursor-pointer transition text-xs sm:text-sm font-semibold text-slate-700 active:scale-[0.99]">
+                <input type="radio" name="testQ_${qIdx}" value="${opt}" onchange="recordTestAnswer(${qIdx}, '${opt.replace(/'/g, "\\'")}')" class="w-4 h-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
+                <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-600 font-bold text-xs flex items-center justify-center shrink-0">
+                  ${letterLabels[optIdx] || (optIdx + 1)}
+                </span>
+                <span class="flex-1">${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function recordTestAnswer(qIndex, val) {
+      userTestAnswers[qIndex] = val;
+    }
+
+    function submitActiveTest() {
+      const testData = TEST_DATABASE[activeTestId];
+      const questions = testData.questions;
+      let score = 0;
+      const breakdown = [];
+
+      questions.forEach((q, idx) => {
+        const userChoice = userTestAnswers[idx] || "No answer provided";
+        const isCorrect = userChoice.toLowerCase() === q.answer.toLowerCase();
+        if (isCorrect) score++;
+
+        breakdown.push({
+          num: idx + 1,
+          question: q.q,
+          userChoice: userChoice,
+          correctAnswer: q.answer,
+          isCorrect: isCorrect,
+          note: q.note || ""
+        });
+      });
+
+      // Grade calculations
+      const percentage = Math.round((score / questions.length) * 100);
+      let grade = 'A+';
+      let emoji = '🏆';
+      let title = "Outstanding Mastery, Leo!";
+
+      if (percentage === 100) {
+        grade = 'A+';
+        emoji = '🌟';
+        title = "Flawless Score, Leo! 100%!";
+        triggerConfetti();
+      } else if (percentage >= 80) {
+        grade = 'A';
+        emoji = '🎉';
+        title = "Awesome Work, Leo!";
+        soundCorrect();
+      } else if (percentage >= 70) {
+        grade = 'B';
+        emoji = '👍';
+        title = "Good Job! A Little More Practice!";
+        soundCorrect();
+      } else {
+        grade = 'Needs Review';
+        emoji = '📚';
+        title = "Keep Practicing, Leo!";
+        soundIncorrect();
+      }
+
+      // Display results card
+      const resultsBox = document.getElementById('testResultsBox');
+      resultsBox.classList.remove('hidden');
+
+      document.getElementById('resultScoreEmoji').textContent = emoji;
+      document.getElementById('resultGradeText').textContent = title;
+      document.getElementById('resultSubText').textContent = `You scored ${score} out of ${questions.length} questions correctly (${percentage}%)`;
+      document.getElementById('resultScoreNumber').textContent = `${score} / ${questions.length}`;
+      document.getElementById('resultGradeBadge').textContent = grade;
+
+      // Populate review breakdown
+      const listContainer = document.getElementById('testBreakdownList');
+      listContainer.innerHTML = breakdown.map(item => `
+        <div class="p-3.5 rounded-xl border ${item.isCorrect ? 'bg-emerald-50/70 border-emerald-200 text-emerald-950' : 'bg-rose-50/70 border-rose-200 text-rose-950'} text-xs">
+          <div class="flex items-start justify-between gap-2">
+            <div class="font-bold">
+              <span class="${item.isCorrect ? 'text-emerald-700' : 'text-rose-700'} mr-1">#${item.num}</span>
+              ${item.question}
+            </div>
+            <span class="text-base font-bold">${item.isCorrect ? '✅' : '❌'}</span>
+          </div>
+          <div class="mt-2 pl-4 border-l-2 ${item.isCorrect ? 'border-emerald-400' : 'border-rose-400'} space-y-0.5">
+            <div>Your Answer: <strong class="${item.isCorrect ? 'text-emerald-800' : 'text-rose-800'}">${item.userChoice}</strong></div>
+            ${!item.isCorrect ? `<div>Correct Answer: <strong class="text-emerald-700">${item.correctAnswer}</strong></div>` : ''}
+            ${item.note ? `<div class="italic text-[11px] text-slate-600 mt-1">${item.note}</div>` : ''}
+          </div>
+        </div>
+      `).join('');
+
+      // Scroll smoothly down to results
+      resultsBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function resetActiveTest() {
+      userTestAnswers = {};
+      document.getElementById('testForm').reset();
+      document.getElementById('testResultsBox').classList.add('hidden');
+      showToast("Answers cleared. You can start fresh! ✍️");
+    }
+
+    function retakeActiveTest() {
+      resetActiveTest();
+      window.scrollTo({ top: document.getElementById('section-tests').offsetTop - 80, behavior: 'smooth' });
+    }
+
+    function nextTestIteration() {
+      const nextId = (activeTestId % 5) + 1;
+      loadTest(nextId);
+      window.scrollTo({ top: document.getElementById('section-tests').offsetTop - 80, behavior: 'smooth' });
+      showToast(`Loaded Test ${nextId}! Good luck, Leo! 🎯`);
+    }
+
+    /* ==========================================
+       5. WORD BANK / GLOSSARY RENDER
+       ========================================== */
+    function renderGlossary() {
+      const grid = document.getElementById('glossaryGrid');
+      grid.innerHTML = VOCAB_LIST.map((item, idx) => `
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-bold text-slate-400">#${idx + 1}</span>
+                <h3 class="text-2xl font-black text-indigo-900 font-fun tracking-wide">${item.word}</h3>
+              </div>
+              <span class="text-xs font-medium text-slate-400">${item.phonetic} • <em class="text-indigo-600">${item.partOfSpeech}</em></span>
+            </div>
+            <button onclick="speakWord('${item.word}')" class="p-2.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-600 transition" title="Listen to pronunciation">
+              🔊
+            </button>
+          </div>
+
+          <p class="text-sm text-slate-700 font-medium leading-relaxed mb-3">
+            ${item.definition}
+          </p>
+
+          <div class="p-3 bg-slate-50 rounded-xl text-xs text-slate-600 border border-slate-100 mb-2">
+            <span class="font-bold text-slate-700">Example:</span> "${item.example}"
+          </div>
+
+          <div class="flex flex-wrap gap-1 mt-2">
+            ${item.synonyms.map(syn => `
+              <span class="text-[10px] bg-indigo-50 text-indigo-700 font-semibold px-2 py-0.5 rounded-md">
+                ${syn}
+              </span>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* ==========================================
+       APP INITIALIZATION
+       ========================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      updateFlashcardUI();
+      initLearnGame();
+      initMatchGame();
+      loadTest(1);
+      renderGlossary();
+    });
+  </script>
+</body>
+</html>
